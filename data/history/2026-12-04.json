@@ -1,0 +1,1341 @@
+{
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-04T06:07:34+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 23,
+    "articles_before_grouping": 37,
+    "story_groups": 27,
+    "duplicates_merged": 10,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "1118fafc1aa3837c",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-03T20:47:17Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204717_0_VPWW54_017000.xml",
+      "summary": "気象庁は渡島・檜山地方の気象警報・注意報を発表し、檜山地方では強風、渡島・檜山地方では高波への注意を呼びかけています。資料に発表時刻や対象期間、風や波の具体的な予想値は記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "354f55177843",
+      "is_watchlist": true,
+      "duplicate_count": 8,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-03T21:01:24Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203210127_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-03T20:50:55Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203205058_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-03T20:40:50Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204053_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-03T20:30:56Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203203100_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-03T20:47:17Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204717_0_VPWW54_017000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-03T20:47:05Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204706_0_VPWW58_017000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-03T20:42:30Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204231_0_VPWW53_015000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-03T20:42:30Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204231_0_VPWW54_015000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6083ad829a308c92",
+      "title": "アジア太平洋地上実況図",
+      "source": "JMA regular",
+      "published_at": "2026-12-03T20:31:01Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261203203131_0_VZSA60_010000.xml",
+      "summary": "資料は「アジア太平洋地上実況図」という図のタイトルのみで、図の内容や観測日時、気象状況の説明は含まれていません。このため、対象地域の天候や気圧配置など、具体的な情報は確認できません。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "8751c1e60a87",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "アジア太平洋地上実況図",
+          "source": "JMA regular",
+          "published_at": "2026-12-03T20:31:01Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203203131_0_VZSA60_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "fc94a19e8924ef99",
+      "title": "気象特別警報・警報・注意報",
+      "source": "JMA extra",
+      "published_at": "2026-12-03T20:47:17Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204718_0_VPWW53_017000.xml",
+      "summary": "気象庁は渡島・檜山地方の気象警報・注意報を発表し、 檜山地方では強風、渡島・檜山地方では高波への注意を呼びかけています。資料に発表時刻や対象期間、風や波の具体的な予想値は記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "08197b9c9e51",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-03T20:47:17Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261203204718_0_VPWW53_017000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報",
+          "特別警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "945434b71ed25cba",
+      "title": "How we measure alignment",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T12:00:00Z",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "OpenAIは2026年12月3日付の記事で、アラインメント測定に静的評価、実運用中のモニタリング、AIエージェントによる敵対的監査の3手法を挙げました。 各手法は既知のリスク測定、現場での予期しない失敗の発見、通常のテストを逃れる問題の探索に役立つ一方、 評価環境と実運用の差など限界もあると説明しています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "3028d3d5ba88",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "How we measure alignment",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T12:00:00Z",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "4cb875fa8c036c79",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T14:00:00Z",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "IntuitとOpenAIは、複数サー ビスやリポジトリにまたがる業務フローを調査するAIセキュリティ審査システム「NightFalcon」を共同開発しました。OpenAIのDaybreakモデルを使い、権限の不備などを業務上の影響と結び付けて提示します。Intuitでの調査結果の87％は脆弱性と確認され修正され、残りは無害と評価されました。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "a6f86fa34879",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3e66faa090f5761e",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T08:00:00Z",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "法律事務所Pillsburyの最高AI責任者オズ・ベナムラム氏は、ChatGPT Enterpriseを用い、過去の案件の知見を弁護士が活用する構想を説明しました。例えば、過去5年間の類似M&A案件から条項を検索・比較し、よく使われた文言を示すことで、新案件での判断を支援します。記事は、AIの回答を出典と照合し、法的判断は弁護士が担う考えも紹介しています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "0d42b57bc664",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T08:00:00Z",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "source": "OpenAI",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary": "OpenAI経済研究チームは、GPT-5.5（4月）、GPT-5.6（7月）、GPT-6 （9月初旬）の公開を挟む企業ユーザーの利用を分析しました。4月20日から11月22日までに、アクティブな企業ユーザー1人当たりの週次推論モデル依頼は3.5倍、全モデルへの依頼は1.4倍になりました。技術職で利用が多く、部門ごとのベンチマーク性能向上が大きいほど利用も伸びる傾向を報告しています。",
+      "category": "Economy",
+      "importance_score": 5,
+      "relevance_score": 2,
+      "keywords": [
+        "economic"
+      ],
+      "duplicate_group": "597f098d9166",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "The demand for frontier intelligence",
+          "source": "OpenAI",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "cb268dfcb2ffdabc",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "source": "OpenAI",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary": "OpenAIは、Leave a Nestの吉田丈 CIOがAIエージェント「dot」を業務に使う事例を紹介しました。2026年11月、登壇前日にdotがGoogleスライド37枚目の古い説明を見つけ、修正文案を提案したほか、Slackで社員のChatGPT利用上限変更の申請・確認にも使われています。記事によると、dotはSlack、 Gmail、Googleカレンダー、Salesforceに接続されています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "6a4b219384cf",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+          "source": "OpenAI",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "https://openai.com/business/customer-stories/leave-a-nest"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "75e5dd0c4a7c72c1",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI",
+      "published_at": "2026-12-03T18:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "GoogleはInteractions APIのプレビューで、会話の途中にシステム指示や利用ツールを変更する機能をGemini APIに追加しました。 system_inputを使えば、上位指示として新ルールを反映しつつ、それ以前の会話のプロンプトキャッシュを維持できます。従来の方法ではキャッシュ無効化による再処理や、ユーザーメッセージでの指示追加が課題でした。 提供開始日や対象外となる条件は資料に明記されていません。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "78deaa971783",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "source": "Google AI",
+          "published_at": "2026-12-03T18:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3a538bff38163b68",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google AI",
+      "published_at": "2026-12-03T14:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "summary": "Googleは、米国の過去1 カ月分の匿名化・集計済みGeminiアプリ利用データから、2026年のホリデーシーズンに多い相談として贈り物、 旅行、料理中の食材代替を紹介しました。贈答先ではグループ交換会、上司・同僚、教師などが挙がり、母親向けの相談は父親向けの約1.5倍でした。記事は予算別の例や旅行計画用のプロンプトも示しています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "6a4cc9255927",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "source": "Google AI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "212ce016706ca80c",
+      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-03T08:44:05Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "summary": "OpenAIは12月2日（現地時間）、常時稼働型エージェント機能「dots」をPlus、 Pro、Business、Enterpriseの各プランに拡大したと発表しました。11月に一部Plus利用者向けに提供を始めており、今回、欧州・スイス・英国でも提供を開始。Pro・Plusでは対応地域の18歳以上が対象で、設定目標に応じてクラウドやローカルPC上で自律稼働します。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "030a68c2e9ef",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-03T08:44:05Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8e90aa88282303fc",
+      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-03T03:00:00Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+      "summary": "ブカレスト大学などの研究者は、生成 AIを仕事で使う専門職21人（IT開発者10人、熟練ユーザー11人）に聞き取り、浮いた時間の行方を調べました。 文書作成やプログラミングの短縮がある一方、出力の検証や新ツール習得が追加負担となり、節約時間は専門知識や職場環境に左右されます。時間は高度な仕事への再投資や追加業務に回ることが多く、自由時間として残せる人は限られました。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "generative ai",
+        "ai",
+        "生成ai"
+      ],
+      "duplicate_group": "244c2b616e3b",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-03T05:00:00Z",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html"
+        },
+        {
+          "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-03T03:00:00Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c4d30de812a60c30",
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-03T04:06:27Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "summary": "OpenAIは12月2日（現地時間）、SpaceXと契約を結び、AIコー ディングツール「Grok Build」（旧Cursor）へのモデル提供を継続すると発表しました。8月に示した終了方針を撤回し、最上位モデルAstraを含むGPT-6ファミリーを提供します。新契約ではモデルや出力の保護策を強化し、無断出力による他モデルの学習（敵対的蒸留）への対策も盛り込まれました。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "fad597de1793",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-03T04:06:27Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "023bc17309a35d2e",
+      "title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-03T04:01:53Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+      "summary": "Googleは10月に一般提供を始めたAIモデル「Gemini 4 Argon」のサポートを終了し、12月15日以降にAPIで指定するとGemini 4 Carbonへ自動転送すると発表しました。より高速な応答を求める場合はGemini 4 Neonを指定するよう案内しています。Carbonの料金は100万トークン当たり入力4ドル・出力20 ドルでArgonと同額、Neonは入力3ドル・出力15ドルです。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "fb87604a58fc",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-03T04:01:53Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b0a10108f6feff14",
+      "title": "V‚˝‚É’nˆćśŠˆŒ—Œ`Ź‚ÉŽć‚č‘g‚ŢŽĺ‘Ě‚Ć‚ť‚Ě’ĘĚ‚đ•ĺW‚ľ‚Ü‚ˇI`u–ŻŠÔ‚Ě’nˆćŒo‰cŽĺ‘Ěv‚Ě”­Œ@Eu’nˆćŒo‰cŽĺ‘Ěv‚Ě’ĘĚ•ĺW`",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/kokudoseisaku03_hh_000286.html",
+      "summary": "国土交通省は、地域生活圏づくりに取り組む民間の地域経営主体と、その通称の募集を始めます。共創プラットフォーム「Wemake」を通じ、 地域内外の人や組織をつなぎ、生活サービスの維持や地域課題の解決を担う活動を発掘するものです。応募期間は2026年12月3日から2027年1月3日までで、応募・問い合わせは専用ウェブページで受け付けます。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "8454dbe3e3bf",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "V‚˝‚É’nˆćśŠˆŒ—Œ`Ź‚ÉŽć‚č‘g‚ŢŽĺ‘Ě‚Ć‚ť‚Ě’ĘĚ‚đ•ĺW‚ľ‚Ü‚ˇI`u–ŻŠÔ‚Ě’nˆćŒo‰cŽĺ‘Ěv‚Ě”­Œ@Eu’nˆćŒo‰cŽĺ‘Ěv‚Ě’ĘĚ•ĺW`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/kokudoseisaku03_hh_000286.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "bff1942ca0c6a274",
+      "title": "—ß˜a‚W”N“xu’nˆć‚Ă‚­‚č•\\˛v ‘“yŒđ’Ę‘ĺbÜ •\\˛ŽŽ‚đs‚˘‚Ü‚ˇ`űü‹´‘“yŒđ’Ę‘ĺb­–ąŠŻ‚Š‚çç—tŒ§A’ˇčŒ§‚Ě‚Q’c‘Ě‚É‘“yŒđ’Ę‘ĺbÜ‚đŽö—^`",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000198.html",
+      "summary": "国土交通省は、2026年度「地域づくり表彰」の大臣賞授与式を12月10日13時30分から、東京都千代田区の中央合同庁舎3号館で開催します。髙橋祐介政務官（予定）が、千葉県市原市のウエルコミと長崎県佐世保市のSasebo Changeに授与します。大臣賞の3団体目、三重県南伊勢町の団体には12月3日に別途授与予定で、取材希望は12月8日16時までに事前登録が必要です。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "89057571bc74",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "—ß˜a‚W”N“xu’nˆć‚Ă‚­‚č•\\˛v ‘“yŒđ’Ę‘ĺbÜ •\\˛ŽŽ‚đs‚˘‚Ü‚ˇ`űü‹´‘“yŒđ’Ę‘ĺb­–ąŠŻ‚Š‚çç—tŒ§A’ˇčŒ§‚Ě‚Q’c‘Ě‚É‘“yŒđ’Ę‘ĺbÜ‚đŽö—^`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000198.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "73f7c74c1aa0f077",
+      "title": "’źŠ’“ŽÔęˆŰŽŠÇ—E‰^‰cŽ–‹Ć‚ĚŽ–‹ĆŠúŠÔ‰„’ˇ‚É‚Â‚˘‚Ä",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/road01_hh_002178.html",
+      "summary": "国土交通省は、全国14カ所の直轄駐車場の維持管理・運営事業について、期間を2027年3月から2029年3月まで2年間延長すると発表しました。第II期の実施方針見直しに時間を要するため、国と事業者が協議し、事業協定に基づき決定しました。見直しでは、寄せられた意見を踏まえた事業方式や、地下駐車場の浸水対策指針に基づく災害時のリスク分担を検討します。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "16abd7b78a6a",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "’źŠ’“ŽÔęˆŰŽŠÇ—E‰^‰cŽ–‹Ć‚ĚŽ–‹ĆŠúŠÔ‰„’ˇ‚É‚Â‚˘‚Ä",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/road01_hh_002178.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "1e871eba5da1ab01",
+      "title": "’†‰›Œš’zŽmR¸‰ď ˆę‹‰Œš’zŽmŽŽŒą§“x‚ĚŒŠ’ź‚ľ‚ÉŠÖ‚ˇ‚éŹˆĎˆő‰ďi‘ć‚Q‰ńj‚đŠJĂ‚ľ‚Ü‚ˇ`ĄŒă‚Ěˆę‹‰Œš’zŽmŽŽŒą§“x‚Ě‚ ‚č•ű“™‚đR‹c`",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/house05_hh_001168.html",
+      "summary": "中央建築士審査会は、一級建築士試験制度の見直しを検討する小委員会の第2回会合を、2026年12月7日午前9時から東京都千代田区の中央合同庁舎3号館で開きます。7月の建築士法改正で在学中の受験が可能になることなどを踏まえ、制度のあり方と中間取りまとめを審議します。一般傍聴はできず、報道関係者は冒頭のみ撮影可能です。",
+      "category": "Real Estate",
+      "importance_score": 6,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "ed7af6fb00e3",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "’†‰›Œš’zŽmR¸‰ď ˆę‹‰Œš’zŽmŽŽŒą§“x‚ĚŒŠ’ź‚ľ‚ÉŠÖ‚ˇ‚éŹˆĎˆő‰ďi‘ć‚Q‰ńj‚đŠJĂ‚ľ‚Ü‚ˇ`ĄŒă‚Ěˆę‹‰Œš’zŽmŽŽŒą§“x‚Ě‚ ‚č•ű“™‚đR‹c`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/house05_hh_001168.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2c1d08d7358b6705",
+      "title": "ˆŔ‘S‚ČŽŠ“Ž‰^“]ŽÔ‚Ě•‹y‚ÉŒü‚Ż‚˝‘Îô‚Ě•űŒüŤ‚É‚Â‚˘‚Ä",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-02T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/jidosha10_hh_000362.html",
+      "summary": "国土交通省は、自動運転車の安全な普及に向けた対策方針を、2026年度第3回車両安全対策検討会の議論を踏まえてまとめました。レベル4車両の重大事故について使用者に報告を義務付け、必要に応じ運輸安全委員会が調査できる制度を整えます。共通原因が疑われる事故を端緒とするリコール制度や、自動運行装置の製作者へのリコール義務、既存車のレベル4改造時の構造変更検査も盛り込まれました。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "aa13981825df",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "ˆŔ‘S‚ČŽŠ“Ž‰^“]ŽÔ‚Ě•‹y‚ÉŒü‚Ż‚˝‘Îô‚Ě•űŒüŤ‚É‚Â‚˘‚Ä",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-02T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/jidosha10_hh_000362.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "bcac8af01d26a7f7",
+      "title": "日銀当座預金増減要因（12月見込み）",
+      "source": "日本銀行",
+      "published_at": "2026-12-02T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "summary": "資料のタイトルは「日銀当座預金増減要因（12月見込み）」ですが、本文に見込み額や増減要因の内訳、対象期間などの数値情報は記載されていません。そのため、 12月の日銀当座預金がどの要因でどれだけ変化する見通しかは、この資料から確認できません。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 0,
+      "keywords": [
+        "日銀"
+      ],
+      "duplicate_group": "c23b84eb2cd3",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "日銀当座預金増減要因（12月見込み）",
+          "source": "日本銀行",
+          "published_at": "2026-12-02T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "000032f896ba8d4a",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "source": "日本銀行",
+      "published_at": "2026-12-02T08:00:00Z",
+      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "summary": "資料のタイトルは「日本銀行が保有する国債の銘柄別残高」ですが、本文に銘柄名、保有額、基準日などのデータはありません。このため、日銀が保有する国債の種類別・銘柄別の残高や、その増減については資料から確認できません。",
+      "category": "Financial Markets",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "0857938eeb9c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "日本銀行が保有する国債の銘柄別残高",
+          "source": "日本銀行",
+          "published_at": "2026-12-02T08:00:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8fe6c17822bc9690",
+      "title": "日本銀行が受入れている担保の残高（11月末）",
+      "source": "日本銀行",
+      "published_at": "2026-12-02T08:00:00Z",
+      "url": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+      "summary": "資料のタイトルは「日本銀行が受入れている担保の残高（11月末）」ですが、本文に担保の種類別残高や比較値は掲載されていません。基準が11月末であること以外に、具体的な金額、対象年、前月からの変化などは資料から確認できません。",
+      "category": "Economy",
+      "importance_score": 6,
+      "relevance_score": 0,
+      "keywords": [
+        "日本銀行"
+      ],
+      "duplicate_group": "a177c6cde319",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "日本銀行が受入れている担保の残高（11月末）",
+          "source": "日本銀行",
+          "published_at": "2026-12-02T08:00:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "53e633438222e2bb",
+      "title": "営業毎旬報告（11月30日現在）",
+      "source": "日本銀行",
+      "published_at": "2026-12-02T01:00:00Z",
+      "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "summary": "日本銀行が公表した2026年11月30日時点の営業毎旬報告では、総資産は627兆4633 億円でした。資産のうち国債は506兆6020億円、貸付金は68兆4169億円で、負債側の当座預金は408兆1348億円です。金額はいずれも千円単位の報告値を円換算した概数で、国債は全額が長期国債、国庫短期証券はゼロでした。",
+      "category": "Economy",
+      "importance_score": 6,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "1d00f9511de0",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "営業毎旬報告（11月30日現在）",
+          "source": "日本銀行",
+          "published_at": "2026-12-02T01:00:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "11f3feb19b986dea",
+      "title": "貸出約定平均金利（10月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-01T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+      "summary": "日本銀行は2026年10月分の貸出約定平均金利を12月2日に公表しました。資料には新規貸出と貸出残高（ストック）について、短期・長期などの区分別に5月から10月までの金利推移が掲載されています。ただし表の数値と行見出しの対応が崩れており、どの区分の10月金利かを特定できません。資料には、短期は1年未満、長期は1年以上との定義があります。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "金利"
+      ],
+      "duplicate_group": "4d6a5e884603",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "貸出約定平均金利（10月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-01T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金利"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ecc8a5ff7402c2b8",
+      "title": "日米財務大臣会談（令和8年12月3日（木））",
+      "source": "財務省",
+      "published_at": "2026-12-03T16:00:00Z",
+      "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html",
+      "summary": "片山財務相は2026年12月3日午後11時から、ベッセント米財務長官とオンライン会談しました。両氏は為替を含む市場動向について、8月の日米協調介入時の声明に沿って高い警戒感を保ち、連携を続けることで一致しました。AI進展を受けた金融分野のサイバーセキュリティなども議論し、2027年の米国G7議長就任を踏まえ、日米協力の強化を再確認しました。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "b19e3c1bfc1e",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "日米財務大臣会談（令和8年12月3日（木））",
+          "source": "財務省",
+          "published_at": "2026-12-03T16:00:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html"
+        },
+        {
+          "title": "交付税及び譲与税配付金特別会計の借入金の入札結果（令和8年12月3日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-03T04:00:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-result261203.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a68b28ffa11329e6",
+      "title": "国債市場特別参加者会合（第121回）議事要旨",
+      "source": "財務省",
+      "published_at": "2026-12-03T08:00:00Z",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html",
+      "summary": "財務省は11月26日の第121回国債市場特別参加者会合で、2027年度の国債発行計画を議論しました。個人向け国債は2026年度計画5.9兆円に対し、11月までの発行が8.2兆円に達しています。超長期債の需給や10年債の発行額、T-Billの増額など市場参加者の意見は分かれ、当局は需要や流動性、調達コスト、借換リスクを踏まえ検討を続けるとしました。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "49c712685d4f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国債市場特別参加者会合（第121回）議事要旨",
+          "source": "財務省",
+          "published_at": "2026-12-03T08:00:00Z",
+          "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "c9386d7309adb170",
+      "title": "10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）",
+      "source": "財務省",
+      "published_at": "2026-12-03T06:15:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+      "summary": "財務省は2026年12月3日入札の10年利付国債（第385回）について、第II非価格競争入札の結果を公表しました。応募はありませんでした。資料には応募がなかったこと以外の落札額、利回り、価格などの数値は記載されていません。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "33b79b03bfe4",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-03T06:15:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm"
+        },
+        {
+          "title": "10年利付国債（第385回）の入札結果（令和8年12月3日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-03T03:35:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "Weather",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "AI / Technology",
+      "yesterday": "3件",
+      "today": "8件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "ai",
+      "yesterday": "重要度 5",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "economic",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "generative ai",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "日銀",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "国債",
+      "yesterday": "0件",
+      "today": "3件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "Financial Markets",
+      "yesterday": "2件",
+      "today": "5件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "金利",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "Weather",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "AI / Technology",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "economic",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "generative ai",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "日銀",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "国債",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "Financial Markets",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "金利",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "8件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}
