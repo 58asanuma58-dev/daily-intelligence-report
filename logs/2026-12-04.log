@@ -91,3 +91,74 @@
 21:08:22 INFO root PDF GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/pdf/daily-intelligence-2026-12-04.pdf
 21:08:22 INFO root HISTORY SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/history/2026-12-04.json
 21:08:22 INFO root COMPLETE
+10:46:22 INFO root START Daily Intelligence Report
+10:46:22 INFO fetcher SOURCE OK JMA regular: 5 articles
+10:46:22 INFO fetcher SOURCE OK JMA extra: 5 articles
+10:46:23 INFO fetcher SOURCE OK OpenAI: 5 articles
+10:46:23 INFO fetcher SOURCE OK Google DeepMind: 5 articles
+10:46:23 INFO fetcher SOURCE OK Google AI: 5 articles
+10:46:24 INFO fetcher SOURCE OK ITmedia AI＋: 5 articles
+10:46:24 INFO fetcher SOURCE OK 国土交通省プレスリリース: 5 articles
+10:46:25 INFO fetcher SOURCE OK 日本銀行: 5 articles
+10:46:26 INFO fetcher SOURCE OK 西日本REINS: 5 articles
+10:46:26 INFO fetcher SOURCE OK 財務省: 5 articles
+10:46:26 INFO fetcher SOURCE OK e-Gov 意見募集全件: 5 articles
+10:46:27 INFO fetcher SOURCE OK e-Gov 結果公示全件: 5 articles
+10:46:27 INFO root RAW SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/raw/2026-12-04.json (60 articles)
+10:46:27 INFO root PROCESSED recent=44 excluded=16 grouped=34 duplicates_merged=10
+10:47:04 INFO summarizer SUMMARY ATTEMPT 1 valid=34 pending=0
+10:47:04 INFO summarizer SUMMARIES provider=copilot generated=34 fallback=0
+10:47:04 INFO root HTML GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/html/daily-intelligence-2026-12-04.html
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ş' (U+015E); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw '\x8f' (U+008F); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ś' (U+015A); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ę' (U+0118); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw '\x8d' (U+008D); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw '˘' (U+02D8); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw '˜' (U+02DC); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'ď' (U+010F); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'ć' (U+0107); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ť' (U+0164); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw '\x81' (U+0081); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ć' (U+0106); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'ľ' (U+013E); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'ŕ' (U+0155); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Š' (U+0160); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ł' (U+0141); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>‘ć‚QŠú ‘ć‚Q‰ń\x81u\x8d‘“yŒđ’ĘƒWƒFƒ“ƒ_\x81[ƒlƒbƒgƒ\x8f\x81[ƒN‰ď‹cŁ‚đŠJ\x8dĂ‚ľ‚Ü‚ˇ\x81I\x81`‹ĆŠE‚Ě˜g‚đ’´‚Ś\x81A’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚\xad“\xad‚Ť‚â‚ˇ‚˘\x8d‘“yŒđ’Ę•Ş–ě‚đ\x8dl‚Ś‚é\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ż' (U+017B); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>\x8d‹\x8fB‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ\x81`\x8d‹\x8fBƒVƒhƒj\x81[“sŽsŒ—‚Ě•¨—ŹŽ{\x90Ý•s‘Ť‰đ\x8fÁ‚É\x8dvŒŁ\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ž' (U+017D); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>\x8d‹\x8fB‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ\x81`\x8d‹\x8fBƒVƒhƒj\x81[“sŽsŒ—‚Ě•¨—ŹŽ{\x90Ý•s‘Ť‰đ\x8fÁ‚É\x8dvŒŁ\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw '\x90' (U+0090); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>\x8d‹\x8fB‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ\x81`\x8d‹\x8fBƒVƒhƒj\x81[“sŽsŒ—‚Ě•¨—ŹŽ{\x90Ý•s‘Ť‰đ\x8fÁ‚É\x8dvŒŁ\x81`</strong>'
+10:47:04 WARNING xhtml2pdf.context No font this document has can draw 'Ź' (U+0179); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<strong>\x8d‹\x8fB‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ\x81`\x8d‹\x8fBƒVƒhƒj\x81[“sŽsŒ—‚Ě•¨—ŹŽ{\x90Ý•s‘Ť‰đ\x8fÁ‚É\x8dvŒŁ\x81`</strong>'
+10:47:05 WARNING xhtml2pdf.context No font this document has can draw 'č' (U+010D); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<a href="http://www.mlit.go.jp/report/press/sogo21_hh_000315.html">ƒXƒ‚\x81[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH\x81[ƒ€\x81`ŽY\x81EŠŻ\x81E‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä\x81`</a>'
+10:47:05 WARNING xhtml2pdf.context No font this document has can draw 'ˆ' (U+02C6); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<a href="http://www.mlit.go.jp/report/press/sogo21_hh_000315.html">ƒXƒ‚\x81[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH\x81[ƒ€\x81`ŽY\x81EŠŻ\x81E‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä\x81`</a>'
+10:47:05 WARNING xhtml2pdf.context No font this document has can draw 'Ű' (U+0170); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<a href="http://www.mlit.go.jp/report/press/sogo21_hh_000315.html">ƒXƒ‚\x81[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH\x81[ƒ€\x81`ŽY\x81EŠŻ\x81E‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä\x81`</a>'
+10:47:05 WARNING xhtml2pdf.context No font this document has can draw '\x9d' (U+009D); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<a href="http://www.mlit.go.jp/report/press/joho05_hh_000930.html">“S“š—A‘—“\x9dŒvŒŽ•ń\x81iŠT—v\x81j\x81i—ß˜a8”N\x81i2026”N\x81j7ŒŽ•Ş\x81j</a>'
+10:47:05 WARNING xhtml2pdf.context No font this document has can draw 'š' (U+0161); it will come out blank or as a box. None of 'reportjp_00' has a glyph for it -- embed a font that covers the script with @font-face.
+'<a href="http://www.mlit.go.jp/report/press/joho05_hh_000930.html">“S“š—A‘—“\x9dŒvŒŽ•ń\x81iŠT—v\x81j\x81i—ß˜a8”N\x81i2026”N\x81j7ŒŽ•Ş\x81j</a>'
+10:47:06 INFO root PDF GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/pdf/daily-intelligence-2026-12-04.pdf
+10:47:06 INFO root HISTORY SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/history/2026-12-04.json
+10:47:06 INFO root COMPLETE
