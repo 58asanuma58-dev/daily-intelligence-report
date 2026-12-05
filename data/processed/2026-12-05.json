@@ -1,0 +1,1184 @@
+{
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T12:00:36+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 50,
+    "period_excluded": 17,
+    "articles_before_grouping": 33,
+    "story_groups": 24,
+    "duplicates_merged": 9,
+    "source_success": 10,
+    "source_failures": 2
+  },
+  "fetch_errors": [
+    "[FAILED] e-Gov 意見募集全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
+    "[FAILED] e-Gov 結果公示全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_result.xml"
+  ],
+  "articles": [
+    {
+      "id": "5065ff088a53a520",
+      "title": "気象警報・注意報（Ｒ０６）（暴風）",
+      "source": "JMA extra",
+      "published_at": "2026-12-05T02:37:17Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023717_0_VPWW58_130000.xml",
+      "summary": "気象庁は東京都に出していた暴風（雪）に関する注意報を解除した。資料には発表時刻や対象地域の詳細、解除理由は記載されておらず、警報の有無や解除された注意報の種類も本文からは特定できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "188e6955b51e",
+      "is_watchlist": true,
+      "duplicate_count": 7,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-05T02:50:57Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205025058_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-05T02:40:55Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205024057_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-05T02:37:18Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023719_0_VPWW54_130000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-05T02:37:18Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023719_0_VPWW53_130000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-05T02:37:17Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023717_0_VPWW58_130000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（波浪）",
+          "source": "JMA extra",
+          "published_at": "2026-12-05T02:37:17Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023717_0_VPWW59_130000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-05T02:37:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023718_0_VPWW54_120000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "4991504e4d5cbcf6",
+      "title": "アジア太平洋地上実況図",
+      "source": "JMA regular",
+      "published_at": "2026-12-05T02:39:54Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261205024031_0_VZSA60_010000.xml",
+      "summary": "気象庁の定期資料として「アジア太平洋地上実況図」が掲載されたことを示している。本文には図そのものや観測時刻、気圧配置、前線・高気圧の位置、地域ごとの天気の説明がなく、実況の具体的な内容は確認できない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "0f873b43f444",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "アジア太平洋地上実況図",
+          "source": "JMA regular",
+          "published_at": "2026-12-05T02:39:54Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205024031_0_VZSA60_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "80dafb951fdaeaf8",
+      "title": "府県天気概況",
+      "source": "JMA regular",
+      "published_at": "2026-12-05T02:39:42Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023943_0_VPFG50_360000.xml",
+      "summary": "徳島県では現在、高気圧に覆われて晴れている。5日は晴れるが、湿った空気の影響で夕方から曇り、南部では夜遅くに雨が降る所がある見込み。6日は前線や湿った空気の影響で曇り、断続的に雨となり、雷を伴う所もある。",
+      "category": "Weather",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "天気"
+      ],
+      "duplicate_group": "843ff2356d9e",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "府県天気概況",
+          "source": "JMA regular",
+          "published_at": "2026-12-05T02:39:42Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023943_0_VPFG50_360000.xml"
+        },
+        {
+          "title": "府県天気概況",
+          "source": "JMA regular",
+          "published_at": "2026-12-05T02:39:33Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023934_0_VPFG50_390000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7dd96501f27b5a89",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI",
+      "published_at": "2026-12-04T16:00:00Z",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "OpenAIは2026年 12月4日、カリフォルニア州と州内の地方自治体との新たな州全体の提携を発表した。対象機関はChatGPT Enterpriseを利用でき、ユーザーごとの月額プラットフォーム料は不要で、利用料は50％割引となる。最低利用人数や支出条件はなく、行政職員の文書確認や定型業務を支援する。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "54cf1c67a165",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI",
+          "published_at": "2026-12-04T16:00:00Z",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI",
+      "published_at": "2026-12-04T00:00:00Z",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary": "AI企業Sierraは、 社内業務向けAI基盤「Pinecone」の構築にCodexを活用した。Codexのアプリサーバーを接続し、1週間でクラウドエージェントを稼働させ、社内公開から3カ月で従業員の90％超が利用したという。記事によると、通常は約3 カ月と見積もった権限管理機能の開発も2日で完了した。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "3e89902fbdf1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "source": "OpenAI",
+          "published_at": "2026-12-04T00:00:00Z",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "945434b71ed25cba",
+      "title": "How we measure alignment",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T12:00:00Z",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "OpenAIは2026年12月3日付の記事で、アラインメント測定に静的評価、実運用中のモニタリング、AIエージェントによる敵対的監査の3手法を挙げました。 各手法は既知のリスク測定、現場での予期しない失敗の発見、通常のテストを逃れる問題の探索に役立つ一方、 評価環境と実運用の差など限界もあると説明しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "3028d3d5ba88",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "How we measure alignment",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T12:00:00Z",
+          "url": "https://openai.com/index/how-we-measure-alignment"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "4cb875fa8c036c79",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T14:00:00Z",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "IntuitとOpenAIは、複数サー ビスやリポジトリにまたがる業務フローを調査するAIセキュリティ審査システム「NightFalcon」を共同開発しました。OpenAIのDaybreakモデルを使い、権限の不備などを業務上の影響と結び付けて提示します。Intuitでの調査結果の87％は脆弱性と確認され修正され、残りは無害と評価されました。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "a6f86fa34879",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "url": "https://openai.com/business/customer-stories/intuit"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3e66faa090f5761e",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T08:00:00Z",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "法律事務所Pillsburyの最高AI責任者オズ・ベナムラム氏は、ChatGPT Enterpriseを用い、過去の案件の知見を弁護士が活用する構想を説明しました。例えば、過去5年間の類似M&A案件から条項を検索・比較し、よく使われた文言を示すことで、新案件での判断を支援します。記事は、AIの回答を出典と照合し、法的判断は弁護士が担う考えも紹介しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "0d42b57bc664",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Pillsbury is rethinking access to its collective legal knowledge",
+          "source": "OpenAI",
+          "published_at": "2026-12-03T08:00:00Z",
+          "url": "https://openai.com/business/customer-stories/pillsbury"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "75e5dd0c4a7c72c1",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI",
+      "published_at": "2026-12-03T18:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "summary": "GoogleはInteractions APIのプレビューで、会話の途中にシステム指示や利用ツールを変更する機能をGemini APIに追加しました。 system_inputを使えば、上位指示として新ルールを反映しつつ、それ以前の会話のプロンプトキャッシュを維持できます。従来の方法ではキャッシュ無効化による再処理や、ユーザーメッセージでの指示追加が課題でした。 提供開始日や対象外となる条件は資料に明記されていません。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "78deaa971783",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "source": "Google AI",
+          "published_at": "2026-12-03T18:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d6b6a32a1b442e60",
+      "title": "The latest AI news we announced in November 2026",
+      "source": "Google AI",
+      "published_at": "2026-12-03T17:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "summary": "Googleは2026年11月のAI関連発表として、Gemini 4 Neon、Carbon、Hydrogenを紹介しました。記事冒頭では、Neonは100万トークンの文脈長を備え、APIやWorkspaceなどで提供開始と説明しています。本文は途中で切れており、他の発表の詳細や提供時期は確認できません。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "34319819f167",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "The latest AI news we announced in November 2026",
+          "source": "Google AI",
+          "published_at": "2026-12-03T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3a538bff38163b68",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "source": "Google AI",
+      "published_at": "2026-12-03T14:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "summary": "Googleは、米国の過去1 カ月分の匿名化・集計済みGeminiアプリ利用データから、2026年のホリデーシーズンに多い相談として贈り物、 旅行、料理中の食材代替を紹介しました。贈答先ではグループ交換会、上司・同僚、教師などが挙がり、母親向けの相談は父親向けの約1.5倍でした。記事は予算別の例や旅行計画用のプロンプトも示しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "6a4cc9255927",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "3 Gemini holiday trends — and prompts to try",
+          "source": "Google AI",
+          "published_at": "2026-12-03T14:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5ff8b8fa02737c6f",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "summary": "ローソンは12月3日から、調理ロボットを使ったラーメン5種類を3店舗限定で順次販売する。スマートフォン、店内端末、レジで注文でき、 TechMagic製「I-Robo 2」が加熱調理する。対象は江東潮見一丁目店、横浜樽町三丁目店、海老名中央店で、ロボットはかき混ぜや鍋洗浄も自動化する。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "6b55061dec9b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8711f53ce12ed7c8",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T22:00:00Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "summary": "AnthropicのAI「Claude」がApple Watchでの音声対話に対応し、無料プランを含む全プランで利用可能になった。利用にはwatchOS 26以降の端末と、最新の Claudeアプリを入れたペアリング済みiPhoneが必要。モデルや声、言語、応答速度を設定でき、位置情報などの読み取り許可はiPhone側の設定に従う。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "497ed89643fe",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T22:00:00Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "349546b5f6d2dba5",
+      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T07:36:58Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "summary": "Alibaba Cloudは12月4日、AIモデル「Qwen4-35B-A3B」のウェイトをApache 2.0ライセンスで公開しました。同社は約3倍の規模のQwen3.8-Flash-Nextと同等の性能を主張しますが、Artificial Analysisの指標では同モデルを3ポイント下回りました。API価格は100万トークン当たり入力0.06ドル、出力 0.36ドルです。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "1ca1ac8d10f1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T07:36:58Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ef8bbaf0192069be",
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T07:00:00Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+      "summary": "横河電機は2026年12月3日、生産スケジューラ「FLEXSCHE」を開発・販売するフレクシェを買収し、子会社化したと発表しました。20年以上の協業を基盤に、海外展開やERP・MES連携、AI活用を進めます。買収後も現状の事業運営・サポート体制を維持し、国内では「ASTPLANNER」の販売を続ける予定です。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4873e0b6c356",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T07:00:00Z",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "362bbce29adebfe2",
+      "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T06:00:00Z",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+      "summary": "米Forresterは2027年のリスク予測として、説明できないAIに重大判断を任せた企業が過失訴訟に直面し、CEO退任などに至る可能性を指摘しました。また、AI生成パッチの不具合による大規模障害や、自然災害時のNIS2報告漏れも予測しています。具体的な発生を示すものではなく、同社の予測です。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "a5979927fb04",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T06:00:00Z",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "56ca78d7e7b3cfb4",
+      "title": "ƒXƒ‚[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH[ƒ€`ŽYEŠŻE‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä`",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-03T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo21_hh_000315.html",
+      "summary": "国土交通省は、遊休公的施設の活用をテーマに、地域金融機関との連携を考えるオンラインセミナーを開催します。日時は2026年 12月18日13時30分～16時、Zoomウェビナーで定員制限はありません。自治体、金融機関、民間事業者などが対象で、申込期限は12月15日17時です。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "31f7b885766c",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "ƒXƒ‚[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH[ƒ€`ŽYEŠŻE‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-03T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo21_hh_000315.html"
+        },
+        {
+          "title": "’nˆć‰ż’l‹¤‘n ŽYŠŻŠwƒvƒ‰ƒbƒgƒtƒH[ƒ€‚ĚŠJÝ‚É‚Â‚˘‚Ä`u’nˆć‚Ć‚­‚ç‚ľ‚Ěƒp[ƒgƒi[vŽ{ôƒpƒbƒP[ƒWA‚R‚Â–Ú‚ĚŽ{ô‚Ş‚˘‚ć‚˘‚ćƒXƒ^[ƒgI`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-03T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "970942e6e9bc01ad",
+      "title": "‘ć‚QŠú ‘ć‚Q‰ńu‘“yŒđ’ĘƒWƒFƒ“ƒ_[ƒlƒbƒgƒ[ƒN‰ď‹cŁ‚đŠJĂ‚ľ‚Ü‚ˇI`‹ĆŠE‚Ě˜g‚đ’´‚ŚA’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚­“­‚Ť‚â‚ˇ‚˘‘“yŒđ’Ę•Ş–ě‚đl‚Ś‚é`",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-03T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000448.html",
+      "summary": "国土交通省は2026年12月8日、第2期第2回「国土交通ジェンダーネットワーク会議」を東京都港区で開催します。不動産、建設、交通などの民間企業等から約20人と省職員約10人が参加し、利用者の視点をテーマに講話と意見交換を行います。会議は非公開で、取材登録は12 月7日17時までです。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 4,
+      "keywords": [],
+      "duplicate_group": "1da3b7972649",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "‘ć‚QŠú ‘ć‚Q‰ńu‘“yŒđ’ĘƒWƒFƒ“ƒ_[ƒlƒbƒgƒ[ƒN‰ď‹cŁ‚đŠJĂ‚ľ‚Ü‚ˇI`‹ĆŠE‚Ě˜g‚đ’´‚ŚA’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚­“­‚Ť‚â‚ˇ‚˘‘“yŒđ’Ę•Ş–ě‚đl‚Ś‚é`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-03T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000448.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Real Estate Market"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "不動産"
+        ],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "4b299abb99f5064b",
+      "title": "“S“š—A‘—“ŒvŒŽ•ńiŠT—vji—ß˜a8”Ni2026”Nj7ŒŽ•Şj",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-03T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/joho05_hh_000930.html",
+      "summary": "国土交通省が公表した2026年7月の鉄道輸送統計では、旅客数は21 億708万人で前年同月比2.0％増、旅客人キロは386億人キロで1.8％増でした。貨物輸送量は322万トンで0.5％ 増、貨物トンキロは15億トンキロで前年同月比横ばいです。旅客・貨物の合計値を示す月報概要です。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "7924c83d8dbf",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "“S“š—A‘—“ŒvŒŽ•ńiŠT—vji—ß˜a8”Ni2026”Nj7ŒŽ•Şj",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-03T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/joho05_hh_000930.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "30d7c632adde918b",
+      "title": "‹B‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ`‹BƒVƒhƒj[“sŽsŒ—‚Ě•¨—ŹŽ{Ý•s‘Ť‰đÁ‚ÉvŒŁ`",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-03T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+      "summary": "国土交通省は、JOINによる豪州シドニー西部ハンティングウッド地区の物流施設整備・運営事業への支援を認可し、事業開始手続きが整ったと公表しました。三菱地所、日鉄興和不動産、ESR傘下企業と参画し、JOINの出融資は最大約61億円です。2026年11月5日に大臣認可を受け、日本企業の海外事業展開と現地の物流施設需要への対応を目指します。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 4,
+      "keywords": [],
+      "duplicate_group": "5bf37177666a",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "‹B‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ`‹BƒVƒhƒj[“sŽsŒ—‚Ě•¨—ŹŽ{Ý•s‘Ť‰đÁ‚ÉvŒŁ`",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-03T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo05_hh_000428.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Real Estate Market"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "不動産"
+        ],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "a7070306fb94bd14",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+      "source": "財務省",
+      "published_at": "2026-12-04T09:00:00Z",
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+      "summary": "片山財務相は12月4日、令和9年度予算編成の基本方針が閣議決定されたと説明し、強い経済と財政の持続可能性を両立させる方針を示しました。財源については、消費税引下げ分の1％相当の支援金を含む4.2兆円を予算内で明示する考えを述べ、税外収入や基金返納なども検討中としました。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 2,
+      "keywords": [],
+      "duplicate_group": "54e3c0809461",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+          "source": "財務省",
+          "published_at": "2026-12-04T09:00:00Z",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "81ded7adab130e9a",
+      "title": "国債投資家懇談会（第101回）議事要旨",
+      "source": "財務省",
+      "published_at": "2026-12-04T08:00:00Z",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+      "summary": "財務省は11月27日の第101回国債投資家懇談会で、令和9 年度の国債発行計画などを議論しました。個人向け国債は令和8年度の計画5.9兆円に対し、11月までの発行実績が8兆円超と説明されました。また、需要が限られるため、令和9年1～3月期の新たな変動利付国債は発行せず、 年央に需要を再確認する方針が示されました。",
+      "category": "Financial Markets",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "20e6cf5d6175",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国債投資家懇談会（第101回）議事要旨",
+          "source": "財務省",
+          "published_at": "2026-12-04T08:00:00Z",
+          "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "c85294e3b733db57",
+      "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+      "source": "財務省",
+      "published_at": "2026-12-04T07:01:00Z",
+      "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
+      "summary": "財務省の令和8年度第2四半期報告では、 財政資金の民間収支は33兆9,526億円の受取超過で、前年同期より10兆4,341億円増えました。収入は231兆8,519 億円、支出は197兆8,993億円です。特別会計等は13兆7,844億円の受取超過となり、外国為替資金の受取超過が前年同期より大きく増加しました。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "140500be9316",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+          "source": "財務省",
+          "published_at": "2026-12-04T07:01:00Z",
+          "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html"
+        },
+        {
+          "title": "令和8年度第2・四半期国庫の状況の概要",
+          "source": "財務省",
+          "published_at": "2026-12-04T07:01:00Z",
+          "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "bcb09d4eea443475",
+      "title": "個人向け国債の応募額（令和8年11月）",
+      "source": "財務省",
+      "published_at": "2026-12-04T07:00:00Z",
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+      "summary": "財務省が公表した2026年11月募集の個人向け国債応募額は、変動10年が1,351億円、固定5年が7,298億円、固定3年が2,512億円でした。発行日は同年12月15日の予定です。金額は取扱機関の報告に基づき、後日の訂正などで変わる場合があるとしています。",
+      "category": "Financial Markets",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "cab83a025b16",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "個人向け国債の応募額（令和8年11月）",
+          "source": "財務省",
+          "published_at": "2026-12-04T07:00:00Z",
+          "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "Weather",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "天気",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "ai",
+      "yesterday": "2件",
+      "today": "4件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｒ０６）（暴風）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "府県天気概況",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "アジア太平洋地上実況図",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "Expanding AI access for California’s public servants",
+      "yesterday": "掲載なし",
+      "today": "OpenAI",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "Sierra completes 3 months of work in 2 days with Codex",
+      "yesterday": "掲載なし",
+      "today": "OpenAI",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "Weather",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "天気",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "ai",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｒ０６）（暴風）",
+      "detail": "7件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｒ０６）（暴風）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "府県天気概況",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "ƒXƒ‚[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH[ƒ€`ŽYEŠŻE‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä`",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "‘ć‚QŠú ‘ć‚Q‰ńu‘“yŒđ’ĘƒWƒFƒ“ƒ_[ƒlƒbƒgƒ[ƒN‰ď‹cŁ‚đŠJĂ‚ľ‚Ü‚ˇI`‹ĆŠE‚Ě˜g‚đ’´‚ŚA’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚­“­‚Ť‚â‚ˇ‚˘‘“yŒđ’Ę•Ş–ě‚đl‚Ś‚é`",
+      "detail": "重要度 8/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "‹B‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ`‹BƒVƒhƒj[“sŽsŒ—‚Ě•¨—ŹŽ{Ý•s‘Ť‰đÁ‚ÉvŒŁ`",
+      "detail": "重要度 8/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "国債投資家懇談会（第101回）議事要旨",
+      "detail": "重要度 8/10 です。"
+    }
+  ]
+}

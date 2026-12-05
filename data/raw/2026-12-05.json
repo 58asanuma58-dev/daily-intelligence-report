@@ -1,0 +1,352 @@
+[
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-05T02:50:57Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205025058_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-05T02:40:55Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205024057_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "アジア太平洋地上実況図",
+    "source": "JMA regular",
+    "published_at": "2026-12-05T02:39:54Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205024031_0_VZSA60_010000.xml",
+    "summary": "【アジア太平洋地上実況図】"
+  },
+  {
+    "title": "府県天気概況",
+    "source": "JMA regular",
+    "published_at": "2026-12-05T02:39:42Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023943_0_VPFG50_360000.xml",
+    "summary": "【天気概況】"
+  },
+  {
+    "title": "府県天気概況",
+    "source": "JMA regular",
+    "published_at": "2026-12-05T02:39:33Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023934_0_VPFG50_390000.xml",
+    "summary": "【天気概況】"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-05T02:37:18Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023719_0_VPWW54_130000.xml",
+    "summary": "【東京都気象警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2026-12-05T02:37:18Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023719_0_VPWW53_130000.xml",
+    "summary": "【東京都気象警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（暴風）",
+    "source": "JMA extra",
+    "published_at": "2026-12-05T02:37:17Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023717_0_VPWW58_130000.xml",
+    "summary": "【東京都暴風（雪）警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（波浪）",
+    "source": "JMA extra",
+    "published_at": "2026-12-05T02:37:17Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023717_0_VPWW59_130000.xml",
+    "summary": "【東京都波浪警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-05T02:37:16Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261205023718_0_VPWW54_120000.xml",
+    "summary": "【千葉県気象警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "source": "OpenAI",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "source": "OpenAI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  {
+    "title": "How we measure alignment",
+    "source": "OpenAI",
+    "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "source": "OpenAI",
+    "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "source": "OpenAI",
+    "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "summary": ""
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 01 Dec 2026 16:58:29 +0000",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 24 Nov 2026 13:07:53 +0000",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+  },
+  {
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "source": "Google DeepMind",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
+  },
+  {
+    "title": "Introducing Gemini 4 Neon",
+    "source": "Google DeepMind",
+    "published_at": "Wed, 18 Nov 2026 21:35:43 +0000",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "summary": ""
+  },
+  {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "source": "Google AI",
+    "published_at": "Thu, 03 Dec 2026 18:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Mid-conversation instruction and tool changes preview"
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "source": "Google AI",
+    "published_at": "Thu, 03 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "source": "Google AI",
+    "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right."
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "source": "Google AI",
+    "published_at": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "source": "Google AI",
+    "published_at": "Mon, 30 Nov 2026 15:00:00 +0000",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+    "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+    "source": "ITmedia AI＋",
+    "published_at": "Sat, 05 Dec 2026 08:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+    "summary": "ローソンはロボットを使用して調理したラーメンを販売する。"
+  },
+  {
+    "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+    "source": "ITmedia AI＋",
+    "published_at": "Sat, 05 Dec 2026 07:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+    "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。"
+  },
+  {
+    "title": "「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+    "source": "ITmedia AI＋",
+    "published_at": "Fri, 04 Dec 2026 16:36:58 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+    "summary": "Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。"
+  },
+  {
+    "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+    "source": "ITmedia AI＋",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 +0900",
+    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+    "summary": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。"
+  },
+  {
+    "title": "2027年は「AI訴訟でCEO退任」も　Forresterが警告する3つのリスク",
+    "source": "ITmedia AI＋",
+    "published_at": "Fri, 04 Dec 2026 15:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+    "summary": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。"
+  },
+  {
+    "title": "ƒXƒ‚[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH[ƒ€`ŽYEŠŻE‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo21_hh_000315.html",
+    "summary": ""
+  },
+  {
+    "title": "‘ć‚QŠú ‘ć‚Q‰ńu‘“yŒđ’ĘƒWƒFƒ“ƒ_[ƒlƒbƒgƒ[ƒN‰ď‹cŁ‚đŠJĂ‚ľ‚Ü‚ˇI`‹ĆŠE‚Ě˜g‚đ’´‚ŚA’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚­“­‚Ť‚â‚ˇ‚˘‘“yŒđ’Ę•Ş–ě‚đl‚Ś‚é`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000448.html",
+    "summary": ""
+  },
+  {
+    "title": "“S“š—A‘—“ŒvŒŽ•ńiŠT—vji—ß˜a8”Ni2026”Nj7ŒŽ•Şj",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/joho05_hh_000930.html",
+    "summary": ""
+  },
+  {
+    "title": "‹B‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ`‹BƒVƒhƒj[“sŽsŒ—‚Ě•¨—ŹŽ{Ý•s‘Ť‰đÁ‚ÉvŒŁ`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+    "summary": ""
+  },
+  {
+    "title": "’nˆć‰ż’l‹¤‘n ŽYŠŻŠwƒvƒ‰ƒbƒgƒtƒH[ƒ€‚ĚŠJÝ‚É‚Â‚˘‚Ä`u’nˆć‚Ć‚­‚ç‚ľ‚Ěƒp[ƒgƒi[vŽ{ôƒpƒbƒP[ƒWA‚R‚Â–Ú‚ĚŽ{ô‚Ş‚˘‚ć‚˘‚ćƒXƒ^[ƒgI`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html",
+    "summary": ""
+  },
+  {
+    "title": "日銀当座預金増減要因（12月見込み）",
+    "source": "日本銀行",
+    "published_at": "Thu, 03 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "日本銀行が保有する国債の銘柄別残高",
+    "source": "日本銀行",
+    "published_at": "Wed, 02 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "日本銀行が受入れている担保の残高（11月末）",
+    "source": "日本銀行",
+    "published_at": "Wed, 02 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "営業毎旬報告（11月30日現在）",
+    "source": "日本銀行",
+    "published_at": "Wed, 02 Dec 2026 10:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
+    "summary": ""
+  },
+  {
+    "title": "貸出約定平均金利（10月）",
+    "source": "日本銀行",
+    "published_at": "Wed, 02 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
+    "summary": ""
+  },
+  {
+    "title": "年末年始休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "Tue, 17 Nov 2026 06:27:57 +0000",
+    "url": "https://www.nishinihon-reins.or.jp/news/13-33/",
+    "summary": "機構事務局は、令和8年12月29日（火）〜令和9年1月4日（月）を休業とさせていただきます。 令和9…<a href=\"https://www.nishinihon-reins.or.jp/news/13-33/\">続きを読む</a>"
+  },
+  {
+    "title": "夏季休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/1391/",
+    "summary": "機構事務局は、令和8年8月13日（木）〜令和8年8月17日（月）を休業とさせていただきます。 令和8…<a href=\"https://www.nishinihon-reins.or.jp/news/1391/\">続きを読む</a>"
+  },
+  {
+    "title": "機構インフォメーション・情報公開資料更新のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/2507-2/",
+    "summary": "機構インフォメーション・情報公開資料を更新いたしました。 西日本不動産流通機構の概要・役員名簿・会員…<a href=\"https://www.nishinihon-reins.or.jp/news/2507-2/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1339/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1339/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1336/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1336/\">続きを読む</a>"
+  },
+  {
+    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+    "source": "財務省",
+    "published_at": "Fri, 04 Dec 2026 18:00:00 +0900",
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+    "summary": ""
+  },
+  {
+    "title": "国債投資家懇談会（第101回）議事要旨",
+    "source": "財務省",
+    "published_at": "Fri, 04 Dec 2026 17:00:00 +0900",
+    "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+    "summary": ""
+  },
+  {
+    "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+    "source": "財務省",
+    "published_at": "Fri, 04 Dec 2026 16:01:00 +0900",
+    "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
+    "summary": ""
+  },
+  {
+    "title": "令和8年度第2・四半期国庫の状況の概要",
+    "source": "財務省",
+    "published_at": "Fri, 04 Dec 2026 16:01:00 +0900",
+    "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html",
+    "summary": ""
+  },
+  {
+    "title": "個人向け国債の応募額（令和8年11月）",
+    "source": "財務省",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+    "summary": ""
+  }
+]
