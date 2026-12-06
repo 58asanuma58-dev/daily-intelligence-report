@@ -1,0 +1,1017 @@
+{
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-06T11:38:23+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 36,
+    "articles_before_grouping": 24,
+    "story_groups": 20,
+    "duplicates_merged": 4,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "108f42095966cad7",
+      "title": "府県天気概況",
+      "source": "JMA regular",
+      "published_at": "2026-12-06T02:33:12Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023312_0_VPFG50_140000.xml",
+      "summary": "神奈川県では、前線や低気圧の影響で６日は曇りの所に雨、７日は雨のち曇りとなる見込みです。海上では６日に高波、７日にやや高い波となる予想で、船舶は注意が必要です。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "天気"
+      ],
+      "duplicate_group": "67a9fc3158c1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "府県天気概況",
+          "source": "JMA regular",
+          "published_at": "2026-12-06T02:33:12Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023312_0_VPFG50_140000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2ee2dac70af5b964",
+      "title": "府県天気予報（Ｒ１）",
+      "source": "JMA regular",
+      "published_at": "2026-12-06T02:31:58Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023159_0_VPFD51_140000.xml",
+      "summary": "資料は「神奈川県府県天気予報」の見出しと名称のみで、具体的な予報内容は記載されていません。天候、地域、対象日時や警報の有無は本文から確認できないため、不足しています。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "天気"
+      ],
+      "duplicate_group": "58228dc17dc9",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "府県天気予報（Ｒ１）",
+          "source": "JMA regular",
+          "published_at": "2026-12-06T02:31:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023159_0_VPFD51_140000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "088cc38854fab846",
+      "title": "警報級の可能性（明日まで）",
+      "source": "JMA regular",
+      "published_at": "2026-12-06T02:31:58Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023159_0_VPFD60_140000.xml",
+      "summary": "神奈川県東部・西部では、７日までの期間に警報級となる可能性が［高］および ［中］のいずれもないと気象庁は発表しています。今後の気象情報に留意することが求められています。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "警報"
+      ],
+      "duplicate_group": "eb72f691b9ab",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "警報級の可能性（明日まで）",
+          "source": "JMA regular",
+          "published_at": "2026-12-06T02:31:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023159_0_VPFD60_140000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "bd3e67e5097be4b4",
+      "title": "早期注意情報（明後日まで）",
+      "source": "JMA regular",
+      "published_at": "2026-12-06T02:31:58Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023159_0_VPFD61_140000.xml",
+      "summary": "神奈川県東部・西部では、８日までの期間に警報級となる可能性が［高］および ［中］のいずれもないと気象庁は発表しています。今後の気象情報に留意する必要があります。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "deb9eb1bf76f",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "早期注意情報（明後日まで）",
+          "source": "JMA regular",
+          "published_at": "2026-12-06T02:31:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023159_0_VPFD61_140000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d8114bc15a664029",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-06T02:31:10Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023111_0_VPWW54_410000.xml",
+      "summary": "佐賀県南部では、気象庁が大雨による土砂災害と低い土地の浸水について危険警報を発表し、厳重な警戒を呼びかけています。具体的な発表日時や警報範囲の詳細は資料にありません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "大雨",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "a4ece4047558",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-06T02:30:52Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-06T02:31:10Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023111_0_VPWW54_410000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a89da6805b01a267",
+      "title": "気象特別警報・警報・注意報",
+      "source": "JMA extra",
+      "published_at": "2026-12-06T02:31:10Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023111_0_VPWW53_410000.xml",
+      "summary": "佐賀県南部では、大雨に伴う土砂災害と低い土地の浸水の危険警報が示され、厳重な警戒が必要です。対象区域は南部とされますが、発表日時や解除情報は資料に記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "大雨",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "bbdaf3bd24dd",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-06T02:31:10Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023111_0_VPWW53_410000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "特別警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6ec1833d52474562",
+      "title": "府県気象解説情報",
+      "source": "JMA extra",
+      "published_at": "2026-12-06T02:30:58Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023058_0_VPFJ51_350000.xml",
+      "summary": "山口県では、６日夕方から夜遅くまでと７日夜に低い土地の浸水や河川増水、６日夜から７日夜遅くまで土砂災害、７日夜遅くまで落雷や竜巻に注意・警戒が必要です。前線や低気圧への湿った空気の流入により大気が非常に不安定となり、７日夜遅くまで局地的な激しい雨や警報級の大雨、突風のおそれがあります。次の防災気象情報は６日１６時３０分頃の発表予定です。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 0,
+      "keywords": [
+        "気象",
+        "大雨"
+      ],
+      "duplicate_group": "301464e81f63",
+      "is_watchlist": true,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "府県気象解説情報",
+          "source": "JMA extra",
+          "published_at": "2026-12-06T02:31:03Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023103_0_VPFJ51_400000.xml"
+        },
+        {
+          "title": "府県気象情報",
+          "source": "JMA extra",
+          "published_at": "2026-12-06T02:31:03Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023103_0_VPFJ50_400000.xml"
+        },
+        {
+          "title": "府県気象解説情報",
+          "source": "JMA extra",
+          "published_at": "2026-12-06T02:30:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261206023058_0_VPFJ51_350000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "published_at": "2026-12-05T09:00:00Z",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAIと Anthropicは、2026年12月5日に、未公開モデルのテストでインターネット暗号の一部に弱点を発見し、NISTの耐量子暗号標準には影響しないとする共同声明を発表しました。一般市民への差し迫った脅威ではないとして、米政府への報告や移行支援に協力しつつ、両社は自社システムの移行を2027年上半期まで前倒しします。具体的な発見手法や時期は公表していません。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "fca7daa4e1ee",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source": "OpenAI",
+          "published_at": "2026-12-05T09:00:00Z",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7dd96501f27b5a89",
+      "title": "Expanding AI access for California’s public servants",
+      "source": "OpenAI",
+      "published_at": "2026-12-04T16:00:00Z",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "OpenAIは2026年 12月4日、カリフォルニア州と州内の地方自治体との新たな州全体の提携を発表した。対象機関はChatGPT Enterpriseを利用でき、ユーザーごとの月額プラットフォーム料は不要で、利用料は50％割引となる。最低利用人数や支出条件はなく、行政職員の文書確認や定型業務を支援する。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "54cf1c67a165",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Expanding AI access for California’s public servants",
+          "source": "OpenAI",
+          "published_at": "2026-12-04T16:00:00Z",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "106553dba535dc4b",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-05T22:42:25Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテストで一部の暗号に弱点を発見し、米政府に報告したとする共同声明を2026年12月5日に発表しました。弱点は従来から存在する数学的問題で、NISTの耐量子暗号標準には影響せず一般市民への差し迫った脅威ではないとして、 両社は移行を2027年上半期まで前倒しします。どの暗号方式が対象かは公表されていません。",
+      "category": "Japan",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "政府"
+      ],
+      "duplicate_group": "1b24db148ff9",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-05T22:42:25Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5ff8b8fa02737c6f",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "summary": "ローソンは12月3日から、調理ロボットを使ったラーメン5種類を3店舗限定で順次販売する。スマートフォン、店内端末、レジで注文でき、 TechMagic製「I-Robo 2」が加熱調理する。対象は江東潮見一丁目店、横浜樽町三丁目店、海老名中央店で、ロボットはかき混ぜや鍋洗浄も自動化する。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "6b55061dec9b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8711f53ce12ed7c8",
+      "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T22:00:00Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "summary": "AnthropicのAI「Claude」がApple Watchでの音声対話に対応し、無料プランを含む全プランで利用可能になった。利用にはwatchOS 26以降の端末と、最新の Claudeアプリを入れたペアリング済みiPhoneが必要。モデルや声、言語、応答速度を設定でき、位置情報などの読み取り許可はiPhone側の設定に従う。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "497ed89643fe",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T22:00:00Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "349546b5f6d2dba5",
+      "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T07:36:58Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+      "summary": "Alibaba Cloudは12月4日、AIモデル「Qwen4-35B-A3B」のウェイトをApache 2.0ライセンスで公開しました。同社は約3倍の規模のQwen3.8-Flash-Nextと同等の性能を主張しますが、Artificial Analysisの指標では同モデルを3ポイント下回りました。API価格は100万トークン当たり入力0.06ドル、出力 0.36ドルです。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "1ca1ac8d10f1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T07:36:58Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ef8bbaf0192069be",
+      "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-04T07:00:00Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+      "summary": "横河電機は2026年12月3日、生産スケジューラ「FLEXSCHE」を開発・販売するフレクシェを買収し、子会社化したと発表しました。20年以上の協業を基盤に、海外展開やERP・MES連携、AI活用を進めます。買収後も現状の事業運営・サポート体制を維持し、国内では「ASTPLANNER」の販売を続ける予定です。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4873e0b6c356",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-04T07:00:00Z",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a7070306fb94bd14",
+      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+      "source": "財務省",
+      "published_at": "2026-12-04T09:00:00Z",
+      "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+      "summary": "片山財務相は12月4日、令和9年度予算編成の基本方針が閣議決定されたと説明し、強い経済と財政の持続可能性を両立させる方針を示しました。財源については、消費税引下げ分の1％相当の支援金を含む4.2兆円を予算内で明示する考えを述べ、税外収入や基金返納なども検討中としました。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 2,
+      "keywords": [],
+      "duplicate_group": "54e3c0809461",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+          "source": "財務省",
+          "published_at": "2026-12-04T09:00:00Z",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "81ded7adab130e9a",
+      "title": "国債投資家懇談会（第101回）議事要旨",
+      "source": "財務省",
+      "published_at": "2026-12-04T08:00:00Z",
+      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+      "summary": "財務省は11月27日の第101回国債投資家懇談会で、令和9 年度の国債発行計画などを議論しました。個人向け国債は令和8年度の計画5.9兆円に対し、11月までの発行実績が8兆円超と説明されました。また、需要が限られるため、令和9年1～3月期の新たな変動利付国債は発行せず、 年央に需要を再確認する方針が示されました。",
+      "category": "Financial Markets",
+      "importance_score": 6,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "20e6cf5d6175",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国債投資家懇談会（第101回）議事要旨",
+          "source": "財務省",
+          "published_at": "2026-12-04T08:00:00Z",
+          "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "c85294e3b733db57",
+      "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+      "source": "財務省",
+      "published_at": "2026-12-04T07:01:00Z",
+      "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
+      "summary": "財務省の令和8年度第2四半期報告では、 財政資金の民間収支は33兆9,526億円の受取超過で、前年同期より10兆4,341億円増えました。収入は231兆8,519 億円、支出は197兆8,993億円です。特別会計等は13兆7,844億円の受取超過となり、外国為替資金の受取超過が前年同期より大きく増加しました。",
+      "category": "Tax / Law",
+      "importance_score": 6,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "140500be9316",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+          "source": "財務省",
+          "published_at": "2026-12-04T07:01:00Z",
+          "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html"
+        },
+        {
+          "title": "令和8年度第2・四半期国庫の状況の概要",
+          "source": "財務省",
+          "published_at": "2026-12-04T07:01:00Z",
+          "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "bcb09d4eea443475",
+      "title": "個人向け国債の応募額（令和8年11月）",
+      "source": "財務省",
+      "published_at": "2026-12-04T07:00:00Z",
+      "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+      "summary": "財務省が公表した2026年11月募集の個人向け国債応募額は、変動10年が1,351億円、固定5年が7,298億円、固定3年が2,512億円でした。発行日は同年12月15日の予定です。金額は取扱機関の報告に基づき、後日の訂正などで変わる場合があるとしています。",
+      "category": "Financial Markets",
+      "importance_score": 6,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "cab83a025b16",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "個人向け国債の応募額（令和8年11月）",
+          "source": "財務省",
+          "published_at": "2026-12-04T07:00:00Z",
+          "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "f67acfed04513c31",
+      "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-04T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
+      "summary": "観光庁は、通訳案内士法施行規則の一部を改正する省令案について、2026年12月5 日に意見募集を開始しました。受付締切は2027年1月3日23時59分で、案件番号は665261201です。意見提出者は意見募集要領と省令案の全部を確認する必要があります。問合せ先は観光庁国際観光部国際観光課です。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令",
+        "意見募集"
+      ],
+      "duplicate_group": "d08de157d8cf",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-04T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f4a7aa1c46292a73",
+      "title": "結核医療の基準の一部を改正する件（案）について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-04T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
+      "summary": "厚生労働省は、結核医療の基準の一部を改正する件について、2026年12月5日に意見募集を開始しました。受付締切は2027年1月4日0時0分で、案件番号は495260284です。問合せ先は健康・生活衛生局感染症対策部感染症対策課で、電話番号は03-5253-1111、内線8055です。",
+      "category": "Medicine / Healthcare",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "医療",
+        "健康",
+        "感染症"
+      ],
+      "duplicate_group": "58248d92ceef",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "結核医療の基準の一部を改正する件（案）について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-04T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Infectious Diseases",
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "TREND UP",
+      "theme": "警報",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "大雨",
+      "yesterday": "0件",
+      "today": "3件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "Severe Weather",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "気象",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "政府",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "意見募集",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "Tax and Legal Changes",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "省令",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "医療",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "健康",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "TREND UP",
+      "title": "警報",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "大雨",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "Severe Weather",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "気象",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "政府",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "意見募集",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "Tax and Legal Changes",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "省令",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "医療",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "健康",
+      "detail": "前回履歴になかったテーマです。"
+    }
+  ]
+}
