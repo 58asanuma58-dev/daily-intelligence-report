@@ -1,0 +1,1200 @@
+{
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T11:48:27+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 32,
+    "articles_before_grouping": 28,
+    "story_groups": 23,
+    "duplicates_merged": 5,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "369e64f358c57631",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-07T02:41:53Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024154_0_VPWW54_410000.xml",
+      "summary": "佐賀県を対象にした気象警報・注意報で、土砂災害、強風、竜巻などの激しい突風、落雷への注意を呼び掛けている。発表日時や警戒期間、地域ごとの詳しい危険度は資料に記載されていない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "be51a2ef1797",
+      "is_watchlist": true,
+      "duplicate_count": 5,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-07T02:40:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-07T02:30:59Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023102_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-07T02:20:55Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207022059_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-07T02:41:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024154_0_VPWW54_410000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-07T02:41:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024154_0_VPWW53_410000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d6336e559e392d67",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "source": "JMA regular",
+      "published_at": "2026-12-07T02:37:54Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023755_0_VPWP50_460100.xml",
+      "summary": "鹿児島県の奄美地方を除く地域について、気象警報・注意報の警戒・注意事項を時系列で示す情報が掲載された。ただし、本文には個別の警報・注意報の内容や対象時間、地域の詳細がなく、具体的な状況は確認できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "fd9af128b191",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2026-12-07T02:37:54Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023755_0_VPWP50_460100.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ad4a9229463071a9",
+      "title": "アジア太平洋地上実況図",
+      "source": "JMA regular",
+      "published_at": "2026-12-07T02:31:37Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023200_0_VZSA60_010000.xml",
+      "summary": "気象庁の「アジア太平洋地上実況図」に関する資料が掲載された。資料本文には図の画像や気象観測値、対象日時などの説明がなく、アジア太平洋地域の天候や気圧配置について具体的な内容は確認できない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "15b2431a8ded",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "アジア太平洋地上実況図",
+          "source": "JMA regular",
+          "published_at": "2026-12-07T02:31:37Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023200_0_VZSA60_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "713965ccb2627659",
+      "title": "竜巻注意情報（目撃情報付き）",
+      "source": "JMA extra",
+      "published_at": "2026-12-07T02:42:00Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024258_0_VPHW51_450000.xml",
+      "summary": "宮崎県南部山沿いで竜巻などの激しい突風が発生しやすいとして、気象防災速報が出された。雷や急な風の変化など積乱雲接近の兆候があれば頑丈な建物内へ移動し、落雷、ひょう、急な強い雨にも注意するよう呼び掛けている。発表時刻や有効期限は資料にない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "気象"
+      ],
+      "duplicate_group": "880c88a87efb",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "竜巻注意情報（目撃情報付き）",
+          "source": "JMA extra",
+          "published_at": "2026-12-07T02:42:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024258_0_VPHW51_450000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "aea21bd724471341",
+      "title": "竜巻注意情報",
+      "source": "JMA extra",
+      "published_at": "2026-12-07T02:42:00Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024257_0_VPHW50_450000.xml",
+      "summary": "宮崎県南部山沿いで竜巻などの激しい突風が起きやすい気象状況として、竜巻注意情報が発表された。空の様子を確認し、雷や急な風の変化があれば頑丈な建物内へ移動するなど安全を確保し、 落雷、ひょう、急な強い雨にも注意するよう求めている。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "気象"
+      ],
+      "duplicate_group": "571bc07c36e3",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "竜巻注意情報",
+          "source": "JMA extra",
+          "published_at": "2026-12-07T02:42:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024257_0_VPHW50_450000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ab9c5e001c9b419e",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "source": "JMA extra",
+      "published_at": "2026-12-07T02:41:50Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024150_0_VPWW61_410000.xml",
+      "summary": "佐賀県に雷・濃霧注意報が出され、竜巻などの激しい突風、急な強い雨、落雷への注意が呼び掛けられた。資料には発表日時、注意報の対象期間、濃霧の程度や影響地域の詳細が記載されておらず、具体的な見通しは確認できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "3ab4bfe00246",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+          "source": "JMA extra",
+          "published_at": "2026-12-07T02:41:50Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024150_0_VPWW61_410000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "published_at": "2026-12-05T09:00:00Z",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary": "OpenAIと Anthropicは、2026年12月5日に、未公開モデルのテストでインターネット暗号の一部に弱点を発見し、NISTの耐量子暗号標準には影響しないとする共同声明を発表しました。一般市民への差し迫った脅威ではないとして、米政府への報告や移行支援に協力しつつ、両社は自社システムの移行を2027年上半期まで前倒しします。具体的な発見手法や時期は公表していません。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "fca7daa4e1ee",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source": "OpenAI",
+          "published_at": "2026-12-05T09:00:00Z",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c2206fe350d9bcc6",
+      "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-07T00:47:19Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+      "summary": "歌手のAdoさんは2026年12月7日、生成AIで作ったファンアートの投稿を控えるよう英語でXに発信した。他のクリエイターのイラストやアニメをAIに入力して作った画像・GIFも対象で、創作者を傷つけることや創作の置き換えへの懸念を説明。AIの有用性も認めつつ、世界のファンに配慮を求めた。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "生成ai"
+      ],
+      "duplicate_group": "48ab0fc34f60",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-07T00:47:19Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "df20b87487bb6174",
+      "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-07T00:45:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+      "summary": "Omdiaの2026年10月14日公表レポートは、20カ国のソブリンAIベンダー35社を調査。ベンダーの28％はソブリン性の証拠を開示せず、調査対象契約の8割はネットワーク耐障害性を責任範囲外とし、3分の2は義務違反時の補償をサービスクレジットに限定していた。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "bd49565bac4f",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-07T00:45:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "01a11369b0b176a3",
+      "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-06T23:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+      "summary": "みんなの銀行と開発・運営を担うゼロバンク・デザインファクトリーは、LLM利用を一元管理するAIガバナンス基盤を整備。 Kong KonnectとKong AI Gatewayで利用量・費用の可視化や上限設定、監査ログ、個人情報の遮断・マスキングを行う。まず開発者に導入し、将来は従業員や顧客向けAI活用への拡大も検討する。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "ee7fb8cbcf1f",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-06T23:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "34bce75475c2bc7d",
+      "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-06T22:00:00Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+      "summary": "元ドワンゴのエンジニアでデジタル庁の生成AI利用を主導した辻良繁氏は、AIが実装を担う時代には、技術力に加え、課題の本質を捉える力、関係者を巻き込む力、異分野の経験を結び付ける力が重要と説明した。調査ではコードを書く時間は労働時間の約11％、16％、25～35％との例が示された。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "生成ai"
+      ],
+      "duplicate_group": "86f184d40573",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-06T22:00:00Z",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6b3dfd11e408c0dd",
+      "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-06T22:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+      "summary": "関西電力は 「脱JTC」とAIファーストを掲げ、会議資料に批判的な意見を返すAI悪魔の代弁者と、肯定するAI天使を活用。 両者が良い点・悪い点を各3つ示し、議論を促す。経営層の視点を反映したAI社長や、上田晃穂IT戦略室長の分身AIも企画書の事前検討に使うが、最終判断と責任は人が担うとしている。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "51c0a8262f7e",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-06T22:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "dc64f901c500b0e2",
+      "title": "マネタリーベースと日本銀行の取引（11月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-06T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf",
+      "summary": "日本銀行は 2026年12月7日、2026年11月のマネタリーベースと同行取引の統計を公表した。月末残高を億円単位で示すストック表などを掲載しているが、提供された本文では表の数値と項目の対応が崩れており、マネタリーベース総額や各取引の正確な増減額は読み取れない。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 0,
+      "keywords": [
+        "日本銀行"
+      ],
+      "duplicate_group": "fdbda45e6c91",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "マネタリーベースと日本銀行の取引（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-06T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf"
+        },
+        {
+          "title": "オペレーション（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-06T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "002926f0184121ac",
+      "title": "日本銀行の対政府取引（11月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-06T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "summary": "日本銀行は2026年12月7日、11月の政府との取引を公表した。政府短期証券などの引受・売買は各0億円と記載され、国債整理基金向け長期国債の買戻条件付き売却は424,690億円、買戻しはマイナス338,420億円で、月中増減は86,269億円。月末残高は396,261億円だった。",
+      "category": "Japan",
+      "importance_score": 10,
+      "relevance_score": 0,
+      "keywords": [
+        "日本",
+        "政府"
+      ],
+      "duplicate_group": "fe7095bad692",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "日本銀行の対政府取引（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-06T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b9e132af6b67159a",
+      "title": "障害のある方を対象とした募集について",
+      "source": "財務省",
+      "published_at": "2026-12-07T01:30:00Z",
+      "url": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
+      "summary": "財務省の障害者を対象とした募集ページでは、該当する募集は現在行っていないと記載。一方、非常勤の事務補助員は週20時間以上30時間未満で、本庁舎（東京都千代田区霞が関）と会計センター（九段南）を掲載し、事務補佐員は週30時間以上で本庁舎を勤務地としている。募集期限などは資料にない。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "db8690807159",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "障害のある方を対象とした募集について",
+          "source": "財務省",
+          "published_at": "2026-12-07T01:30:00Z",
+          "url": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "3cc6d610e7988d2d",
+      "title": "モンゴルとの租税条約の締結交渉を開始します",
+      "source": "財務省",
+      "published_at": "2026-12-07T01:00:00Z",
+      "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html",
+      "summary": "日本政府はモンゴル政府との租税条約締結に向けた交渉を開始する。財務省の発表によると、交渉は12月8日から実施する予定。条約の対象や具体的な税制上の取り決め、交渉の終了時期については資料に記載されておらず、今後の協議内容は明らかになっていない。",
+      "category": "Tax / Law",
+      "importance_score": 7,
+      "relevance_score": 1,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "914b86b38738",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "モンゴルとの租税条約の締結交渉を開始します",
+          "source": "財務省",
+          "published_at": "2026-12-07T01:00:00Z",
+          "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "9fd49e83bc04f2bd",
+      "title": "国債金利情報(令和8年12月4日)",
+      "source": "財務省",
+      "published_at": "2026-12-07T00:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "財務省が「国債金利情報（令和8年12月4日）」を公表したことを示す資料だが、提供された本文には金利の数値や対象となる国債の年限、前日との比較などが含まれていない。このため、12月4日時点の利回り水準や変動の内容は確認できない。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 4,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "c0ad0dce591f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国債金利情報(令和8年12月4日)",
+          "source": "財務省",
+          "published_at": "2026-12-07T00:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金利"
+        ],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "ad1409c27cbf93b5",
+      "title": "外貨準備等の状況（令和8年11月末現在）",
+      "source": "財務省",
+      "published_at": "2026-12-06T23:50:00Z",
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html",
+      "summary": "財務省によると、2026年11月末の日本の外貨準備高は1兆1,684億5,800万ドルで、10月末から106億6,100万ドル減少した。内訳は外貨9,827億800万ドル、金993億6,400万ドル、SDR599億 4,000万ドルなど。別枠のその他外貨資産は361億9,500万ドルだった。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "21a4d38c68af",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "外貨準備等の状況（令和8年11月末現在）",
+          "source": "財務省",
+          "published_at": "2026-12-06T23:50:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "1c27b01975c4d5e4",
+      "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-06T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
+      "summary": "消費者庁は2026 年12月7日、食品表示基準などを改正する府令案への意見募集を開始した。アレルゲン、消費期限、加熱の要否など食品安全に関わる表示事項が対象で、提出期限は2027年1月12日23時59分。案の具体的な改正内容は資料本文から確認できず、問い合わせは食品表示課が受け付ける。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "意見募集"
+      ],
+      "duplicate_group": "d47ec1efecd5",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-06T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "0cc26e865b82fd4c",
+      "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-06T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+      "summary": "消費者庁は2026年12月7 日、サプリメント食品の規格基準案などについて意見募集を始めた。食品・添加物等の規格基準改正案と、指定成分等含有食品およびサプリメント食品の製造・加工基準案が対象で、根拠は食品衛生法第13条第1項。締切は 2027年1月12日23時59分。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "edeaf5e5203c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-06T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3ae49afd4bd37245",
+      "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-06T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110037&Mode=0",
+      "summary": "消費者庁は2026年12月7日、「乳及び乳製品の成分規格等に関する命令」の一部改正案について意見募集を開始した。根拠法令は食品衛生法第13条第1項で、提出期限は2027 年1月12日23時59分。改正案の詳細は本文に示されておらず、担当は食品衛生基準審査課乳肉水産基準係。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 5,
+      "keywords": [],
+      "duplicate_group": "e85a0b9ed017",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-06T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110037&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [
+          "法令"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "584b4d3c3ab3dac5",
+      "title": "「航空機による爆発物等の輸送基準等を定める告示」及び関係通達の一部改正案に関する意見公募の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-06T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261233&Mode=1",
+      "summary": "国土交通省は2026年12月7日、航空機による爆発物等の輸送基準などの改正に関する意見募集結果を公表し、同日付で告示を公布した。意見は5件で、意見を踏まえた案の実質的修正はなかった。施行時に輸送中の物件への経過措置を追加し、形式的な修正も行った。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 4,
+      "keywords": [],
+      "duplicate_group": "c3698d870a27",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「航空機による爆発物等の輸送基準等を定める告示」及び関係通達の一部改正案に関する意見公募の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-06T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261233&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "66b31792d9794b12",
+      "title": "「平成２３年人事院公示第１８号の一部を改正する人事院公示案」及び「平成２６年人事院公示第２２号の一部を改正する人事院公示案」の概要に対するパブリックコメント（意見公募手続）の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-06T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=050202607&Mode=1",
+      "summary": "人事院は 2026年12月7日、平成23年および平成26年の人事院公示の一部改正案に関する意見募集結果を公表し、改正公示を公布した。募集期間は10月20日から11月18日までで、意見は9件。意見を受けた案の修正はなかった。改正対象は採用試験に関する規則の別表と条項。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "736d18e69528",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「平成２３年人事院公示第１８号の一部を改正する人事院公示案」及び「平成２６年人事院公示第２２号の一部を改正する人事院公示案」の概要に対するパブリックコメント（意見公募手続）の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-06T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=050202607&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "TREND UP",
+      "theme": "気象",
+      "yesterday": "3件",
+      "today": "5件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "生成ai",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "AI Policy and Products",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "日本銀行",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "Central Bank Policy",
+      "yesterday": "0件",
+      "today": "3件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Financial Markets",
+      "yesterday": "重要度 6",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "日本",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "政府",
+      "yesterday": "重要度 7",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Tax / Law",
+      "yesterday": "重要度 3",
+      "today": "重要度 5",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "税",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "TREND UP",
+      "title": "気象",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "生成ai",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "AI Policy and Products",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "日本銀行",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "Central Bank Policy",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "日本",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "税",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "5件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}

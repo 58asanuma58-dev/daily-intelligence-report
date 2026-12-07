@@ -1,0 +1,422 @@
+[
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-07T02:40:53Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024056_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象警報・注意報時系列情報（Ｒ０６）",
+    "source": "JMA regular",
+    "published_at": "2026-12-07T02:37:54Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023755_0_VPWP50_460100.xml",
+    "summary": "【鹿児島県（奄美地方を除く）警戒・注意事項時系列情報】"
+  },
+  {
+    "title": "アジア太平洋地上実況図",
+    "source": "JMA regular",
+    "published_at": "2026-12-07T02:31:37Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023200_0_VZSA60_010000.xml",
+    "summary": "【アジア太平洋地上実況図】"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-07T02:30:59Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207023102_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-07T02:20:55Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207022059_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "竜巻注意情報（目撃情報付き）",
+    "source": "JMA extra",
+    "published_at": "2026-12-07T02:42:00Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024258_0_VPHW51_450000.xml",
+    "summary": "【宮崎県気象防災速報（竜巻注意）】宮崎県南部山沿いは、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。"
+  },
+  {
+    "title": "竜巻注意情報",
+    "source": "JMA extra",
+    "published_at": "2026-12-07T02:42:00Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024257_0_VPHW50_450000.xml",
+    "summary": "【宮崎県気象防災速報（竜巻注意）】宮崎県南部山沿いは、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-07T02:41:53Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024154_0_VPWW54_410000.xml",
+    "summary": "【佐賀県気象警報・注意報】佐賀県では、土砂災害や強風、竜巻などの激しい突風、落雷に注意してください。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2026-12-07T02:41:53Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024154_0_VPWW53_410000.xml",
+    "summary": "【佐賀県気象警報・注意報】佐賀県では、土砂災害や強風、竜巻などの激しい突風、落雷に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+    "source": "JMA extra",
+    "published_at": "2026-12-07T02:41:50Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261207024150_0_VPWW61_410000.xml",
+    "summary": "【佐賀県雷・濃霧注意報】佐賀県では、竜巻などの激しい突風や急な強い雨、落雷に注意してください。"
+  },
+  {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "source": "OpenAI",
+    "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+  },
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "source": "OpenAI",
+    "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "source": "OpenAI",
+    "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  {
+    "title": "How we measure alignment",
+    "source": "OpenAI",
+    "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "source": "OpenAI",
+    "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "summary": ""
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 01 Dec 2026 16:58:29 +0000",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 24 Nov 2026 13:07:53 +0000",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+  },
+  {
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "source": "Google DeepMind",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
+  },
+  {
+    "title": "Introducing Gemini 4 Neon",
+    "source": "Google DeepMind",
+    "published_at": "Wed, 18 Nov 2026 21:35:43 +0000",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+    "summary": ""
+  },
+  {
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "source": "Google AI",
+    "published_at": "Thu, 03 Dec 2026 18:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "summary": "Mid-conversation instruction and tool changes preview"
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "source": "Google AI",
+    "published_at": "Thu, 03 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "source": "Google AI",
+    "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right."
+  },
+  {
+    "title": "How agents are reshaping software engineering",
+    "source": "Google AI",
+    "published_at": "Mon, 30 Nov 2026 17:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "source": "Google AI",
+    "published_at": "Mon, 30 Nov 2026 15:00:00 +0000",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\" />Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+    "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+    "source": "ITmedia AI＋",
+    "published_at": "Mon, 07 Dec 2026 09:47:19 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+    "summary": "「生成AIを使って制作したファンアートの投稿はご遠慮ください。クリエイターの方々を傷つけることになります」"
+  },
+  {
+    "title": "“自称ソブリンAI”のあきれた実態　「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+    "source": "ITmedia AI＋",
+    "published_at": "Mon, 07 Dec 2026 09:45:00 +0900",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+    "summary": "ソブリンAIを選ぶ際、ベンダーがうたうソブリン性をどこまで信頼できるのか。データの保管場所だけではなく、契約やネットワークにも目を向ける必要があるのはなぜか。Omdiaの調査から探る。"
+  },
+  {
+    "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+    "source": "ITmedia AI＋",
+    "published_at": "Mon, 07 Dec 2026 08:00:00 +0900",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+    "summary": "みんなの銀行と、同行のシステム開発・運営を担うゼロバンク・デザインファクトリーは、AI駆動開発の拡大に伴うLLMの利用コストの増加や、監査への対応といった課題を解決するために、LLMへのアクセスを一元管理する基盤を整備している。どのような仕組みなのか。"
+  },
+  {
+    "title": "「書ける言語」はもう武器にならない？　元ニコ動のエンジニアが語るAI時代の生存戦略",
+    "source": "ITmedia AI＋",
+    "published_at": "Mon, 07 Dec 2026 07:00:00 +0900",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+    "summary": "生成AIがコーディングを担うようになり、使える言語やツールだけではエンジニアの強みを語りにくくなった。研究開発から事業づくりまで経験してきた元ニコニコ動画のエンジニアが、AI時代にこそ価値が上がるスキルの正体を語る。"
+  },
+  {
+    "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」　“脱JTC”目指すユニークなDX戦略とは？",
+    "source": "ITmedia AI＋",
+    "published_at": "Mon, 07 Dec 2026 07:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+    "summary": "関西電力が“脱JTC”を目指している。AIファーストを掲げ、会議に「AI悪魔」を召喚するなどユニークな取り組みを実行する同社。変革の道筋を、IT戦略室長が語る。"
+  },
+  {
+    "title": "ƒXƒ‚[ƒ‹ƒRƒ“ƒZƒbƒVƒ‡ƒ“ƒvƒ‰ƒbƒgƒtƒH[ƒ€`ŽYEŠŻE‹ŕ‚Ě˜AŒg‚É‚ć‚é’nˆć‰Ű‘č‰đŒˆ‚ÉŒü‚Ż‚Ä`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo21_hh_000315.html",
+    "summary": ""
+  },
+  {
+    "title": "‘ć‚QŠú ‘ć‚Q‰ńu‘“yŒđ’ĘƒWƒFƒ“ƒ_[ƒlƒbƒgƒ[ƒN‰ď‹cŁ‚đŠJĂ‚ľ‚Ü‚ˇI`‹ĆŠE‚Ě˜g‚đ’´‚ŚA’N‚ŕ‚Ş—˜—p‚ľ‚â‚ˇ‚­“­‚Ť‚â‚ˇ‚˘‘“yŒđ’Ę•Ş–ě‚đl‚Ś‚é`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000448.html",
+    "summary": ""
+  },
+  {
+    "title": "“S“š—A‘—“ŒvŒŽ•ńiŠT—vji—ß˜a8”Ni2026”Nj7ŒŽ•Şj",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/joho05_hh_000930.html",
+    "summary": ""
+  },
+  {
+    "title": "‹B‚É‚¨‚Ż‚é•¨—ŹŽ–‹Ć‚Ö‚Ě“ú–{Šé‹Ć‚ĚŽQ“ü‚đŽx‰‡‚ľ‚Ü‚ˇ`‹BƒVƒhƒj[“sŽsŒ—‚Ě•¨—ŹŽ{Ý•s‘Ť‰đÁ‚ÉvŒŁ`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo05_hh_000428.html",
+    "summary": ""
+  },
+  {
+    "title": "’nˆć‰ż’l‹¤‘n ŽYŠŻŠwƒvƒ‰ƒbƒgƒtƒH[ƒ€‚ĚŠJÝ‚É‚Â‚˘‚Ä`u’nˆć‚Ć‚­‚ç‚ľ‚Ěƒp[ƒgƒi[vŽ{ôƒpƒbƒP[ƒWA‚R‚Â–Ú‚ĚŽ{ô‚Ş‚˘‚ć‚˘‚ćƒXƒ^[ƒgI`",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-04T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo16_hh_000001_00130.html",
+    "summary": ""
+  },
+  {
+    "title": "マネタリーベースと日本銀行の取引（11月）",
+    "source": "日本銀行",
+    "published_at": "Mon, 07 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/mbt/mbt2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "日本銀行の対政府取引（11月）",
+    "source": "日本銀行",
+    "published_at": "Mon, 07 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "オペレーション（11月）",
+    "source": "日本銀行",
+    "published_at": "Mon, 07 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "日銀当座預金増減要因（12月見込み）",
+    "source": "日本銀行",
+    "published_at": "Thu, 03 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "日本銀行が保有する国債の銘柄別残高",
+    "source": "日本銀行",
+    "published_at": "Wed, 02 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "年末年始休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "Tue, 17 Nov 2026 06:27:57 +0000",
+    "url": "https://www.nishinihon-reins.or.jp/news/13-33/",
+    "summary": "機構事務局は、令和8年12月29日（火）〜令和9年1月4日（月）を休業とさせていただきます。 令和9…<a href=\"https://www.nishinihon-reins.or.jp/news/13-33/\">続きを読む</a>"
+  },
+  {
+    "title": "夏季休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/1391/",
+    "summary": "機構事務局は、令和8年8月13日（木）〜令和8年8月17日（月）を休業とさせていただきます。 令和8…<a href=\"https://www.nishinihon-reins.or.jp/news/1391/\">続きを読む</a>"
+  },
+  {
+    "title": "機構インフォメーション・情報公開資料更新のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/2507-2/",
+    "summary": "機構インフォメーション・情報公開資料を更新いたしました。 西日本不動産流通機構の概要・役員名簿・会員…<a href=\"https://www.nishinihon-reins.or.jp/news/2507-2/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1339/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1339/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1336/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1336/\">続きを読む</a>"
+  },
+  {
+    "title": "障害のある方を対象とした募集について",
+    "source": "財務省",
+    "published_at": "Mon, 07 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
+    "summary": ""
+  },
+  {
+    "title": "モンゴルとの租税条約の締結交渉を開始します",
+    "source": "財務省",
+    "published_at": "Mon, 07 Dec 2026 10:00:00 +0900",
+    "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html",
+    "summary": ""
+  },
+  {
+    "title": "国債金利情報(令和8年12月4日)",
+    "source": "財務省",
+    "published_at": "Mon, 07 Dec 2026 09:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "summary": ""
+  },
+  {
+    "title": "外貨準備等の状況（令和8年11月末現在）",
+    "source": "財務省",
+    "published_at": "Mon, 07 Dec 2026 08:50:00 +0900",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html",
+    "summary": ""
+  },
+  {
+    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+    "source": "財務省",
+    "published_at": "Fri, 04 Dec 2026 18:00:00 +0900",
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+    "summary": ""
+  },
+  {
+    "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-06T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
+    "summary": "案の公示日：2026/12/07<br />受付締切日時：2027/01/12 23:59<br />カテゴリー：国民生活の安全・安心の確保<br />問合せ先（所管省庁・部局名等）：消費者庁食品表示課\n03-3507-9138<br />"
+  },
+  {
+    "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-06T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+    "summary": "案の公示日：2026/12/07<br />受付締切日時：2027/01/12 23:59<br />カテゴリー：国民生活の安全・安心の確保<br />問合せ先（所管省庁・部局名等）：消費者庁　食品衛生基準審査課\n電話：03-3507-9351<br />"
+  },
+  {
+    "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-06T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110037&Mode=0",
+    "summary": "案の公示日：2026/12/07<br />受付締切日時：2027/01/12 23:59<br />カテゴリー：国民生活の安全・安心の確保<br />問合せ先（所管省庁・部局名等）：消費者庁食品衛生基準審査課乳肉水産基準係\n電話：03-3507-9351<br />"
+  },
+  {
+    "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-04T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
+    "summary": "案の公示日：2026/12/05<br />受付締切日時：2027/01/03 23:59<br />カテゴリー：観光<br />問合せ先（所管省庁・部局名等）：観光庁国際観光部国際観光課<br />"
+  },
+  {
+    "title": "結核医療の基準の一部を改正する件（案）について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-04T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
+    "summary": "案の公示日：2026/12/05<br />受付締切日時：2027/01/04 00:00<br />カテゴリー：厚生<br />問合せ先（所管省庁・部局名等）：厚生労働省健康・生活衛生局感染症対策部感染症対策課\n03-5253-1111　内線8055<br />"
+  },
+  {
+    "title": "「航空機による爆発物等の輸送基準等を定める告示」及び関係通達の一部改正案に関する意見公募の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-06T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261233&Mode=1",
+    "summary": "結果の公示日：2026/12/07<br />案の公示日：2026/09/24<br />受付締切日時：2026/10/27 00:00<br />命令等の公布日：2026/12/07<br />提出意見数：5<br />カテゴリー：航空<br />問合せ先（所管省庁・部局名等）：国土交通省航空局安全部安全政策課<br />"
+  },
+  {
+    "title": "「平成２３年人事院公示第１８号の一部を改正する人事院公示案」及び「平成２６年人事院公示第２２号の一部を改正する人事院公示案」の概要に対するパブリックコメント（意見公募手続）の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-06T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=050202607&Mode=1",
+    "summary": "結果の公示日：2026/12/07<br />案の公示日：2026/10/20<br />受付締切日時：2026/11/18 23:59<br />命令等の公布日：2026/12/07<br />提出意見数：9<br />カテゴリー：国家公務員<br />問合せ先（所管省庁・部局名等）：人事院事務総局人材局企画課制度第一班\nＴＥＬ：０３－３５８１－５３１１<br />"
+  },
+  {
+    "title": "先進船舶の導入等の促進に関する基本方針の一部を改正する告示案に関する意見募集結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-03T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261031&Mode=1",
+    "summary": "結果の公示日：2026/12/04<br />案の公示日：2026/08/13<br />受付締切日時：2026/09/14 23:59<br />命令等の公布日：2026/12/01<br />提出意見数：7<br />カテゴリー：海運<br />問合せ先（所管省庁・部局名等）：国土交通省海事局船舶産業課<br />"
+  },
+  {
+    "title": "第４期スポーツ基本計画（中間報告）に関するパブリック・コメント（意見公募手続）の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-03T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001501&Mode=1",
+    "summary": "結果の公示日：2026/12/04<br />案の公示日：2026/07/28<br />受付締切日時：2026/08/26 23:59<br />命令等の公布日：2026/12/04<br />提出意見数：204<br />カテゴリー：その他<br />問合せ先（所管省庁・部局名等）：スポーツ庁政策課企画調整室　\n電話：03-5253-4111（内線3777）<br />"
+  },
+  {
+    "title": "土壌溶出量基準に適合しない汚染状態にある土壌が要措置区域内の帯水層に接する場合における土地の形質の変更の施行方法の基準を定める件の一部改正案等に対する意見募集（パブリック・コメント）の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-03T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260056&Mode=1",
+    "summary": "結果の公示日：2026/12/04<br />案の公示日：2026/09/03<br />受付締切日時：2026/10/03 00:00<br />命令等の公布日：2026/12/04<br />提出意見数：88<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：環境省水・大気環境局環境管理課環境汚染対策室<br />"
+  }
+]

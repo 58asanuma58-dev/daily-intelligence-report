@@ -1,0 +1,21 @@
+02:48:27 INFO root START Daily Intelligence Report
+02:48:27 INFO fetcher SOURCE OK JMA regular: 5 articles
+02:48:27 INFO fetcher SOURCE OK JMA extra: 5 articles
+02:48:28 INFO fetcher SOURCE OK OpenAI: 5 articles
+02:48:28 INFO fetcher SOURCE OK Google DeepMind: 5 articles
+02:48:28 INFO fetcher SOURCE OK Google AI: 5 articles
+02:48:29 INFO fetcher SOURCE OK ITmedia AI＋: 5 articles
+02:48:29 INFO fetcher SOURCE OK 国土交通省プレスリリース: 5 articles
+02:48:30 INFO fetcher SOURCE OK 日本銀行: 5 articles
+02:48:30 INFO fetcher SOURCE OK 西日本REINS: 5 articles
+02:48:34 INFO fetcher SOURCE OK 財務省: 5 articles
+02:48:34 INFO fetcher SOURCE OK e-Gov 意見募集全件: 5 articles
+02:48:34 INFO fetcher SOURCE OK e-Gov 結果公示全件: 5 articles
+02:48:34 INFO root RAW SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/raw/2026-12-07.json (60 articles)
+02:48:34 INFO root PROCESSED recent=28 excluded=32 grouped=23 duplicates_merged=5
+02:49:09 INFO summarizer SUMMARY ATTEMPT 1 valid=23 pending=0
+02:49:09 INFO summarizer SUMMARIES provider=copilot generated=23 fallback=0
+02:49:09 INFO root HTML GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/html/daily-intelligence-2026-12-07.html
+02:49:10 INFO root PDF GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/pdf/daily-intelligence-2026-12-07.pdf
+02:49:10 INFO root HISTORY SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/history/2026-12-07.json
+02:49:10 INFO root COMPLETE
