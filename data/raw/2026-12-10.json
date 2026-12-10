@@ -1,0 +1,422 @@
+[
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-10T09:50:49Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210095051_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象警報・注意報時系列情報（Ｒ０６）",
+    "source": "JMA regular",
+    "published_at": "2026-12-10T09:44:10Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094411_0_VPWP50_220000.xml",
+    "summary": "【静岡県警戒・注意事項時系列情報】"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-10T09:40:48Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094051_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-10T09:30:49Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210093051_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+    "source": "JMA regular",
+    "published_at": "2026-12-10T09:20:50Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210092052_0_VPWS50_010000.xml",
+    "summary": "【警戒・注意事項集約定時通報】"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2026-12-10T09:42:59Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094300_0_VPWW53_220000.xml",
+    "summary": "【静岡県気象警報・注意報】伊豆では、強風に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-10T09:42:59Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094300_0_VPWW54_220000.xml",
+    "summary": "【静岡県気象警報・注意報】伊豆では、強風に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（暴風）",
+    "source": "JMA extra",
+    "published_at": "2026-12-10T09:42:45Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094246_0_VPWW58_220000.xml",
+    "summary": "【静岡県暴風（雪）警報・注意報】伊豆では、強風に注意してください。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2026-12-10T09:20:04Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210092005_0_VPWW53_320000.xml",
+    "summary": "【島根県気象警報・注意報】隠岐では、高波や落雷に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-10T09:20:04Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261210092004_0_VPWW54_320000.xml",
+    "summary": "【島根県気象警報・注意報】隠岐では、高波や落雷に注意してください。"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "source": "OpenAI",
+    "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "source": "OpenAI",
+    "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "source": "OpenAI",
+    "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "source": "OpenAI",
+    "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+  },
+  {
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "source": "OpenAI",
+    "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+  },
+  {
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 08 Dec 2026 14:20:38 +0000",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "summary": ""
+  },
+  {
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "summary": ""
+  },
+  {
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 01 Dec 2026 16:58:29 +0000",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+  },
+  {
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 24 Nov 2026 13:07:53 +0000",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra."
+  },
+  {
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "source": "Google DeepMind",
+    "published_at": "Mon, 23 Nov 2026 16:59:40 +0000",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry."
+  },
+  {
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "source": "Google AI",
+    "published_at": "Wed, 09 Dec 2026 22:30:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+  },
+  {
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "source": "Google AI",
+    "published_at": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp\" />Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+  },
+  {
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "source": "Google AI",
+    "published_at": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\" />Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+  },
+  {
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "source": "Google AI",
+    "published_at": "Tue, 08 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\" />Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "source": "Google AI",
+    "published_at": "Mon, 07 Dec 2026 18:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "summary": "Abstract intersecting boxes"
+  },
+  {
+    "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 10 Dec 2026 18:00:00 +0900",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+    "summary": "Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。"
+  },
+  {
+    "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 10 Dec 2026 17:15:00 +0900",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+    "summary": "経済産業省のAI産業戦略担当者が「フィジカルAIを一丁目一番地として頑張っていく」と語った。産官学を挙げたAI開発は、さながら総力戦の様相を呈している。GENIACやノエトラなど“最強の布陣”の全容は？"
+  },
+  {
+    "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように　27年1月9日までの試験提供",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 10 Dec 2026 13:33:20 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+    "summary": "Googleは、「Hermes Agent」や「OpenClaw」など特定のサードパーティAIエージェントで、個人向けの最上位プラン「Google AI Ultra」の利用枠が使えるようになったと発表した。"
+  },
+  {
+    "title": "「AIエージェント」を他社はどう生かしている？　全国62事例の「用途＆サービス名」Excelリスト",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 10 Dec 2026 13:00:00 +0900",
+    "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+    "summary": "他社はAIエージェントにどのような業務を任せているのか。利用しているサービスは何か。こうした疑問に応えるために、アイスマイリーが全国の導入・実証事例を整理した資料の無料提供を始めた。その内容とは。"
+  },
+  {
+    "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに　法人向け各プランに順次展開",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 10 Dec 2026 09:47:46 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+    "summary": "Google Cloudは、クラウドで動作するマルチエージェントツール「Gemini agent」と、業務特化エージェント「minis」を「Google Workspace」の法人向けプランに順次展開すると発表した。"
+  },
+  {
+    "title": "海外の都市交通分野におけるJCM方法論の構築に向けた検討を進めます！〜令和８年度 第２回TODプロジェクトにおけるJCMを考慮した温室効果ガス削減効果に関する検討会の開催について〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-10T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo07_hh_000830.html",
+    "summary": ""
+  },
+  {
+    "title": "公共交通機関のバリアフリー整備のあり方について議論します〜「令和８年度第１回公共交通機関のバリアフリー基準等に関する検討会」の開催〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-10T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000450.html",
+    "summary": ""
+  },
+  {
+    "title": "建設工事受注動態統計調査報告（令和８年10月分）",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-10T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/joho04_hh_001408.html",
+    "summary": ""
+  },
+  {
+    "title": "建築物リフォーム・リニューアル調査報告（令和８年度第２四半期受注分）",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-10T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/joho04_hh_001407.html",
+    "summary": ""
+  },
+  {
+    "title": "令和８年度第３回中央建築士審査会を開催します〜一級建築士試験「設計製図の試験」の合格基準等を審議〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-10T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/house05_hh_001171.html",
+    "summary": ""
+  },
+  {
+    "title": "フェイルの発生状況（11月）",
+    "source": "日本銀行",
+    "published_at": "Thu, 10 Dec 2026 16:30:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "（論文）金融研究所DPSの掲載について",
+    "source": "日本銀行",
+    "published_at": "Thu, 10 Dec 2026 11:00:00 +0900",
+    "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+    "summary": ""
+  },
+  {
+    "title": "企業物価指数（11月）",
+    "source": "日本銀行",
+    "published_at": "Thu, 10 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "マネーストック（11月）",
+    "source": "日本銀行",
+    "published_at": "Wed, 09 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
+    "source": "日本銀行",
+    "published_at": "Tue, 08 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
+    "summary": ""
+  },
+  {
+    "title": "年末年始休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "Tue, 17 Nov 2026 06:27:57 +0000",
+    "url": "https://www.nishinihon-reins.or.jp/news/13-33/",
+    "summary": "機構事務局は、令和8年12月29日（火）〜令和9年1月4日（月）を休業とさせていただきます。 令和9…<a href=\"https://www.nishinihon-reins.or.jp/news/13-33/\">続きを読む</a>"
+  },
+  {
+    "title": "夏季休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/1391/",
+    "summary": "機構事務局は、令和8年8月13日（木）〜令和8年8月17日（月）を休業とさせていただきます。 令和8…<a href=\"https://www.nishinihon-reins.or.jp/news/1391/\">続きを読む</a>"
+  },
+  {
+    "title": "機構インフォメーション・情報公開資料更新のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/2507-2/",
+    "summary": "機構インフォメーション・情報公開資料を更新いたしました。 西日本不動産流通機構の概要・役員名簿・会員…<a href=\"https://www.nishinihon-reins.or.jp/news/2507-2/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1339/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1339/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1336/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1336/\">続きを読む</a>"
+  },
+  {
+    "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+    "source": "財務省",
+    "published_at": "Thu, 10 Dec 2026 15:15:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+    "summary": ""
+  },
+  {
+    "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+    "source": "財務省",
+    "published_at": "Thu, 10 Dec 2026 13:00:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+    "summary": ""
+  },
+  {
+    "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+    "source": "財務省",
+    "published_at": "Thu, 10 Dec 2026 12:35:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+    "summary": ""
+  },
+  {
+    "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+    "source": "財務省",
+    "published_at": "Thu, 10 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+    "summary": ""
+  },
+  {
+    "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+    "source": "財務省",
+    "published_at": "Thu, 10 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+    "summary": ""
+  },
+  {
+    "title": "電気通信事業報告規則の一部を改正する省令案に対する意見募集",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210812&Mode=0",
+    "summary": "案の公示日：2026/12/10<br />受付締切日時：2027/01/13 23:59<br />カテゴリー：電気通信<br />問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部料金サービス課\n電話：０３ー５２５３－５８４５<br />"
+  },
+  {
+    "title": "「特定個人情報保護評価に関する規則の一部を改正する規則（案）」及び「特定個人情報保護評価指針の一部を改正する件（案）」に関する意見募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000137&Mode=0",
+    "summary": "案の公示日：2026/12/10<br />受付締切日時：2027/01/08 23:59<br />カテゴリー：国民生活の安全・安心の確保<br />問合せ先（所管省庁・部局名等）：個人情報保護委員会事務局（監視・監督室保護評価班）\n03-6457-9680（代表）<br />"
+  },
+  {
+    "title": "候補成分のスイッチOTC化に関する御意見の募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260285&Mode=0",
+    "summary": "案の公示日：2026/12/10<br />受付締切日時：2027/01/09 00:00<br />カテゴリー：厚生<br />問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬品審査管理課\n電話：０３－５２５３－１１１１（内線２７３８）<br />"
+  },
+  {
+    "title": "放射性同位元素等の規制に関する法律施行規則の一部を改正する規則（案）等に対する意見公募について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=198026106&Mode=0",
+    "summary": "案の公示日：2026/12/10<br />受付締切日時：2027/01/09 00:00<br />カテゴリー：工業<br />問合せ先（所管省庁・部局名等）：原子力規制庁　長官官房放射線防護グループ放射線規制部門\n電話（直通）：03-5114-2155<br />"
+  },
+  {
+    "title": "放射性同位元素等の規制に関する法律施行規則の一部を改正する規則（案）等に対する意見公募について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=198026203&Mode=0",
+    "summary": "案の公示日：2026/12/10<br />受付締切日時：2027/01/09 00:00<br />カテゴリー：工業<br />問合せ先（所管省庁・部局名等）：原子力規制庁　長官官房放射線防護グループ放射線規制部門\n電話（直通）：03-5114-2155<br />"
+  },
+  {
+    "title": "商標法施行規則の一部を改正する省令案に対する意見募集の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=630300002&Mode=1",
+    "summary": "結果の公示日：2026/12/10<br />案の公示日：2026/09/18<br />受付締切日時：2026/10/19 23:59<br />命令等の公布日：2026/12/11<br />提出意見数：3<br />カテゴリー：産業一般<br />問合せ先（所管省庁・部局名等）：特許庁審査業務部商標課商標国際分類室\n電話：03-3581-1101（内線2836）<br />"
+  },
+  {
+    "title": "類似商品・役務審査基準〔国際分類第13-2027版対応〕（案）に対する意見募集の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=630300001&Mode=1",
+    "summary": "結果の公示日：2026/12/10<br />案の公示日：2026/09/18<br />受付締切日時：2026/10/19 23:59<br />命令等の公布日：2026/12/11<br />提出意見数：7<br />カテゴリー：産業一般<br />問合せ先（所管省庁・部局名等）：特許庁審査業務部商標課商標国際分類室\n電話：03-3581-1101（内線2836）<br />"
+  },
+  {
+    "title": "高等学校等就学支援金の支給に関する法律施行規則（平成22年文部科学省令第13号）の一部改正について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-09T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001517&Mode=1",
+    "summary": "結果の公示日：2026/12/10<br />案の公示日：<br />受付締切日時：<br />命令等の公布日：2026/12/10<br />提出意見数：0<br />カテゴリー：教育<br />問合せ先（所管省庁・部局名等）：文部科学省初等中等教育局高等学校振興課高校修学支援室　\n電話：03-5253-4111（内線3578）<br />"
+  },
+  {
+    "title": "「企業結合審査に関する独占禁止法の運用指針」の改定について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-08T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=110200065&Mode=1",
+    "summary": "結果の公示日：2026/12/09<br />案の公示日：2026/07/17<br />受付締切日時：2026/08/31 18:00<br />命令等の公布日：2026/12/09<br />提出意見数：29<br />カテゴリー：経済財政政策<br />問合せ先（所管省庁・部局名等）：公正取引委員会事務総局経済取引局企業結合課\n電話　０３－３５８１－３７１９<br />"
+  },
+  {
+    "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令（案）に関する意見募集の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-08T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000239&Mode=1",
+    "summary": "結果の公示日：2026/12/09<br />案の公示日：2026/09/16<br />受付締切日時：2026/10/15 23:59<br />命令等の公布日：2026/12/09<br />提出意見数：4<br />カテゴリー：社会福祉<br />問合せ先（所管省庁・部局名等）：こども家庭庁支援局参事官（こども性暴力防止担当）付<br />"
+  }
+]

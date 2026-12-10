@@ -1,0 +1,1801 @@
+{
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T18:54:28+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 12,
+    "articles_before_grouping": 48,
+    "story_groups": 36,
+    "duplicates_merged": 12,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "2879aa5ab4a7adcd",
+      "title": "気象警報・注意報（Ｒ０６）（暴風）",
+      "source": "JMA extra",
+      "published_at": "2026-12-10T09:42:45Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094246_0_VPWW58_220000.xml",
+      "summary": "気象庁は静岡県の暴風（雪）警報・注意報として、伊豆地方に強風への注意を呼びかけています。資料には発表時刻や警報・注意報の区分、風の強さや継続時間などの詳細は記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "a46880e11f68",
+      "is_watchlist": true,
+      "duplicate_count": 8,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-10T09:50:49Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210095051_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-10T09:40:48Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094051_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-10T09:30:49Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210093051_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-10T09:20:50Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210092052_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-10T09:42:59Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094300_0_VPWW54_220000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-10T09:42:45Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094246_0_VPWW58_220000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-10T09:20:04Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210092005_0_VPWW53_320000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-10T09:20:04Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210092004_0_VPWW54_320000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b6d22a0f3e50c9ad",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "source": "JMA regular",
+      "published_at": "2026-12-10T09:44:10Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094411_0_VPWP50_220000.xml",
+      "summary": "気象庁の静岡県警戒・注意事項の時系列情報が掲載されていますが、本文には見出し以外の具体的な内容がありません。対象地域ごとの警報・注意報の種類、発表・解除時刻、気象状況は資料から確認できません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "3eaa53eb3107",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2026-12-10T09:44:10Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094411_0_VPWP50_220000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c6d3371441b978d7",
+      "title": "気象特別警報・警報・注意報",
+      "source": "JMA extra",
+      "published_at": "2026-12-10T09:42:59Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094300_0_VPWW53_220000.xml",
+      "summary": "気象庁は静岡県の気象警報・注意報で、伊豆地方に強風への注意を呼びかけています。資料には発表日時や風の予想、注意が必要な期間、ほかの地域の状況は示されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "e4fbcb3ba9a1",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-10T09:42:59Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261210094300_0_VPWW53_220000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報",
+          "特別警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source": "OpenAI",
+      "published_at": "2026-12-09T18:00:00Z",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "summary": "OpenAIは2026年12月9日、Moonshotと協力し、暴力に関する懸念があるChatGPTの会話に早期介入する対策を発表しました。会話内の警告、会話の終了と相談先の案内、継続的な懸念利用に対する24時間の一時停止などを導入します。暴力を話題にするだけでは会話終了の対象ではなく、記事本文は途中で途切れているため、運用の詳細は確認できません。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "e9907bd3dff5",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "source": "OpenAI",
+          "published_at": "2026-12-09T18:00:00Z",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8e6b1c07d0ac437b",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "source": "OpenAI",
+      "published_at": "2026-12-09T16:00:00Z",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "summary": "OpenAIは2026年12月9日、マツダと自動車設計にAIエージェント「Astra」を活用する取り組みを紹介しました。衝突時にエネルギーを吸収する部品のシミュレーションでは、初期形状より吸収エネルギーがほぼ2倍の設計を見つけ、空力検証では約24時間で数十案を試し、量産パネルより局所圧力損失を12.8％低減しました。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "b17177977309",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "source": "OpenAI",
+          "published_at": "2026-12-09T16:00:00Z",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d07834eb3d561c92",
+      "title": "How much water and electricity does AI use?",
+      "source": "OpenAI",
+      "published_at": "2026-12-09T09:00:00Z",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary": "OpenAIは2026年12 月9日、2026年7月の実リクエストとデータセンター記録を基に、ChatGPTとCodexの問い合わせに伴う電力・水使用量などを推計した調査結果を公表しました。電力は中央値0.33Wh、平均2.9Whとし、データセンターでの水消費は中央値0.002mL、平均0.97mLと報告しています。問い合わせの複雑さや測定範囲で結果が変わり、記事本文は途中で終わっています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "e350bd19530b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "How much water and electricity does AI use?",
+          "source": "OpenAI",
+          "published_at": "2026-12-09T09:00:00Z",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "OpenAI",
+      "published_at": "2026-12-08T18:00:00Z",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "summary": "OpenAIは2026年12月8日、Searchlight Cyberと.NET上の脆弱性「NemesIIS」を調査し、Exchange ServerとSharePoint Serverで影響の違いを確認したと発表しました。検証したExchangeでは未認証のコード実行が可能で、SharePointではサイト内容を編集できるアカウントが必要でした。両社は MicrosoftとCISAに報告し、修正公開までの暫定対策も検証しましたが、記事末尾が欠けておりパッチの詳細は不明です。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "software"
+      ],
+      "duplicate_group": "f27acd0b22f9",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "source": "OpenAI",
+          "published_at": "2026-12-08T18:00:00Z",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "bc6025967d0f52e6",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-08T14:20:38Z",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "summary": "Google DeepMindは画像生成・編集モデル「Nano Banana 3」を発表し、画像内の物体を個別に編集したり、レイヤーに分けたりする機能を紹介しました。透明背景、複数回の編集での人物や構図の一貫性、最大8Kへの拡大にも対応し、GeminiアプリやGoogle AI Studioなどで提供を開始するとしています。 利用できる機能は製品ごとに異なります。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "09505c2c3ab4",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-08T14:20:38Z",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "24af17d4f6e9c01a",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "source": "Google AI",
+      "published_at": "2026-12-09T22:30:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Googleは新たな試験提供を開始し、Google AI Ultra契約者が対応する外部コーディングエージェントからGemini 4モデルを利用できるようにしました。対象はAmp、 Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piで、専用の月間利用枠を適用し、Antigravityなどの既存枠には影響しません。試験は2027年1月9日までとされ、接続には各アプリの設定から個人のGoogleアカウントを連携します。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "f81c7bb1499d",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "source": "Google AI",
+          "published_at": "2026-12-09T22:30:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "68198ff7b36f8691",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "source": "Google AI",
+      "published_at": "2026-12-09T17:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "summary": "Google Researchは南アフリカ大統領府、ステレンボッシュ大学の Policy Innovation Labと、政策担当者向けAI研究支援ツール「Policy Compass」を共同設計します。プレトリアで2年間の研究連携と実証の場を設け、公開データを使った政策案の検証や経済影響の評価を探ります。情報源の追跡可能性や人間が最終判断することを重視し、非公式経済の把握に地理空間モデルも検討します。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 2,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "836c0cf782f4",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "source": "Google AI",
+          "published_at": "2026-12-09T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8930167b62139fb9",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "source": "Google AI",
+      "published_at": "2026-12-08T17:00:00Z",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "summary": "Googleは画像生成・編集モデル「Nano Banana 3」をGoogle検索で世界向けに順次提供すると発表しました。利用者は検索で画像を生成するほか、AI モードへの画像アップロードやGoogleレンズの作成機能から編集できます。対象は対応地域・言語でログインしている18歳以上で、提供開始日以外の地域別スケジュールは資料にありません。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "278895a89dab",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "source": "Google AI",
+          "published_at": "2026-12-08T17:00:00Z",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c876d96cc3a8eb73",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "source": "Google AI",
+      "published_at": "2026-12-08T17:00:00Z",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "summary": "Google Analyticsの「Ask Advisor」は、Geminiを活用し、2026年の売上推移や購買層、コンバージョン低下の原因などを会話形式で分析する機能です。翌年の計画に向けた質問や追加の掘り下げにも対応し、英語設定のGoogle Analyticsプロパティでベータ提供されています。利用開始日や対象アカウント数は資料に記載されていません。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "109a5f325ddc",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "source": "Google AI",
+          "published_at": "2026-12-08T17:00:00Z",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "846618ac2c1d4af2",
+      "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-10T09:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "summary": "Dockerは2026年10月29日、AIコーディングエージェントの失敗事例を扱うブログ連載の第6回を公開しました。読み取り専用のコードレビューbotが存在しないCVE番号を根拠に、PostgreSQL更新を約1500語の虚偽報告で拒否し、危険な対処を勧めた事例を紹介しています。Dockerは再発防止のベストプラクティスを6項目示したとしていますが、その具体的内容は資料にありません。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "386cf83fb9af",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-10T09:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c2d67b1201edc3c8",
+      "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-10T08:15:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "summary": "経済産業省の渡辺琢也AI産業戦略課長は12月8日、政府がフィジカルAIを成長分野の重点に位置づける方針を説明しました。経産省とNEDOが主導するGENIACは、生成AIやロボット向け基盤モデルの開発、データのAI-Ready化などを支援します。記事は、製造業の現場データやソフト・ハードの調整力を生かす産官学連携を紹介していますが、各施策の予算や工程の詳細は示していません。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 5,
+      "keywords": [
+        "経済"
+      ],
+      "duplicate_group": "a66c7db61b88",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-10T08:15:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "0f0c1eeba812a877",
+      "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-10T04:33:20Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/",
+      "summary": "Googleは12月9日、Google AI Ultra契約者が特定の外部AIエージェントでサブスクリプションの利用枠を使える試験提供を発表しました。対象はHermes Agent、OpenClawなどで、専用枠を使うため既存の利用枠を消費せず、試験は2027年1月9日までです。利用にはエージェントの設定からGoogleアカウントを接続します。対象外ツールでの利用は規約違反とされ、試験後は対象や割当量が変わる可能性があります。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "83826bd54966",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Google AI Ultra利用枠で「Hermes Agent」「OpenClaw」など使えるように 27年1月9日までの試験提供",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-10T04:33:20Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "407675651f30a602",
+      "title": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-10T04:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html",
+      "summary": "AIポータル「AIsmiley」を運営するアイスマイリーは2026年12月4日、全国のAIエージェント導入・実証事例をまとめた無料資料の提供を始めました。北海道から九州・沖縄まで8地域に分けた事例マップと、企業・自治体名、業界、用途、サービス名などを収めたExcel リストを提供し、掲載事例は計62件です。資料は専用フォームから請求でき、配布対象は導入を検討する企業に限られます。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "df480fde7d6d",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-10T04:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b752d74acaf9e880",
+      "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-10T00:47:46Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/",
+      "summary": "Google Cloudは12月9日、法人向けGoogle Workspaceにマルチエージェント機能「Gemini agent」と業務特化型の「minis」を順次展開すると発表しました。Gemini agentはWorkspaceの複数アプリをまたぐ作業に対応し、MCPを介してMicrosoft 365やSalesforceなどとも連携します。Business Starter、Standard、Plus、Enterpriseが対象で、Starterはアプリ内機能を使えません。Enterprise Starterや教育機関、個人向けプランは対象外です。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "28430717bed8",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プランに順次展開",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-10T00:47:46Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b0f5c0925d89791b",
+      "title": "海外の都市交通分野におけるJCM方法論の構築に向けた検討を進めます！〜令和８年度 第２回TODプロジェクトにおけるJCMを考慮した温室効果ガス削減効果に関する検討会の開催について〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-09T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo07_hh_000830.html",
+      "summary": "国土交通省と環境省は、海外の都市交通事業に二国間クレジット制度（JCM）を適用する方法を検討するため、2026年度第2回の検討会を開きます。会合は12 月15日10時から正午まで、東京・霞が関の中央合同庁舎2号館で開催し、TOD事業の温室効果ガス削減効果の評価方法やJCM方法論の具体化を議論します。報道関係者は12月14日15時までに取材を申し込む必要があります。",
+      "category": "Real Estate",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "e3370504a07b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "海外の都市交通分野におけるJCM方法論の構築に向けた検討を進めます！〜令和８年度 第２回TODプロジェクトにおけるJCMを考慮した温室効果ガス削減効果に関する検討会の開催について〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-09T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo07_hh_000830.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "3bb27fe146a42155",
+      "title": "公共交通機関のバリアフリー整備のあり方について議論します〜「令和８年度第１回公共交通機関のバリアフリー基準等に関する検討会」の開催〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-09T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000450.html",
+      "summary": "国土交通省は12月15日、2026年度第1回の公共交通機関バリアフリー基準等検討会を開き、整備ガイドラインの改訂などを議論します。会合は15時から17時まで、東京・霞が関でオンライン併用により開催し、2024年3月の当事者目線の課題に関する最終とりまとめを踏まえて検討します。会議は非公開で、取材申込期限は12月11日15時です。資料は後日公開予定です。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "de2c9c04630c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "公共交通機関のバリアフリー整備のあり方について議論します〜「令和８年度第１回公共交通機関のバリアフリー基準等に関する検討会」の開催〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-09T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000450.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Clinical Research"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "5632338f7f08eee0",
+      "title": "建設工事受注動態統計調査報告（令和８年10月分）",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-09T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/joho04_hh_001408.html",
+      "summary": "国土交通省は、建設業者の受注動向を把握する「建設工事受注動態統計調査」の2026年10月分を公表しました。調査は約48万の許可業者から約1万2千業者を対象に毎月実施し、受注額を発注者・業種・工事種類・地域別に集計します。公表資料には記者発表資料や、公共・民間別の受注額などを示すExcel表が含まれますが、この掲載文には具体的な受注額はありません。",
+      "category": "Real Estate",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "72eaeef1d2f3",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "建設工事受注動態統計調査報告（令和８年10月分）",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-09T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/joho04_hh_001408.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "dafbc9c5aeffcc7b",
+      "title": "建築物リフォーム・リニューアル調査報告（令和８年度第２四半期受注分）",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-09T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/joho04_hh_001407.html",
+      "summary": "国土交通省は、2026年度第2四半期に元請けとして受注された建築物のリフォーム・リニューアル工事について、調査結果を公表しました。市場規模や動向の把握を目的に、建設業許可業者5,000社を対象として調査したものです。結果資料はPDFとExcelで提供されていますが、この掲載文には受注額や前年同期との比較など、具体的な数値は記載されていません。",
+      "category": "Real Estate",
+      "importance_score": 7,
+      "relevance_score": 1,
+      "keywords": [
+        "建築"
+      ],
+      "duplicate_group": "0914040653e6",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "建築物リフォーム・リニューアル調査報告（令和８年度第２四半期受注分）",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-09T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/joho04_hh_001407.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "c24027c0f6b4984e",
+      "title": "令和８年度第３回中央建築士審査会を開催します〜一級建築士試験「設計製図の試験」の合格基準等を審議〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-09T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/house05_hh_001171.html",
+      "summary": "国土交通省は 12月14日10時から、2026年度第3回中央建築士審査会を東京・霞が関で開催し、2026年一級建築士試験の設計製図試験の合格基準などを審議します。試験制度見直しの中間とりまとめや一級建築士の懲戒処分も議題に含まれます。傍聴はできず、報道関係者は冒頭のみ撮影可能です。合格基準は合格発表予定日の12月23日に公表されます。",
+      "category": "Real Estate",
+      "importance_score": 7,
+      "relevance_score": 1,
+      "keywords": [
+        "建築"
+      ],
+      "duplicate_group": "a89c76639bb8",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "令和８年度第３回中央建築士審査会を開催します〜一級建築士試験「設計製図の試験」の合格基準等を審議〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-09T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/house05_hh_001171.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "d82c498e846d52ab",
+      "title": "フェイルの発生状況（11月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-10T07:30:00Z",
+      "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "summary": "日本銀行は2026年12月10日、同年11月の国債決済におけるフェイル発生状況を公表しました。フェイルは、予定日に国債の受け渡しが行われない状態で、調査は日銀ネット国債DVP利用機関など 245先を対象に、発生件数・額面総額や解消期間、バイ・イン件数を集計します。掲載資料には数値が並んでいますが、表の配置が崩れており、11月の各項目の値を確実に特定できません。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "ff03df1f50c8",
+      "is_watchlist": true,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "フェイルの発生状況（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-10T07:30:00Z",
+          "url": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf"
+        },
+        {
+          "title": "企業物価指数（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-09T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf"
+        },
+        {
+          "title": "マネーストック（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-08T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "bc4f1e4557c24eea",
+      "title": "（論文）金融研究所DPSの掲載について",
+      "source": "日本銀行",
+      "published_at": "2026-12-10T02:00:00Z",
+      "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "summary": "日本銀行金融研究所は2026年12月10日、金融研究所ディスカッション・ペーパー・シリーズに4本の論文を掲載しました。テーマは、説明可能なAI（XAI）の研究動向と信頼性・セキュリティ、リレーションシップ・バンキングと企業価値担保権、説明可能なAIによる日銀ETF買入の分析、機械学習を用いた銀行の貸出態度と企業借入額の推計です。各論文の内容や結論は資料に記載されていません。",
+      "category": "Science",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [
+        "研究"
+      ],
+      "duplicate_group": "cc05c18259b5",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "（論文）金融研究所DPSの掲載について",
+          "source": "日本銀行",
+          "published_at": "2026-12-10T02:00:00Z",
+          "url": "http://www.boj.or.jp/research/imes/dps/dps261210.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8cb857b0c5bf2d9f",
+      "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+      "source": "財務省",
+      "published_at": "2026-12-10T06:15:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+      "summary": "財務省は2026年12月10日、 5年利付国債第190回の第II非価格競争入札で、2,390億円の募集を決定しました。表面利率は年2.1％、発行日は 12月11日、償還期限は2031年9月20日です。発行価格は100円14銭で、利回りは2.067％とされています。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "20795a4c3baf",
+      "is_watchlist": true,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-10T06:15:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm"
+        },
+        {
+          "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-10T03:35:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm"
+        },
+        {
+          "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-10T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "ceeff821d17fef65",
+      "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+      "source": "財務省",
+      "published_at": "2026-12-10T04:00:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+      "summary": "財務省は2026年12月10日、エネルギー対策特別会計の借入金入札で、7,853億円の募集を決定しました。応募額は2兆4,827億円で、借入日は12月21日、償還期限は2027年12月20日です。同日に一括償還し、最高利率は1.853％、平均利率は1.813％でした。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "1c6232176097",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-10T04:00:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "6108d1c2535fc212",
+      "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+      "source": "財務省",
+      "published_at": "2026-12-10T01:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+      "summary": "財務省は2026年12月10日、 20年利付国債12月債の発行予定を公表しました。入札は12月17日、発行は12月18日、償還予定日は2046年9月20 日で、発行額は額面で約7,000億円です。10月債の第198回債をリオープン発行し、入札結果に基づく第II非価格競争入札も同日午後2時から国債市場特別参加者向けに行う予定です。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "b7e5f836a7e1",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-10T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "059152c7c3e684fa",
+      "title": "電気通信事業報告規則の一部を改正する省令案に対する意見募集",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210812&Mode=0",
+      "summary": "総務省は2026年 12月10日、電気通信事業報告規則の一部改正案について意見募集を開始しました。意見の受付期間は同日から 2027年1月13日23時59分までで、案件番号は145210812です。案の具体的な改正内容は掲載文に示されていません。所管は総務省総合通信基盤局の料金サービス課で、問い合わせ先電話番号は03-5253-5845です。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令",
+        "意見募集"
+      ],
+      "duplicate_group": "f2588cb33b11",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "電気通信事業報告規則の一部を改正する省令案に対する意見募集",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210812&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c776e6dcf2998069",
+      "title": "「特定個人情報保護評価に関する規則の一部を改正する規則（案）」及び「特定個人情報保護評価指針の一部を改正する件（案）」に関する意見募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000137&Mode=0",
+      "summary": "個人情報保護委員会は2026年12月10日、特定個人情報保護評価に関する規則と指針の改正案について意見募集を始めました。募集期限は2027年1月8日23時59分で、番号法第27条に基づく手続きです。改正案の具体的内容は掲載文に記されていません。意見募集要領と案は委員会事務局で配布され、問い合わせは監視・監督室保護評価班が受け付けます。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "意見募集"
+      ],
+      "duplicate_group": "dbec2ed76649",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「特定個人情報保護評価に関する規則の一部を改正する規則（案）」及び「特定個人情報保護評価指針の一部を改正する件（案）」に関する意見募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000137&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "deefceac1848c908",
+      "title": "候補成分のスイッチOTC化に関する御意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260285&Mode=0",
+      "summary": "厚生労働省は2026年12月10日、候補成分のスイッチOTC化について意見募集を開始しました。対象成分はエメダスチンフマル酸塩で、関連資料としてアレサガテープ4mg・8mgの添付文書とインタビューフォームが挙げられています。意見の受付期限は2027年1月9日 0時です。具体的な切替条件や審査内容は掲載文には記載されていません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "4a108759f0c2",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "候補成分のスイッチOTC化に関する御意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260285&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "062d303da8acd065",
+      "title": "放射性同位元素等の規制に関する法律施行規則の一部を改正する規則（案）等に対する意見公募について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=198026106&Mode=0",
+      "summary": "原子力規制庁は2026年12月10日、放射性同位元素等規制法施行規則の改正案などについて意見募集を開始しました。対象には、同法施行規則の改正案と、個人の信頼性確認で申告書に記載する事項を定める告示案が含まれます。募集期限は2027年1月9日0時で、案の詳細は掲載文に記されていません。資料は原子力規制委員会のウェブサイトで公開されています。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律"
+      ],
+      "duplicate_group": "9d8ed6a114d9",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "放射性同位元素等の規制に関する法律施行規則の一部を改正する規則（案）等に対する意見公募について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=198026106&Mode=0"
+        },
+        {
+          "title": "放射性同位元素等の規制に関する法律施行規則の一部を改正する規則（案）等に対する意見公募について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=198026203&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "504f149d857b5aef",
+      "title": "商標法施行規則の一部を改正する省令案に対する意見募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=630300002&Mode=1",
+      "summary": "特許庁は2026年12月10日、商標法施行規則改正案に対する意見募集の結果を公表しました。意見募集は9月18日に始まり10月19日に締め切られ、3件の意見が提出されました。意見を踏まえた案の修正はなく、改正省令は12月11日に公布される予定です。提出意見の内容や個別の回答は、掲載文だけでは確認できません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令",
+        "意見募集"
+      ],
+      "duplicate_group": "bed65c4ca594",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "商標法施行規則の一部を改正する省令案に対する意見募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=630300002&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "938a2a2da98b806a",
+      "title": "類似商品・役務審査基準〔国際分類第13-2027版対応〕（案）に対する意見募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=630300001&Mode=1",
+      "summary": "特許庁は2026年12月10日、国際分類第13-2027版に対応する類似商品・役務審査基準案への意見募集結果を公表しました。9月18日から10月19日までの募集に7件の意見が寄せられ、案は意見を踏まえて修正されました。基準の対象決定日は12月11日です。どの分類項目が変更されたかは、掲載文には記されていません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "意見募集"
+      ],
+      "duplicate_group": "db242c68b837",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "類似商品・役務審査基準〔国際分類第13-2027版対応〕（案）に対する意見募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=630300001&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "bcdbf28ac9ab0fea",
+      "title": "高等学校等就学支援金の支給に関する法律施行規則（平成22年文部科学省令第13号）の一部改正について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-09T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001517&Mode=1",
+      "summary": "文部科学省は2026年12月10日、高等学校等就学支援金の支給に関する施行規則の一部改正省令を公布し、結果を公示しました。意見募集は実施されず、提出意見数は0件です。2026年3月成立の法律改正に伴い、予算に基づく支援金額の算定基礎となる金額や方法を定めるもので、行政手続法の規定を理由としています。具体的な算定額は掲載文にありません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "省令"
+      ],
+      "duplicate_group": "57a8d27ed874",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "高等学校等就学支援金の支給に関する法律施行規則（平成22年文部科学省令第13号）の一部改正について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-09T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001517&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c23f8183711b9859",
+      "title": "「企業結合審査に関する独占禁止法の運用指針」の改定について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-08T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=110200065&Mode=1",
+      "summary": "公正取引委員会は2026年12月9日、企業結合審査に関する独占禁止法の運用指針の改定結果を公表しました。7月17 日から8月31日までの意見募集には29件が提出され、意見を踏まえて指針案を修正し、同日に改定を決定しました。改定の具体的な内容や意見への回答は、掲載文では説明されておらず、添付資料に記載されています。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "経済"
+      ],
+      "duplicate_group": "4964ce8eb283",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「企業結合審査に関する独占禁止法の運用指針」の改定について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-08T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=110200065&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c71a4c0e63b838af",
+      "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令（案）に関する意見募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-08T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000239&Mode=1",
+      "summary": "こども家庭庁は2026年12月9日、児童対象性暴力等の防止法施行に伴う関係政令案への意見募集結果を公表し、政令を公布しました。募集は9月16日から10月15日まで行われ、4件の意見が提出されましたが、意見を踏まえた案の修正はありません。提出意見と結果の詳細は掲載文に記載されておらず、結果資料で公表されています。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令",
+        "意見募集"
+      ],
+      "duplicate_group": "3a8a174cda27",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律の施行に伴う関係政令の整備に関する政令（案）に関する意見募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-08T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000239&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "TREND UP",
+      "theme": "AI / Technology",
+      "yesterday": "4件",
+      "today": "7件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "ai",
+      "yesterday": "3件",
+      "today": "5件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "経済",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "建築",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "国債",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "意見募集",
+      "yesterday": "3件",
+      "today": "5件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "法律",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "政令",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｒ０６）（暴風）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "TREND UP",
+      "title": "AI / Technology",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "ai",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "経済",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "建築",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "国債",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "意見募集",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "法律",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "政令",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｒ０６）（暴風）",
+      "detail": "8件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｒ０６）（暴風）",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}
