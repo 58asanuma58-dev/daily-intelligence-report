@@ -1,0 +1,1817 @@
+{
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12T20:24:23+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 12,
+    "articles_before_grouping": 48,
+    "story_groups": 38,
+    "duplicates_merged": 10,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "13b77c5958b9d8b9",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-12T10:28:47Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261212102848_0_VPWW54_040000.xml",
+      "summary": "宮城県に関する気象警報・注意報の資料で、県内では濃霧による視程障害に注意するよう呼びかけている。見出しは「Ｈ２７」だが、発表時刻や対象地域の詳細、注意報の有効期間・解除見込みは示されていない。視程の数値なども記載がなく、具体的な状況は確認できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "ee14e9dd05c5",
+      "is_watchlist": true,
+      "duplicate_count": 8,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-12T11:20:48Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212112050_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-12T11:10:49Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212111051_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-12T11:01:19Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110121_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-12T10:50:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212105059_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-12T11:02:47Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110248_0_VPWW54_340000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-12T11:02:47Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110248_0_VPWW53_340000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-12T10:28:47Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212102848_0_VPWW54_040000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-12T10:28:47Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212102848_0_VPWW53_040000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d20abeb0974c2258",
+      "title": "地上実況図",
+      "source": "JMA regular",
+      "published_at": "2026-12-12T11:06:21Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110630_0_VZSA50_010000.xml",
+      "summary": "資料には「地上実況図」という見出しと同名の項目表示だけがあり、実況図そのものや解説は含まれていない。観測日時、対象地域、気圧配置、風や降水などの気象情報が示されていないため、 具体的な天候やその変化は把握できない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "258d4a653822",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "地上実況図",
+          "source": "JMA regular",
+          "published_at": "2026-12-12T11:06:21Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110630_0_VZSA50_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "856025c0e94de456",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "source": "JMA extra",
+      "published_at": "2026-12-12T11:02:38Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110238_0_VPWW61_340000.xml",
+      "summary": "広島県の濃霧注意報に関する資料で、北部では濃霧による視程障害に注意するよう呼びかけている。発表時刻や対象地域の細部、注意報の有効期間・解除見込みは記されていない。視程の数値なども示されておらず、具体的な状況は確認できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "239e7e26fd0f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+          "source": "JMA extra",
+          "published_at": "2026-12-12T11:02:38Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261212110238_0_VPWW61_340000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c530ccf1893932c2",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI",
+      "published_at": "2026-12-11T19:00:00Z",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "OpenAIは、コーディングやデザイン、専門業務向けの新たな旗艦モデル「GPT‑6.3 Astra」を発表した。APIの標準・高速モードの提供速度を25％引き上げ、ChatGPT Plus、Pro、Businessでは利用量を旧モデル比3倍にする。コード移行ベンチマークで89.6％を記録し、855件のウェブサイト制作課題では約 5回に4回、旧モデルより評価されたという。",
+      "category": "AI / Technology",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "25a621800dc5",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "ITmedia AI＋",
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "source": "OpenAI",
+          "published_at": "2026-12-11T19:00:00Z",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-12T00:26:31Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "OpenAI",
+      "published_at": "2026-12-11T00:00:00Z",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "OpenAIによると、MozillaはGPT‑6 Cyberを使った約3週間のFirefox検査で146件のバグを発見し、そのうち17件を高深刻度と報告した。仕組みは脆弱性の仮説をファジングツールで検証し、再現テストや修正案を作成する。発見内容とパッチはMozillaの技術者が確認し、別の技術者によるレビューを経てコードに取り込む。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "3fbacc513b14",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "source": "OpenAI",
+          "published_at": "2026-12-11T00:00:00Z",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "41662e5aecd5b067",
+      "title": "Investing in San Francisco",
+      "source": "OpenAI",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "summary": "OpenAIは2026年12月10日、サンフランシスコの住宅建設を後押しするため、 Housing Accelerator Fundに最大1億ドルの融資を行うと発表しました。初回投資として、トレジャーアイランドで高齢者向けの手頃な住宅を建設するMercy Housing Californiaに3,000万ドルを提供する計画です。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 2,
+      "keywords": [
+        "housing"
+      ],
+      "duplicate_group": "42fd2e35c37a",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Investing in San Francisco",
+          "source": "OpenAI",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://openai.com/index/investing-in-san-francisco-housing"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "housing",
+          "住宅"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "cf030aa2cfc26279",
+      "title": "Honoring human rights defenders",
+      "source": "OpenAI",
+      "published_at": "2026-12-10T14:00:00Z",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "summary": "OpenAIは2026年12月10日の人権デーに、人権擁護活動にAIを活用する人向けの情報を紹介しました。活動例として、Justicia Labなどが賃金未払いの理解や法律支援への接続を助ける「Reclamo AI」を開発した事例を挙げ、アカウント保護やデータ管理などの留意点を示しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "0667b8cd6234",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Honoring human rights defenders",
+          "source": "OpenAI",
+          "published_at": "2026-12-10T14:00:00Z",
+          "url": "https://openai.com/index/honoring-human-rights-defenders"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "262bf506e3e1dae9",
+      "title": "Additional privacy information for Australian users",
+      "source": "OpenAI",
+      "published_at": "2026-12-10T12:00:00Z",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "summary": "OpenAIは2026年12月10日付で、オーストラリアの利用者に関する個人情報の追加説明を公表しました。アカウント管理、規約違反の確認、有害行為の審査、年齢に応じた保護やサービスの個別化などに情報を使う場合があり、利用情報には会話履歴やアップロードファイル、支払い情報も含まれます。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "c710a5b2ece8",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Additional privacy information for Australian users",
+          "source": "OpenAI",
+          "published_at": "2026-12-10T12:00:00Z",
+          "url": "https://openai.com/policies/au-privacy-information"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "34c9d7b5e73b0d86",
+      "title": "Easing power grid congestion",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-11T14:59:34Z",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "Google DeepMindは12月11 日、送電網の混雑緩和を支援する機械学習モデル「CANOS-PST」と「CANOS-Switch」を発表した。現実的な送電網を基にしたシミュレーションでは、位相調整変圧器や変電所のスイッチを使った電力の迂回案をミリ秒単位で算出し、発電調整に頼らない混雑対策を目指す。資料によると混雑費用は米国で2025年に170億ドル超、欧州で 2024年に推計89億ユーロに達した。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4fbb290b64e2",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Easing power grid congestion",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-11T14:59:34Z",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6aa30f785d4a7dc8",
+      "title": "Accurate, robust transcription for real-world audio",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-10T17:06:40Z",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary": "Googleは音声文字起こしモデル「Gemini Transcribe Live 1」と「Gemini Transcribe 1」を発表し、Google AI StudioとGemini APIで提供を始めました。前者は88言語のリアルタイム音声、後者は最長8時間の録音に対応し、最大1,000語の用語登録も可能です。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "25f2620051f0",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Accurate, robust transcription for real-world audio",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-10T17:06:40Z",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "454c1a6080b4d980",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-10T13:59:25Z",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary": "Google DeepMindは2026年12月10日、AlphaFold 3を基盤にキナーゼと標的タンパク質の相互作用を予測する「AlphaFold Kinome」を発表しました。EMBL-EBIと連携し、人間と5種のモデル生物を対象に1億5,000万件超の予測を AlphaFold Databaseで公開するとしています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "f6cf92176690",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-10T13:59:25Z",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7ece8811cec0e5df",
+      "title": "New updates to SynthID Detector",
+      "source": "Google AI",
+      "published_at": "2026-12-10T17:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "summary": "GoogleはSynthID Detectorを更新し、画像・動画・音声のアップロード時にC2PA Content Credentialsも確認できるようにしました。Googleなどの SynthID透かしとあわせて情報を表示し、Google Cloudは画像向けの検証用API「Verify AI API」の一般提供も開始しました。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "9e4ccd30417c",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "New updates to SynthID Detector",
+          "source": "Google AI",
+          "published_at": "2026-12-10T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b2c90614b5e44038",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "source": "Google AI",
+      "published_at": "2026-12-10T17:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "summary": "Googleのブラウザーゲーム制作サービス「Playground」が、米国での10 月の開始後、新たに30カ国以上へ拡大し、40以上の言語に対応しました。利用者はコードを書かずに文章でゲー ムを作成し、リンク共有や公開ができます。サービスはブラウザー上で動作し、モバイルとデスクトップから利用できます。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "7e3b800511bd",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Playground is expanding to more countries and languages around the world.",
+          "source": "Google AI",
+          "published_at": "2026-12-10T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "da98d010a0f8efcc",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "source": "Google AI",
+      "published_at": "2026-12-10T17:00:00Z",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "summary": "GoogleはSearch Liveに、音声での会話を補う画面上の視覚的な回答を追加しました。GoogleアプリでLiveアイコンをタップして動画を有効にすると、質問に応じた手順や比較、店舗一覧などがリアルタイムで表示され、関連ウェブページへのリンクも確認できます。対応地域と言語で利用可能です。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "bc452be63132",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Search Live adds new visual responses for your voice conversations.",
+          "source": "Google AI",
+          "published_at": "2026-12-10T17:00:00Z",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2ffb2d4390ec3e1f",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "source": "Google AI",
+      "published_at": "2026-12-10T16:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "summary": "Googleは米国農業者支援のため、American Farm Bureau Federationと複数年の提携を発表しました。2027年の農業イノベーション競技会を支援し、出場する農村スタートアップに資金や技術指導、各社最大20万ドル相当のGoogle Cloud利用枠を提供するほか、会員家族らに無料のAI資格講座を用意します。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "a9af7449264c",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Our work with the Farm Bureau to support U.S. farmers",
+          "source": "Google AI",
+          "published_at": "2026-12-10T16:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7df510a1c9fe2856",
+      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-11T10:05:53Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "summary": "FANZAは12月11日までに、AI画像の生成・投稿サービス「スタジオβ」を開始しました。会話形式とプロンプト入力の2モードがあり、画風や色調に応じてモデルを選べます。DMMアカウントが必要で、生成は有料。画像は審査後に公開でき、FANZA配信作品をモデル学習に使わず、外部事業者にも学習用に提供しないと説明しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "dc838d024622",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-11T10:05:53Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a06e194ef5da66fb",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-11T09:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "summary": "Google Cloudは2026年12月10日、業務向けAIエージェント 「Geminiエージェント」の世界展開を発表しました。Gemini 4 Neonに最適化し、特化型エージェント「minis」 やClaudeなど他社モデル、Microsoft Entra ID連携を導入。ブラウザーやWorkspace、Slackから業務システムを横断して利用でき、日本を含め12月9日から段階提供しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "d447fcbea6cb",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始 仕事のやり方はどう変わる？",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-11T09:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f3be1ec2453de7a3",
+      "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-11T07:00:03Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "summary": "日立製作所とSakana AIは12月11日、サイバーセキュリティとソブリンAI分野で戦略提携を発表しました。Sakana AIの「Sakana Fugu Cyber」と日立のOT知見を組み合わせ、脆弱性や機器・業務への影響を調べる仕組みを検討します。修正適用は専門家が判断し、国産モデル「Sawara」などを使ったオンプレミス基盤の開発も目指します。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "3e25a8628524",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ セキュリティとソブリンAIで協業",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-11T07:00:03Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c8b7b30617cf0daf",
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-11T07:00:00Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "summary": "TOPPANは2026年12月10日、AIを活用し、脆弱性診断から運用監視、事故対応まで支援するセキュリティサービスを開始しました。製造・物流・自動車業界など向けに5メニューを提供し、同社の診断では従来ツールの5倍以上の脆弱性を検出した実績があると説明。2030年度に関連受注を含め約10億円の売上を目指します。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "058dc0ff8402",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-11T07:00:00Z",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "66794eba8e8dee1e",
+      "title": "第５回「国土交通省ジェンダー主流化推進本部」を開催します！〜「国土交通省ジェンダー主流化行動宣言」の推進状況について〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-10T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000451.html",
+      "summary": "国土交通省は、ジェンダー主流化行動宣言の進捗を確認する第5回推進本部を、2026年12月15日15時15分から開催します。議題は宣言の推進状況と施策の発表で、会議は非公開、撮影は冒頭の大臣発言のみです。取材登録は12月14日17時までで、会議資料と議事概要は後日公開されます。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "67fbf8e6e0fb",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "第５回「国土交通省ジェンダー主流化推進本部」を開催します！〜「国土交通省ジェンダー主流化行動宣言」の推進状況について〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-10T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000451.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "05bb78853b7c438b",
+      "title": "「社会資本の老朽化対策会議」の開催について〜第３次国土交通省インフラ長寿命化計画（行動計画）を策定します〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-10T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html",
+      "summary": "国土交通省は、今後5年間の重点施策を示す第3次インフラ長寿命化計画の策定に向け、社会資本の老朽化対策会議を2026年12月15日15時から開きます。老朽化の進行や市区町村の技術職員不足を背景に、計画案を議題とします。会議は非公開で、撮影は大臣発言のみ。取材登録は前日17時までです。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "286e356c0736",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "「社会資本の老朽化対策会議」の開催について〜第３次国土交通省インフラ長寿命化計画（行動計画）を策定します〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-10T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "a41f7cbc04e305f1",
+      "title": "\"防災・減災対策等強化へ\"48億円配分〜豪雨災害等への緊急対策に必要な予算を支援します〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-10T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html",
+      "summary": "国土交通省は、防災・減災対策等強化事業推進費の2026年度第3回配分として、公共事業38件に国費48億2,300万円を配分しました。河川・道路の洪水や浸水対策、崖崩れ対策、 砂防の盛土対策が対象です。被災地域の再度災害防止と、緊急対策が必要な地域の事前防災に充てます。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "dbb5a872453d",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "\"防災・減災対策等強化へ\"48億円配分〜豪雨災害等への緊急対策に必要な予算を支援します〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-10T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "97014e42a3b8858c",
+      "title": "不動産価格指数（ 令和８年８月・令和８年第２四半期分）を公表〜不動産価格指数、住宅は前月比1.9％減少、商業用は前期比0.4％増加〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-10T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html",
+      "summary": "国土交通省が公表した2026年8月の住宅価格指数は、全国総合が148.6となり前月比 1.9％下落しました。住宅地は4.1％、戸建ては2.5％下落し、マンションは0.2％上昇。第2四半期の商業用不動産総合は150.3で前期比0.4％上昇しました。数値は2010年平均を100とする速報値で、初回公表後3カ月は改定されます。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 5,
+      "keywords": [
+        "不動産",
+        "住宅"
+      ],
+      "duplicate_group": "825301966836",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "不動産価格指数（ 令和８年８月・令和８年第２四半期分）を公表〜不動産価格指数、住宅は前月比1.9％減少、商業用は前期比0.4％増加〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-10T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Real Estate Market"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "不動産"
+        ],
+        "medium_priority": [
+          "住宅"
+        ],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "3b39c3add5915d08",
+      "title": "第９回 適正な施工確保のための技術者制度検討会（第２期）の開催について",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-10T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00374.html",
+      "summary": "国土交通省は、建設業法上の技術者制度を検討する第2期会合の第9回を、2026 年12月15日14時から開催します。担い手不足や生産性向上、ICTの進展を踏まえ、施工管理の実態調査の概要などを議論する予定です。傍聴はできず、報道向け撮影は冒頭のみ。終了後の説明会参加登録は12月14日16時までです。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "7f89ae8c4458",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "第９回 適正な施工確保のための技術者制度検討会（第２期）の開催について",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-10T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00374.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "a49af56e96d45308",
+      "title": "通貨及び金融の調節に関する報告書",
+      "source": "日本銀行",
+      "published_at": "2026-12-11T05:00:00Z",
+      "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "summary": "日本銀行は2026年12月、日銀法に基づく「通貨及び金融の調節に関する報告書」 を国会に提出しました。要旨では、2026年度上期の国内経済は一部に弱さがありつつ緩やかに回復し、消費者物価の上昇率は上期末に約2％と説明しています。政策金利の誘導目標は6月に1.0％程度、9月に1.25％程度へ変更されました。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 5,
+      "keywords": [],
+      "duplicate_group": "d037dc8a5e3c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "通貨及び金融の調節に関する報告書",
+          "source": "日本銀行",
+          "published_at": "2026-12-11T05:00:00Z",
+          "url": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金利"
+        ],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "876156ebf2e69f91",
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "source": "日本銀行",
+      "published_at": "2026-12-11T02:00:00Z",
+      "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "summary": "日本銀行は地域企業への聞き取りを基に、2027年度の賃上げ姿勢をまとめました。多くの企業が、2024年度以降3年連続で続く高水準の賃上げを、2026年度並みに継続する意向を示しました。一方、仕入れコストを販売価格に転嫁できない企業や節約志向の強い小売業では、賃上げ率が前年度を下回る可能性も聞かれています。",
+      "category": "Economy",
+      "importance_score": 6,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "365bac4899e4",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+          "source": "日本銀行",
+          "published_at": "2026-12-11T02:00:00Z",
+          "url": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5c82023f29f96f78",
+      "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+      "source": "財務省",
+      "published_at": "2026-12-12T00:58:00Z",
+      "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html",
+      "summary": "財務省によると、片山大臣は令和8年（2026年）12 月12日、UHCハイレベルフォーラム出席のため来日した南アフリカ共和国のゴドングワナ財務大臣と面会した。 両大臣は、経済協力などを含む二国間関係と、アフリカ開発における国際協力について意見を交換した。具体的な合意や今後の施策は資料に記載されていない。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "1db027d0134b",
+      "is_watchlist": false,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+          "source": "財務省",
+          "published_at": "2026-12-12T00:58:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html"
+        },
+        {
+          "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
+          "source": "財務省",
+          "published_at": "2026-12-12T00:58:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html"
+        },
+        {
+          "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
+          "source": "財務省",
+          "published_at": "2026-12-11T08:40:00Z",
+          "url": "https://www.mof.go.jp/public_relations/conference/my20261211.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "5bcd0ba40c83a070",
+      "title": "フィンランドとの新租税条約について実質合意に至りました",
+      "source": "財務省",
+      "published_at": "2026-12-11T06:00:00Z",
+      "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html",
+      "summary": "日本政府とフィンランド政府は、1972年発効、1991 年一部改正の現行租税条約に代わる新条約で実質合意しました。新条約は課税範囲の明確化、二重課税の解消、 脱税・租税回避防止に関する規定を拡充し、両国間の投資や経済交流の促進を目指します。署名後、両国の国内手続きを経て発効する予定です。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 2,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "97ade36ede1a",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "フィンランドとの新租税条約について実質合意に至りました",
+          "source": "財務省",
+          "published_at": "2026-12-11T06:00:00Z",
+          "url": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a24c493496ffdea2",
+      "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+      "source": "財務省",
+      "published_at": "2026-12-11T06:00:00Z",
+      "url": "https://www.mof.go.jp/insideLink/20261211134815.html",
+      "summary": "財務省は「AI時代の人材・組織開発に関するワークショップ」の第2回会合を開催したと公表しました。資料には開催の事実と会合名以外の説明がなく、開催日時や参加者、議題、議論の内容、決定事項は確認できません。したがって、会合で扱った具体的なテーマや成果については不明です。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "07f020101a27",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+          "source": "財務省",
+          "published_at": "2026-12-11T06:00:00Z",
+          "url": "https://www.mof.go.jp/insideLink/20261211134815.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "e8e478316f9cd7cd",
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-11T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+      "summary": "法務省は、譲渡担保契約・所有権留保契約に関する法律と関連法の施行に伴う政令案について、意見募集を開始した。公示・受付開始は2026年12月12 日で、締切は2027年1月12日23時59分。案件番号は300080361で、募集は民事分野。案の具体的な内容は資料本文に示されていない。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令",
+        "意見募集"
+      ],
+      "duplicate_group": "4e0e3c6c429e",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-11T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "19982d91dc1bbb28",
+      "title": "「犯罪被害者等給付金の支給等による犯罪被害者等の支援に関する法律施行令の一部を改正する政令案」に対する意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260030&Mode=0",
+      "summary": "警察庁は、犯罪被害者等給付金に関する法律施行令の改正案について、2026年12月11日から意見募集を始めました。意見の受付期限は2027年1月10日午前0時です。案件番号は120260030で、改正案の具体的な変更内容は資料本文に示されていません。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令"
+      ],
+      "duplicate_group": "5d49e21f331c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「犯罪被害者等給付金の支給等による犯罪被害者等の支援に関する法律施行令の一部を改正する政令案」に対する意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260030&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b45821bd8a379ca1",
+      "title": "「犯罪被害給付制度事務処理要領の改正案」に対する意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260031&Mode=0",
+      "summary": "警察庁は「犯罪被害給付制度事務処理要領」の改正案について、2026年12月11日から意見募集を開始しました。受付期限は2027年1月10日午前0時で、案件番号は120260031です。資料には改正案の具体的な内容や変更点が記載されていないため、改定の詳細は確認できません。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "04c10864757a",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「犯罪被害給付制度事務処理要領の改正案」に対する意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=120260031&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7d3f5fcd6f09170b",
+      "title": "旧簡易ガスみなしガス小売事業者の指定旧供給地点の指定の解除（近畿経済産業局所管分）（令和８年１１月報告分）に対する意見公募要領",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320128&Mode=0",
+      "summary": "近畿経済産業局は、旧簡易ガス事業者の指定旧供給地点の解除に関する意見募集を2026年12月11日に開始しました。 対象は同局所管分の2026年11月報告分で、意見の締切は2027年1月11日23時59分です。解除対象地点の具体的な一覧は、資料に添付されたPDFで示されています。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 5,
+      "keywords": [
+        "経済"
+      ],
+      "duplicate_group": "9dbb46b631ca",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "旧簡易ガスみなしガス小売事業者の指定旧供給地点の指定の解除（近畿経済産業局所管分）（令和８年１１月報告分）に対する意見公募要領",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320128&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f612da804b46c4e4",
+      "title": "経済連携協定に基づく特定原産地証明書の発給等に関する法律施行令の一部を改正する政令案に対する意見募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320130&Mode=0",
+      "summary": "経済産業省は、経済連携協定に基づく特定原産地証明書の発給などに関する施行令改正案について、2026年12月11日から意見募集を始めました。意見の受付は2027年1月11日23時59分までです。公示資料には改正の具体的な内容は記載されておらず、詳細は公募要領などで確認する必要があります。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 5,
+      "keywords": [
+        "法律",
+        "政令",
+        "意見募集"
+      ],
+      "duplicate_group": "00cc273a1148",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "経済連携協定に基づく特定原産地証明書の発給等に関する法律施行令の一部を改正する政令案に対する意見募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320130&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "9df253097f14c591",
+      "title": "「ICH E2D（R1）承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準（案）」に関する御意見の募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495230481&Mode=1",
+      "summary": "厚生労働省は、ICH E2D（R1）の承認後安全性情報と個別症例安全性報告に関する意見募集の結果を、2026年12月11日に公示した。募集案は2024年4月1日に公示され、同年6月14 日に締め切られ、意見は40件寄せられた。結果資料には意見募集結果や意見の考慮に関する資料への案内があるが、個別の意見内容は本文に記載されていない。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "46a638edb863",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「ICH E2D（R1）承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準（案）」に関する御意見の募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495230481&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "070e75cf0c182c80",
+      "title": "「指定自動車教習所等の教習の基準の細目に関する規則及び指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則の一部を改正する規則案」に対する意見の募集結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=120260028&Mode=1",
+      "summary": "警察庁は指定自動車教習所の教習基準に関する規則改正案への意見募集結果を、2026年12月11日に公示しました。10件の意見が提出され、意見を踏まえた案の修正はありません。同日、改正規則も公布されています。募集は2026年10月2日から11月1日まで実施されました。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "6254d898dc29",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「指定自動車教習所等の教習の基準の細目に関する規則及び指定自動車教習所等の教習の基準の細目に関する規則の一部を改正する規則の一部を改正する規則案」に対する意見の募集結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=120260028&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "58152fd73891c0be",
+      "title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260235&Mode=1",
+      "summary": "厚生労働省は、労働者災害補償保険法などの改正に伴う関係政令案について、意見募集結果を2026年12月11日に公示し、同日付で政令を公布した。募集は2026年10月22日から11月23日まで行われ、意見は8件。意見を踏まえた案の修正はなかった。制定された政令は令和8年政令第376号。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令",
+        "意見募集"
+      ],
+      "duplicate_group": "25682e9ce2f4",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260235&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "53da12398411174a",
+      "title": "「租税特別措置法施行令第二十六条の二十七の三第二項の規定に基づき厚生労働大臣が定める一般用医薬品等の一部を改正する件」の改正に際し、意見公募手続を実施しなかった理由について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-10T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260293&Mode=1",
+      "summary": "厚生労働省は、一般用医薬品等を定める告示の一部改正について、意見公募手続を実施しなかった理由を2026年12月11日に公示した。対象の改正は令和8年厚生労働省告示第407号で、同日公布。行政手続法第39条第4項第2号に該当するため手続を行わなかったとしている。意見募集は実施されておらず、提出意見数は0件。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "ac8955be5874",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「租税特別措置法施行令第二十六条の二十七の三第二項の規定に基づき厚生労働大臣が定める一般用医薬品等の一部を改正する件」の改正に際し、意見公募手続を実施しなかった理由について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-10T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260293&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "AI / Technology",
+      "yesterday": "重要度 5",
+      "today": "重要度 7",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "税",
+      "yesterday": "重要度 7",
+      "today": "重要度 8",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "yesterday": "掲載なし",
+      "today": "e-Gov 意見募集全件",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "「ICH E2D（R1）承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準（案）」に関する御意見の募集の結果について",
+      "yesterday": "掲載なし",
+      "today": "e-Gov 結果公示全件",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+      "yesterday": "掲載なし",
+      "today": "e-Gov 結果公示全件",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "「租税特別措置法施行令第二十六条の二十七の三第二項の規定に基づき厚生労働大臣が定める一般用医薬品等の一部を改正する件」の改正に際し、意見公募手続を実施しなかった理由について",
+      "yesterday": "掲載なし",
+      "today": "e-Gov 結果公示全件",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "Introducing GPT‑6.3 Astra",
+      "yesterday": "掲載なし",
+      "today": "OpenAI",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+      "yesterday": "掲載なし",
+      "today": "財務省",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "8件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "Introducing GPT‑6.3 Astra",
+      "detail": "2件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "不動産価格指数（ 令和８年８月・令和８年第２四半期分）を公表〜不動産価格指数、住宅は前月比1.9％減少、商業用は前期比0.4％増加〜",
+      "detail": "重要度 8/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "通貨及び金融の調節に関する報告書",
+      "detail": "重要度 8/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+      "detail": "3件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "「犯罪被害者等給付金の支給等による犯罪被害者等の支援に関する法律施行令の一部を改正する政令案」に対する意見の募集について",
+      "detail": "重要度 8/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "「犯罪被害給付制度事務処理要領の改正案」に対する意見の募集について",
+      "detail": "重要度 8/10 です。"
+    }
+  ]
+}
