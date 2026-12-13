@@ -1,0 +1,520 @@
+{
+  "report_date": "2026-12-13",
+  "generated_at": "2026-12-13T18:15:10+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 42,
+    "articles_before_grouping": 18,
+    "story_groups": 9,
+    "duplicates_merged": 9,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "556425541c38fd7d",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-13T09:07:28Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090730_0_VPWW54_430000.xml",
+      "summary": "熊本県の気象情報では、熊本地方と天草・芦北地方に強風への注意が呼び掛けられ、県内では落雷にも注意するよう求められている。警報の有無や発表時刻、注意情報の有効期間、具体的な風速などは資料に記載されていない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "f489eb7ee8a2",
+      "is_watchlist": true,
+      "duplicate_count": 8,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-13T09:10:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213091056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-13T09:01:10Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090112_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-13T08:50:48Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213085050_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-13T08:40:52Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213084054_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-13T09:07:28Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090730_0_VPWW54_430000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-13T09:07:27Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090728_0_VPWW53_440000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-13T09:07:27Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090728_0_VPWW54_440000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-13T09:07:24Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090725_0_VPWW58_440000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f70b25fbbecdf2ce",
+      "title": "アジア太平洋地上実況図",
+      "source": "JMA regular",
+      "published_at": "2026-12-13T08:34:36Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261213083500_0_VZSA60_010000.xml",
+      "summary": "資料には「アジア太平洋地上実況図」という見出しのみが記載され、図そのものや説明は含まれていない。対象日時や地域、示された気象状況、観測値なども確認できず、どのような実況が掲載されたかは資料から分からない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4c2362e98cc1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "アジア太平洋地上実況図",
+          "source": "JMA regular",
+          "published_at": "2026-12-13T08:34:36Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213083500_0_VZSA60_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6db0ecdd9076e481",
+      "title": "気象特別警報・警報・注意報",
+      "source": "JMA extra",
+      "published_at": "2026-12-13T09:07:28Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090730_0_VPWW53_430000.xml",
+      "summary": "熊本県の気象情報では、熊本地方と天草・芦北地方に強風への注意が呼び掛けられ、県内では落雷にも注意するよう求められている。警報の有無や発表時刻、注意情報の有効期間、具体的な風速などは資料に記載されていない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "fbd3ff03ac4a",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-13T09:07:28Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261213090730_0_VPWW53_430000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "特別警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c530ccf1893932c2",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI",
+      "published_at": "2026-12-11T19:00:00Z",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "OpenAIは、コーディングやデザイン、専門業務向けの新たな旗艦モデル「GPT‑6.3 Astra」を発表した。APIの標準・高速モードの提供速度を25％引き上げ、ChatGPT Plus、Pro、Businessでは利用量を旧モデル比3倍にする。コード移行ベンチマークで89.6％を記録し、855件のウェブサイト制作課題では約 5回に4回、旧モデルより評価されたという。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "25a621800dc5",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "ITmedia AI＋",
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Introducing GPT‑6.3 Astra",
+          "source": "OpenAI",
+          "published_at": "2026-12-11T19:00:00Z",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "title": "OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-12T00:26:31Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "multiple_sources": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "34c9d7b5e73b0d86",
+      "title": "Easing power grid congestion",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-11T14:59:34Z",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "Google DeepMindは12月11 日、送電網の混雑緩和を支援する機械学習モデル「CANOS-PST」と「CANOS-Switch」を発表した。現実的な送電網を基にしたシミュレーションでは、位相調整変圧器や変電所のスイッチを使った電力の迂回案をミリ秒単位で算出し、発電調整に頼らない混雑対策を目指す。資料によると混雑費用は米国で2025年に170億ドル超、欧州で 2024年に推計89億ユーロに達した。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4fbb290b64e2",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Easing power grid congestion",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-11T14:59:34Z",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7c302175375b6281",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-12T22:57:07Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "summary": "Anthropicは12月10日、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」に引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。研究者らの分析では、AIによる再帰的自己改善により、2028年末までに能力指標AECIが300を超えるケースは69％と推計。現状は約186で、この分析は研究者個人の見解とされる。",
+      "category": "Economy",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "経済"
+      ],
+      "duplicate_group": "1f61231423fe",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-12T22:57:07Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7df510a1c9fe2856",
+      "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-11T10:05:53Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "summary": "FANZAは12月11日までに、AI画像の生成・投稿サービス「スタジオβ」を開始しました。会話形式とプロンプト入力の2モードがあり、画風や色調に応じてモデルを選べます。DMMアカウントが必要で、生成は有料。画像は審査後に公開でき、FANZA配信作品をモデル学習に使わず、外部事業者にも学習用に提供しないと説明しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "dc838d024622",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-11T10:05:53Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5c82023f29f96f78",
+      "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+      "source": "財務省",
+      "published_at": "2026-12-12T00:58:00Z",
+      "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html",
+      "summary": "財務省によると、片山大臣は令和8年（2026年）12 月12日、UHCハイレベルフォーラム出席のため来日した南アフリカ共和国のゴドングワナ財務大臣と面会した。 両大臣は、経済協力などを含む二国間関係と、アフリカ開発における国際協力について意見を交換した。具体的な合意や今後の施策は資料に記載されていない。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "8752fd49b8e2",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+          "source": "財務省",
+          "published_at": "2026-12-12T00:58:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html"
+        },
+        {
+          "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
+          "source": "財務省",
+          "published_at": "2026-12-12T00:58:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "medium_priority": 2,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "e8e478316f9cd7cd",
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-11T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+      "summary": "法務省は、譲渡担保契約・所有権留保契約に関する法律と関連法の施行に伴う政令案について、意見募集を開始した。公示・受付開始は2026年12月12 日で、締切は2027年1月12日23時59分。案件番号は300080361で、募集は民事分野。案の具体的な内容は資料本文に示されていない。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令",
+        "意見募集"
+      ],
+      "duplicate_group": "4e0e3c6c429e",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-11T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象特別警報・警報・注意報",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "アジア太平洋地上実況図",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "8件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象特別警報・警報・注意報",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "Introducing GPT‑6.3 Astra",
+      "detail": "2件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+      "detail": "重要度 8/10 です。"
+    }
+  ]
+}
