@@ -2,72 +2,86 @@
   {
     "title": "気象警報・注意報（Ｒ０６）（集約通報）",
     "source": "JMA regular",
-    "published_at": "2026-12-15T15:30:51Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215153053_0_VPWS50_010000.xml",
+    "published_at": "2026-12-16T09:30:50Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216093052_0_VPWS50_010000.xml",
     "summary": "【警戒・注意事項集約定時通報】"
   },
   {
     "title": "気象警報・注意報（Ｒ０６）（集約通報）",
     "source": "JMA regular",
-    "published_at": "2026-12-15T15:20:52Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215152053_0_VPWS50_010000.xml",
+    "published_at": "2026-12-16T09:20:51Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216092053_0_VPWS50_010000.xml",
     "summary": "【警戒・注意事項集約定時通報】"
   },
   {
     "title": "気象警報・注意報（Ｒ０６）（集約通報）",
     "source": "JMA regular",
-    "published_at": "2026-12-15T15:10:50Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215151051_0_VPWS50_010000.xml",
+    "published_at": "2026-12-16T09:10:49Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216091051_0_VPWS50_010000.xml",
     "summary": "【警戒・注意事項集約定時通報】"
   },
   {
     "title": "気象警報・注意報（Ｒ０６）（集約通報）",
     "source": "JMA regular",
-    "published_at": "2026-12-15T15:01:14Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215150116_0_VPWS50_010000.xml",
+    "published_at": "2026-12-16T09:01:15Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216090116_0_VPWS50_010000.xml",
     "summary": "【警戒・注意事項集約定時通報】"
   },
   {
     "title": "気象警報・注意報（Ｒ０６）（集約通報）",
     "source": "JMA regular",
-    "published_at": "2026-12-15T14:50:51Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215145053_0_VPWS50_010000.xml",
+    "published_at": "2026-12-16T08:50:52Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216085054_0_VPWS50_010000.xml",
     "summary": "【警戒・注意事項集約定時通報】"
   },
   {
     "title": "気象特別警報・警報・注意報",
     "source": "JMA extra",
-    "published_at": "2026-12-15T13:57:52Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215135753_0_VPWW53_471000.xml",
-    "summary": "【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。"
+    "published_at": "2026-12-16T09:34:29Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216093431_0_VPWW53_460100.xml",
+    "summary": "【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅地方では、強風に注意してください。薩摩、大隅、種子島・屋久島地方では、高波や落雷に注意してください。"
   },
   {
     "title": "気象警報・注意報（Ｈ２７）",
     "source": "JMA extra",
-    "published_at": "2026-12-15T13:57:52Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215135752_0_VPWW54_473000.xml",
-    "summary": "【宮古島地方気象警報・注意報】宮古島地方では、高波に注意してください。"
+    "published_at": "2026-12-16T09:34:29Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216093431_0_VPWW54_460100.xml",
+    "summary": "【鹿児島県（奄美地方を除く）気象警報・注意報】薩摩、大隅地方では、強風に注意してください。薩摩、大隅、種子島・屋久島地方では、高波や落雷に注意してください。"
   },
   {
     "title": "気象特別警報・警報・注意報",
     "source": "JMA extra",
-    "published_at": "2026-12-15T13:57:52Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215135752_0_VPWW53_473000.xml",
-    "summary": "【宮古島地方気象警報・注意報】宮古島地方では、高波に注意してください。"
+    "published_at": "2026-12-16T07:57:59Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216075800_0_VPWW53_460040.xml",
+    "summary": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、落雷に注意してください。"
   },
   {
     "title": "気象警報・注意報（Ｈ２７）",
     "source": "JMA extra",
-    "published_at": "2026-12-15T13:57:52Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215135753_0_VPWW54_471000.xml",
-    "summary": "【沖縄本島地方気象警報・注意報】沖縄本島地方では、高波に注意してください。"
+    "published_at": "2026-12-16T07:57:59Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216075800_0_VPWW54_460040.xml",
+    "summary": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、落雷に注意してください。"
   },
   {
     "title": "気象特別警報・警報・注意報",
     "source": "JMA extra",
-    "published_at": "2026-12-15T13:57:51Z",
-    "url": "https://www.data.jma.go.jp/developer/xml/data/20261215135752_0_VPWW53_474000.xml",
-    "summary": "【八重山地方気象警報・注意報】八重山地方では、高波に注意してください。"
+    "published_at": "2026-12-16T07:57:58Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261216075759_0_VPWW53_390000.xml",
+    "summary": "【高知県気象警報・注意報】東部、西部では、高波に注意してください。高知県では、落雷に注意してください。"
+  },
+  {
+    "title": "The judgement bubble",
+    "source": "OpenAI",
+    "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "source": "OpenAI",
+    "published_at": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
   },
   {
     "title": "AI use is accelerating. So is the gap between companies.",
@@ -77,6 +91,13 @@
     "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
   },
   {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "source": "OpenAI",
+    "published_at": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+  },
+  {
     "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
     "source": "OpenAI",
     "published_at": "Mon, 14 Dec 2026 20:00:00 GMT",
@@ -84,25 +105,25 @@
     "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
   },
   {
-    "title": "Meet Skydive",
-    "source": "OpenAI",
-    "published_at": "Mon, 14 Dec 2026 18:00:00 GMT",
-    "url": "https://openai.com/index/meet-skydive",
-    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 15 Dec 2026 18:01:30 +0000",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "summary": ""
   },
   {
-    "title": "Preserving human understanding in the age of superintelligence",
-    "source": "OpenAI",
-    "published_at": "Mon, 14 Dec 2026 12:00:00 GMT",
-    "url": "https://openai.com/index/preserving-human-understanding",
-    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 15 Dec 2026 17:53:30 +0000",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "summary": ""
   },
   {
-    "title": "Is insurance the answer?",
-    "source": "OpenAI",
-    "published_at": "Mon, 14 Dec 2026 18:00:00 GMT",
-    "url": "https://openai.com/index/is-insurance-the-answer",
-    "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    "title": "Gemini Decision 2: A frontier decision model",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 15 Dec 2026 09:55:26 +0000",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "summary": ""
   },
   {
     "title": "Easing power grid congestion",
@@ -119,25 +140,18 @@
     "summary": ""
   },
   {
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "source": "Google DeepMind",
-    "published_at": "Thu, 10 Dec 2026 13:59:25 +0000",
-    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    "title": "A more helpful creative agent in Google Flow",
+    "source": "Google AI",
+    "published_at": "Tue, 15 Dec 2026 18:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "summary": "a video showing the flow launch film"
   },
   {
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "source": "Google DeepMind",
-    "published_at": "Tue, 08 Dec 2026 14:20:38 +0000",
-    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "summary": ""
-  },
-  {
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "source": "Google DeepMind",
-    "published_at": "Tue, 01 Dec 2026 17:01:46 +0000",
-    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "summary": ""
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "source": "Google AI",
+    "published_at": "Tue, 15 Dec 2026 17:30:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background."
   },
   {
     "title": "How scientists really use AI, according to new data",
@@ -161,87 +175,94 @@
     "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\" />Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
   },
   {
-    "title": "Playground is expanding to more countries and languages around the world.",
-    "source": "Google AI",
-    "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp\" />Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-  },
-  {
-    "title": "Search Live adds new visual responses for your voice conversations.",
-    "source": "Google AI",
-    "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
-    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp\" />Google Search Live now delivers visual responses to support voice conversations. Get the details."
-  },
-  {
-    "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+    "title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
     "source": "ITmedia AI＋",
-    "published_at": "Tue, 15 Dec 2026 17:04:30 +0900",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
-    "summary": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。"
+    "published_at": "Wed, 16 Dec 2026 16:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+    "summary": "業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。"
   },
   {
-    "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+    "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
     "source": "ITmedia AI＋",
-    "published_at": "Tue, 15 Dec 2026 17:00:00 +0900",
-    "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-    "summary": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。"
+    "published_at": "Wed, 16 Dec 2026 12:29:50 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+    "summary": "OpenAIは、ChatGPTのAIエージェント「dot」のメール機能を「ChatGPT Plus」にも段階的に提供すると発表した。専用メールアドレス宛てに転送やCCで仕事を依頼でき、代理で第三者へのメール送信も可能だ。あわせて回答の「読み上げ」音声の改善も発表し、2027年1月5日に旧音声を終了する。"
   },
   {
-    "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+    "title": "AIに実際に“起業”させてみた??7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
     "source": "ITmedia AI＋",
-    "published_at": "Tue, 15 Dec 2026 14:02:52 +0900",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
-    "summary": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。"
+    "published_at": "Wed, 16 Dec 2026 12:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+    "summary": "米国ニューヨークを拠点とするAIスタートアップ・The General Intelligence Company of New Yorkに所属する研究者らが発表した論文「Make no mistakes: Autonomous companies in the wild」は、AIエージェントが現実の市場で自律的に会社を立ち上げ運営し、利益を出せるのかを検証した研究報告だ。"
   },
   {
-    "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
     "source": "ITmedia AI＋",
-    "published_at": "Tue, 15 Dec 2026 13:43:58 +0900",
-    "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
-    "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。"
+    "published_at": "Wed, 16 Dec 2026 11:22:44 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+    "summary": "Googleは、デスクトップ版「Gemini」アプリの複数の新機能を発表した。Mac版ではPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放するほか、米国向けにApple純正アプリ連携を追加。Windows版には「Alt＋G」で呼び出せるミニチャットやウィンドウ共有などを導入する。"
   },
   {
-    "title": "蓄積された2D図面をAIで3Dモデル化",
+    "title": "The New York Times、GoogleとAIコンテンツ契約　AI製品に記事を提供",
     "source": "ITmedia AI＋",
-    "published_at": "Tue, 15 Dec 2026 13:00:00 +0900",
-    "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
-    "summary": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。"
+    "published_at": "Wed, 16 Dec 2026 10:39:36 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
+    "summary": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。"
   },
   {
-    "title": "第１回 国土交通省モビリティ新技術実装推進本部を開催します！〜国土交通省本省にて新技術のパネル展示を同時開催〜",
+    "title": "「NIPPON防災資産」の第３回認定式を開催します〜新たに４件を認定し、災害の記憶と教訓を未来へ〜",
     "source": "国土交通省プレスリリース",
-    "published_at": "2026-12-15T05:00:00+09:00",
-    "url": "http://www.mlit.go.jp/report/press/sogo17_hh_000216.html",
+    "published_at": "2026-12-16T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html",
     "summary": ""
   },
   {
-    "title": "国土交通省のインフラ長寿命化に関する取組状況を取りまとめました〜インフラ長寿命化計画（行動計画）のフォローアップ結果〜",
+    "title": "令和７年の水害被害額（暫定値）は全国で約3,100億円",
     "source": "国土交通省プレスリリース",
-    "published_at": "2026-12-15T05:00:00+09:00",
-    "url": "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00019.html",
+    "published_at": "2026-12-16T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html",
     "summary": ""
   },
   {
-    "title": "第３次国土交通省インフラ長寿命化計画（行動計画）を策定しました〜インフラマネジメントへの戦略的転換に向けた取組の充実を図ります〜",
+    "title": "「道路地下空間利用のあり方等検討委員会（第２回）」の開催について〜道路地下空間利用のあり方の方向性を議論〜",
     "source": "国土交通省プレスリリース",
-    "published_at": "2026-12-15T05:00:00+09:00",
-    "url": "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00017.html",
+    "published_at": "2026-12-16T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/road01_hh_002185.html",
     "summary": ""
   },
   {
-    "title": "令和９年度技術検定のスケジュール等を公表します〜実施計画を国土交通省HPに掲載〜",
+    "title": "第３回　北陸新幹線（敦賀・新大阪間）小委員会の開催について",
     "source": "国土交通省プレスリリース",
-    "published_at": "2026-12-15T05:00:00+09:00",
-    "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00375.html",
+    "published_at": "2026-12-16T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/tetsudo01_hh_000272.html",
     "summary": ""
   },
   {
-    "title": "主要都市の地価は11四半期連続で全地区において上昇〜令和８年第２四半期・第３四半期地価LOOKレポート〜",
+    "title": "乃木坂４６が軽貨物事業の新たな安全規制を分かりやすく紹介！〜国土交通省×乃木坂４６「黒ナンバールール改正中！」〜",
     "source": "国土交通省プレスリリース",
-    "published_at": "2026-12-15T05:00:00+09:00",
-    "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo04_hh_000001_00089.html",
+    "published_at": "2026-12-16T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/jidosha02_hh_000786.html",
+    "summary": ""
+  },
+  {
+    "title": "業態別の日銀当座預金残高（11月）",
+    "source": "日本銀行",
+    "published_at": "Wed, 16 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+    "source": "日本銀行",
+    "published_at": "Wed, 16 Dec 2026 14:05:00 +0900",
+    "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
+    "summary": ""
+  },
+  {
+    "title": "本店見学案内担当者の募集について",
+    "source": "日本銀行",
+    "published_at": "Wed, 16 Dec 2026 11:00:00 +0900",
+    "url": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
     "summary": ""
   },
   {
@@ -256,27 +277,6 @@
     "source": "日本銀行",
     "published_at": "Tue, 15 Dec 2026 17:00:00 +0900",
     "url": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
-    "summary": ""
-  },
-  {
-    "title": "短観（12月）＜調査全容＞",
-    "source": "日本銀行",
-    "published_at": "Tue, 15 Dec 2026 08:50:00 +0900",
-    "url": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
-    "summary": ""
-  },
-  {
-    "title": "日本銀行が保有する国債の銘柄別残高",
-    "source": "日本銀行",
-    "published_at": "Mon, 14 Dec 2026 17:00:00 +0900",
-    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-    "summary": ""
-  },
-  {
-    "title": "営業毎旬報告（12月10日現在）",
-    "source": "日本銀行",
-    "published_at": "Mon, 14 Dec 2026 10:00:00 +0900",
-    "url": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
     "summary": ""
   },
   {
@@ -315,39 +315,53 @@
     "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1336/\">続きを読む</a>"
   },
   {
-    "title": "流動性供給(第467回)入札において追加発行した国債の銘柄",
+    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月15日(火曜日))",
     "source": "財務省",
-    "published_at": "Tue, 15 Dec 2026 17:00:00 +0900",
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215a.htm",
+    "published_at": "Wed, 16 Dec 2026 14:20:00 +0900",
+    "url": "https://www.mof.go.jp/public_relations/conference/my20261215.html",
     "summary": ""
   },
   {
-    "title": "「AI時代の人材・組織開発に関するワークショップ」第３回会合を開催しました",
+    "title": "国庫短期証券（第1426回）の入札結果",
     "source": "財務省",
-    "published_at": "Tue, 15 Dec 2026 15:00:00 +0900",
-    "url": "https://www.mof.go.jp/insideLink/20261214115329.html",
+    "published_at": "Wed, 16 Dec 2026 12:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm",
     "summary": ""
   },
   {
-    "title": "日米政府の戦略的投資イニシアティブに関する協議委員会の会合を開催（令和8年12月15日）",
+    "title": "国庫短期証券（第1426回）の入札発行",
     "source": "財務省",
-    "published_at": "Tue, 15 Dec 2026 13:00:00 +0900",
-    "url": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html",
+    "published_at": "Wed, 16 Dec 2026 10:20:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261216.htm",
     "summary": ""
   },
   {
-    "title": "流動性供給(第467回)入札結果",
+    "title": "財政投融資分科会（令和8年11月17日開催）議事要旨",
     "source": "財務省",
-    "published_at": "Tue, 15 Dec 2026 12:35:00 +0900",
-    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215.htm",
+    "published_at": "Wed, 16 Dec 2026 10:00:00 +0900",
+    "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html",
     "summary": ""
   },
   {
-    "title": "製造たばこの小売定価の認可",
+    "title": "入札、落札結果情報（物品・役務）",
     "source": "財務省",
-    "published_at": "Tue, 15 Dec 2026 12:00:00 +0900",
-    "url": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html",
+    "published_at": "Wed, 16 Dec 2026 10:00:00 +0900",
+    "url": "https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm",
     "summary": ""
+  },
+  {
+    "title": "産業競争力強化法施行規則の一部を改正する命令（案）等に対する意見公募について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-15T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230106&Mode=0",
+    "summary": "案の公示日：2026/12/16<br />受付締切日時：2027/01/20 17:00<br />カテゴリー：産業一般<br />問合せ先（所管省庁・部局名等）：中小企業庁　経営支援部　創業・新事業促進室<br />"
+  },
+  {
+    "title": "「電気通信事業法第27条の３等の運用に関するガイドライン」の改正案に対する意見募集",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-15T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210813&Mode=0",
+    "summary": "案の公示日：2026/12/16<br />受付締切日時：2027/01/19 23:59<br />カテゴリー：電気通信<br />問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電気通信事業部料金サービス課\n電話：０３ー５２５３－５８４５<br />"
   },
   {
     "title": "住民基本台帳法施行令等の一部を改正する政令（案）に対する意見募集",
@@ -368,21 +382,14 @@
     "source": "e-Gov 意見募集全件",
     "published_at": "2026-12-14T15:00:Z",
     "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0",
-    "summary": "案の公示日：2026/12/15<br />受付締切日時：2027/01/13 23:59<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：農林水産省消費・安全局農産安全管理課\n03-3502-8111（内線4510）<br />"
+    "summary": "案の公示日：2026/12/15<br />受付締切日時：2027/01/13 23:59<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：農林水産省消費・安全局農産安全管理課\n電話：03-3502-8111（内線4510）<br />"
   },
   {
-    "title": "学校教育法施行規則及び高等学校通信教育規程の一部を改正する省令案並びに高等学校の通信教育の適正な実施及び運営の確保のための基本的な指針案に関するパブリック・コメント（意見公募手続）の実施について",
-    "source": "e-Gov 意見募集全件",
-    "published_at": "2026-12-14T15:00:Z",
-    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001519&Mode=0",
-    "summary": "案の公示日：2026/12/15<br />受付締切日時：2027/01/13 23:59<br />カテゴリー：教育<br />問合せ先（所管省庁・部局名等）：文部科学省初等中等教育局高等学校振興課（03-5253-4111（内線3705））<br />"
-  },
-  {
-    "title": "中小企業等経営強化法施行規則の一部を改正する省令（案）に対する意見募集",
-    "source": "e-Gov 意見募集全件",
-    "published_at": "2026-12-14T15:00:Z",
-    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230107&Mode=0",
-    "summary": "案の公示日：2026/12/15<br />受付締切日時：2027/01/13 23:59<br />カテゴリー：産業一般<br />問合せ先（所管省庁・部局名等）：中小企業庁経営支援部経営安定対策室<br />"
+    "title": "「公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令（案）」に関する御意見募集の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-15T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=235040018&Mode=1",
+    "summary": "結果の公示日：2026/12/16<br />案の公示日：2026/10/01<br />受付締切日時：2026/10/30 23:59<br />命令等の公布日：2026/12/16<br />提出意見数：5<br />カテゴリー：国民生活の安全・安心の確保<br />問合せ先（所管省庁・部局名等）：消費者庁参事官（公益通報・協働担当）（03-3507-8800）<br />"
   },
   {
     "title": "「飼料及び飼料添加物の成分規格等に関する省令の一部改正案についての意見・情報の募集」の結果について",
@@ -392,31 +399,24 @@
     "summary": "結果の公示日：2026/12/15<br />案の公示日：2026/08/28<br />受付締切日時：2026/09/26 23:59<br />命令等の公布日：2026/12/15<br />提出意見数：5<br />カテゴリー：農業<br />問合せ先（所管省庁・部局名等）：農林水産省消費・安全局畜水産安全管理課 \n電話：03-3502-8111（内線4546）<br />"
   },
   {
-    "title": "鳥獣の保護及び管理を図るための事業を実施するための基本的な指針の改正案に関する意見の募集（パブリック・コメント）の結果について",
+    "title": "道路運送車両の保安基準の細目を定める告示等の一部を改正する告示案について",
     "source": "e-Gov 結果公示全件",
-    "published_at": "2026-12-13T15:00:Z",
-    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260015&Mode=1",
-    "summary": "結果の公示日：2026/12/14<br />案の公示日：2026/06/09<br />受付締切日時：2026/07/09 00:00<br />命令等の公布日：2026/12/14<br />提出意見数：975<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：環境省自然環境局野生生物課鳥獣保護管理室<br />"
+    "published_at": "2026-12-14T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260934&Mode=1",
+    "summary": "結果の公示日：2026/12/15<br />案の公示日：2026/10/05<br />受付締切日時：2026/11/05 14:00<br />命令等の公布日：2026/12/15<br />提出意見数：4<br />カテゴリー：陸運<br />問合せ先（所管省庁・部局名等）：国土交通省物流・自動車局車両基準・国際課<br />"
   },
   {
-    "title": "「生活環境動植物の被害防止に係る農薬登録基準値（案）」に対する意見募集の結果について",
+    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令案に関する意見募集の結果について",
     "source": "e-Gov 結果公示全件",
-    "published_at": "2026-12-13T15:00:Z",
-    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260040&Mode=1",
-    "summary": "結果の公示日：2026/12/14<br />案の公示日：2026/07/09<br />受付締切日時：2026/08/08 00:00<br />命令等の公布日：2026/12/14<br />提出意見数：15<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：環境省水・大気環境局環境管理課農薬環境管理室<br />"
+    "published_at": "2026-12-14T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260220&Mode=1",
+    "summary": "結果の公示日：2026/12/15<br />案の公示日：2026/10/16<br />受付締切日時：2026/11/16 23:59<br />命令等の公布日：2026/12/15<br />提出意見数：84<br />カテゴリー：厚生<br />問合せ先（所管省庁・部局名等）：医薬局総務課\n03-5253-1111（内線4211）\n03-3595-2377（直通）<br />"
   },
   {
-    "title": "「水質汚濁に係る農薬登録基準値（案）」に対する意見募集の結果について",
+    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第三十六条の三第二項の規定に基づき厚生労働大臣が指定する医薬品（案）に関する意見募集の結果について",
     "source": "e-Gov 結果公示全件",
-    "published_at": "2026-12-13T15:00:Z",
-    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260041&Mode=1",
-    "summary": "結果の公示日：2026/12/14<br />案の公示日：2026/07/09<br />受付締切日時：2026/08/08 00:00<br />命令等の公布日：2026/12/14<br />提出意見数：2<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：環境省水・大気環境局環境管理課農薬環境管理室<br />"
-  },
-  {
-    "title": "周波数再編アクションプラン（令和８年度版）の公表",
-    "source": "e-Gov 結果公示全件",
-    "published_at": "2026-12-13T15:00:Z",
-    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210777&Mode=1",
-    "summary": "結果の公示日：2026/12/14<br />案の公示日：2026/09/19<br />受付締切日時：2026/10/23 23:59<br />命令等の公布日：2026/12/14<br />提出意見数：134<br />カテゴリー：電気通信<br />問合せ先（所管省庁・部局名等）：総務省総合通信基盤局電波部電波政策課共用係\nTel:03-5253-5874<br />"
+    "published_at": "2026-12-14T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260221&Mode=1",
+    "summary": "結果の公示日：2026/12/15<br />案の公示日：2026/10/16<br />受付締切日時：2026/11/16 23:59<br />命令等の公布日：2026/12/15<br />提出意見数：33<br />カテゴリー：厚生<br />問合せ先（所管省庁・部局名等）：厚生労働省医薬局総務課\n03-3595-2377（直通）<br />"
   }
 ]
