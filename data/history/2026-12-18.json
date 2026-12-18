@@ -1,0 +1,1928 @@
+{
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18T09:56:08+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 12,
+    "articles_before_grouping": 48,
+    "story_groups": 39,
+    "duplicates_merged": 9,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "d8b5788a2c62b1d9",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-18T00:54:24Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005425_0_VPWW54_012000.xml",
+      "summary": "上川・留萌地方では風雪と高波への注意が呼び掛けられている。上川地方では、電線などへの着雪にも注意が必要とされている。発表日時や警報の有無、対象期間は資料に記載されていない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "6b78c5650fe2",
+      "is_watchlist": true,
+      "duplicate_count": 9,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-18T00:50:59Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005103_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-18T00:40:56Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218004101_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-18T00:30:51Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218003056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-18T00:20:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218002102_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-18T00:10:57Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218001102_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-18T00:54:24Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005425_0_VPWW54_012000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（波浪）",
+          "source": "JMA extra",
+          "published_at": "2026-12-18T00:54:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005416_0_VPWW59_012000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-18T00:50:12Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005013_0_VPWW54_410000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-18T00:50:12Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005013_0_VPWW53_410000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7d223579d23e6f03",
+      "title": "気象特別警報・警報・注意報",
+      "source": "JMA extra",
+      "published_at": "2026-12-18T00:54:24Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005425_0_VPWW53_012000.xml",
+      "summary": "上川・留萌地方では風雪と高波への注意が呼び掛けられている。上川地方では電線などへの着雪にも注意が必要とされている。発表日時や警報の有無、対象期間は資料に記載されていない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "5ea19f7f88d2",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-18T00:54:24Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261218005425_0_VPWW53_012000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "特別警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "87588e29dd0215bb",
+      "title": "Global post-election report",
+      "source": "OpenAI",
+      "published_at": "2026-12-17T17:00:00Z",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAIは2026年12月17日、各国の選挙に向けた取り組みを振り返る報告書を公表した。投票者への正確で中立的な情報提供、不正利用への対策、選挙を守る関係者への支援を柱とし、ChatGPT検索や外部団体との連携にも触れている。報告書本文の後半は資料に含まれず、成果の詳細は確認できない。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "a1aa4208852d",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "Global post-election report",
+          "source": "OpenAI",
+          "published_at": "2026-12-17T17:00:00Z",
+          "url": "https://openai.com/index/global-post-election-report"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a9e79e8ade0e8634",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI",
+      "published_at": "2026-12-17T00:00:00Z",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "summary": "英国の飲料会社PerfectTedは、ChatGPT、Codex、OpenAI APIを創造や業務自動化に活用し、約90人の組織でAI利用を広げている。製品は50カ国超・5万カ所超で販売され、同社は2026年末にARR１ 億ドルを目指し、2027年1月に米国のスーパーやカフェへ展開する計画だ。記事後半が欠けており、自動化による効果の全容は不明。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "678ffa348852",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "OpenAI"
+      ],
+      "related_articles": [
+        {
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "source": "OpenAI",
+          "published_at": "2026-12-17T00:00:00Z",
+          "url": "https://openai.com/business/customer-stories/perfectted"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f2fa605e58ec3ccf",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38Z",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "summary": "Google DeepMindは、リアルタイム音声・映像対話モデル「Gemini Live 1」と 「Gemini Live Duplex 1」を発表しました。Duplex 1は映像を見ながら聞く・話すことを同時に行う全二重型で、Live 1は70以上の言語と2000種類以上の音声に対応する大規模運用向けモデルです。両モデルはGoogle AI Studioで試用でき、Live 1はGeminiアプリでも提供開始。評価指標ではDuplex 1が総合1位、Live 1が3位となりました。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "7923efc6de14",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-16T20:03:38Z",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ebba7d7b1d91adf3",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI",
+      "published_at": "2026-12-16T16:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "summary": "Googleはサイバー防御向けモデル「Gemini Titanium」を発表し、審査を通過したパートナーに新たな管理区分「Fairwind Beacon」を通じて提供します。Googleの説明では、Chromiumの検証で同クラスの競合モデルの5倍の脆弱性を確認し、140件の未知の脆弱性を発見、テスト対象の97％超で高品質な修正案を生成しました。Wizも認可済み環境の検証に使用し、今後の本番ワークフローへの導入を進めるとしています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "013c533c79de",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "Google AI",
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-16T16:00:35Z",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        },
+        {
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source": "Google AI",
+          "published_at": "2026-12-16T16:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "multiple_sources": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c55ac896ce09b958",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "source": "Google AI",
+      "published_at": "2026-12-17T17:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "Google DeepMindは、医療画像、臨床文書、単一細胞の遺伝子発現データを共通の埋め込み空間に対応させる医療向けモデル「EmbeddingGemma for Biomedicine」を公開した。 テキスト用は2億7000万、画像対応は4億4000万パラメーターで、8192トークンを扱い、院内サーバーやオフライン環境で検索・分類などに使える。資料は途中で切れており、提供条件などは不明。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "7a7103309bde",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Introducing EmbeddingGemma for Biomedicine",
+          "source": "Google AI",
+          "published_at": "2026-12-17T17:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "e5453592470cc1df",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "source": "Google AI",
+      "published_at": "2026-12-17T17:00:00Z",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "summary": "Googleは新しいGoogle FinanceアプリをiOS向けに世界で提供開始した。リアルタイム市場データや株価チャート、ウォッチリスト、保有資産の構成分析に加え、金融に関する質問へウェブ情報のリンク付きでAIが回答する機能を備える。Android版は同年初めに先行公開されており、ダウンロード先としてApp StoreとGoogle Playが案内されている。",
+      "category": "AI / Technology",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "0325171563de",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "source": "Google AI",
+          "published_at": "2026-12-17T17:00:00Z",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5780ebee5f59eacf",
+      "title": "What artists taught us about creative tools in 2026",
+      "source": "Google AI",
+      "published_at": "2026-12-17T14:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "summary": "Googleは2026年、映画制作者や音楽家、 デザイナー、文化機関と生成AIツールを共同検討し、創作現場の要望を製品開発に反映したと報告した。歴史的場面の再構成や手描き作品のアニメーション化などの事例を挙げ、Google FlowやLyria 4、Google Arts & Cultureの改善に活用すると説明。記事は４つの学びを掲げるが、資料の後半が欠けており全項目は確認できない。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "1a5169377b92",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "What artists taught us about creative tools in 2026",
+          "source": "Google AI",
+          "published_at": "2026-12-17T14:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d82e53a07bc1bd30",
+      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-18T00:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "summary": "Google Cloudは2026年6月12日、AIエージェント向けの知識を記述するオープン形式「Open Knowledge Format（OKF）」のバージョン0.1を公開した。YAMLのメタデータを付けたMarkdownファイル群で知識を表し、必須項目はtypeのみ。特定のベンダーやSDKに依存せず、Gitなどで管理・共有し、人と複数のエージェントが利用できる設計としている。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "dc94ce8acb73",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-18T00:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3a69780f77ef9725",
+      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-17T23:30:00Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+      "summary": "JEITAは2026年12月15日の会見で、初の 「デジタル経済調査レポート」を公表し、2030年の世界デジタル市場を12.1兆ドルと予測した。会長の新野隆氏は、フロンティアAIではなく、製造現場のデータや運用経験を生かすフィジカルAIを日本の強みと説明。循環経済のデータ連携では11組織の作業部会が発足し、AI関連投資は今後５年の動向を注視するとした。",
+      "category": "Economy",
+      "importance_score": 7,
+      "relevance_score": 2,
+      "keywords": [
+        "経済"
+      ],
+      "duplicate_group": "ab8f7e52f280",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-17T23:30:00Z",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "567e15db26d75cf6",
+      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-17T23:00:00Z",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+      "summary": "三菱電機は2026年10月、グループのAI活用を支えるAIエージェント基盤について、 AIマネジメントシステムの国際規格ISO/IEC 42001認証を取得した。同規格はAI固有のリスクを評価・軽減し、 公平性やプライバシー、透明性などに配慮した開発・提供・利用を求める。記事では取得の狙いや工夫を担当者に聞いているが、資料から認証範囲の詳細は分からない。",
+      "category": "World",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "国際"
+      ],
+      "duplicate_group": "ff1bee5bd955",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-17T23:00:00Z",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "850de407e171463e",
+      "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-17T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "summary": "ITmediaの筆者が2026年のAI 動向を、自ら試した日本語入力や動画制作などの道具を通じて振り返った。AIは職場に広がり、音声入力や動画編集にも使われ、エージェントの利用も話題になった一方、記事は情報漏えい事件にも言及する。紹介された試行にはMeltypeやDaVinci ResolveのAI利用などがあるが、資料は途中で途切れており、年間総括の全容は確認できない。",
+      "category": "Japan",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "日本"
+      ],
+      "duplicate_group": "5a720730aa97",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-17T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5d34905eedab92f5",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-17T22:10:50Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "summary": "Anthropicは12月17日、デスクトップ版Claudeに、ほぼ全てのPCアプリやウェブサイトで音声入力・文章編集ができるβ版「クイック入力」を追加した。個人向けプランで利用でき、法人向けTeamとEnterpriseは対象外。スマートフォンには日本語を含む50言語の対面リアルタイム翻訳を追加し、音声入力は60言語、音声モードは50言語に拡大した。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "2e7aa8524d95",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-17T22:10:50Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "52a6112632108432",
+      "title": "宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-17T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html",
+      "summary": "国土交通省は、宅配ボックスや置き配、コンビニ受取などを広めるためのガイドラインを策定した。2026年10月の多様な受取方法の利用率は大手３ 社で30.9％、再配達率は大手６社合計で8.1％となり、前回調査から改善が横ばいだった。ガイドラインは各方法の特徴や注意点、引き渡し時点、トラブル対応などを整理し、事業者や自治体などと周知を進める。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "c1c27b734260",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "宅配便の多様な受取方法の普及に向けたガイドラインを策定しました〜宅配便サービスの持続可能性の確保に向けて〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-17T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Clinical Research"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "7aa886bd6dcce259",
+      "title": "「日本ネイチャ―ポジティブコンソーシアム」の設立と会員の募集について〜2030年のネイチャーポジティブの実現に向けた取組を加速します〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-16T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/sogo10_hh_000395.html",
+      "summary": "環境省、農林水産省、経済産業省、国土交通省は、2030年のネイチャーポジティブ実現に向け「日本ネイチャーポジティブコンソーシアム」を設置し、自治体、企業、団体、個人などの会員を無料で募集する。設立総会は2027年1月20日、東京の日経ホールとオンラインで開催予定で、対面定員は400人。一般参加の申込期限は1月18日、ポスター参加は1月6日。",
+      "category": "Japan",
+      "importance_score": 5,
+      "relevance_score": 3,
+      "keywords": [
+        "日本"
+      ],
+      "duplicate_group": "cb60b97f6bbc",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "「日本ネイチャ―ポジティブコンソーシアム」の設立と会員の募集について〜2030年のネイチャーポジティブの実現に向けた取組を加速します〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-16T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/sogo10_hh_000395.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "d3426ac698353790",
+      "title": "建設総合統計（令和8年10月分）",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-16T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/joho04_hh_001409.html",
+      "summary": "国土交通省は、2026年10月分の建設総合統計を政府統計ポータル「e-Stat」で公表した。同統計は建築着工統計と建設工事受注動態統計の工事費を基に、工事の進捗に応じた月ごとの出来高を推計し、国内の建設活動を把握するもの。基礎統計の改定や確定投資額に基づく補正により、過去の数値も改定される場合がある。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "7828d6fdb54e",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "建設総合統計（令和8年10月分）",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-16T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/joho04_hh_001409.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "e98d3c1ca2532d71",
+      "title": "気候変動を考慮した長期計画の変更について議論します（黒部川 、常願寺川 、大井川）〜流域治水の観点も踏まえた河川整備基本方針の見直し〜",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-16T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001377.html",
+      "summary": "国土交通省は2026 年12月21日、河川整備基本方針検討小委員会を開き、黒部川・常願寺川・大井川の長期計画見直しを審議する。 気候変動と流域治水を踏まえ、富山県の２水系は２回目、静岡県の大井川水系は初回の審議となる。会議は15時から17時まで公開で行う予定だが、傍聴はウェブのみで、申し込み期限は12月18日15 時。",
+      "category": "Science",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [
+        "気候"
+      ],
+      "duplicate_group": "9f17c9aea45c",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "気候変動を考慮した長期計画の変更について議論します（黒部川 、常願寺川 、大井川）〜流域治水の観点も踏まえた河川整備基本方針の見直し〜",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-16T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001377.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "気候",
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "e0d9c967bc9f079f",
+      "title": "リコールの届出について（いすゞ エルフ 他）",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-16T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005928.html",
+      "summary": "いすゞ自動車は2026年12月17日、車両のリコールを国土交通大臣に届け出た。対象車種には「エルフ」などが含まれるが、資料本文には対象台数、製造期間、不具合の内容や改善措置が記載されておらず、詳細は添付の届出一覧表と説明図に示される。所有車が対象かどうかは販売店または届出者への確認を国交省が案内している。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "bf0331afe697",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "リコールの届出について（いすゞ エルフ 他）",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-16T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005928.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "39851e5ecfc0f588",
+      "title": "総裁記者会見ライブ配信（12月18日15時30分予定）",
+      "source": "日本銀行",
+      "published_at": "2026-12-18T00:30:00Z",
+      "url": "http://www.boj.or.jp/about/release/sousailive.htm",
+      "summary": "日本銀行は12月18日（金）、総裁記者会見を動画チャンネルでライブ配信する。開始時刻は15時30分の予定で、配信先は日本銀行のYouTubeチャンネル。会見内容や総裁の発言、終了時刻については資料に記載されていない。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "2fceef62fc6c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "総裁記者会見ライブ配信（12月18日15時30分予定）",
+          "source": "日本銀行",
+          "published_at": "2026-12-18T00:30:00Z",
+          "url": "http://www.boj.or.jp/about/release/sousailive.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5d2863dc17998d65",
+      "title": "報告省令レート（1月分）",
+      "source": "日本銀行",
+      "published_at": "2026-12-18T00:00:00Z",
+      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
+      "summary": "財務省は、外国為替取引の報告に用いる2027年1月分の報告省令レートを公表した。換算基準は159円につき１米ドルで、１ユーロは1.11米ドル、 １ポンドは1.32米ドル、１カナダドルは0.704米ドルなど。米ドル以外の通貨の換算相場は、原則として2026年 11月の市場実勢の平均値に基づく。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [
+        "省令"
+      ],
+      "duplicate_group": "0de3da0a47a2",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "報告省令レート（1月分）",
+          "source": "日本銀行",
+          "published_at": "2026-12-18T00:00:00Z",
+          "url": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "e4f2c1b7ed38ca13",
+      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+      "source": "日本銀行",
+      "published_at": "2026-12-18T00:00:00Z",
+      "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+      "summary": "日本銀行は、2027年1月適用の基準外国為替相場と裁定外国為替相場を公表し、１米ドルを159円と定めた。主な裁定相場は１ユーロ176円、１ポンド210円、１カナダドル112円、１中国元24円。その他の通貨は、原則として2026年11月の対米ドル市場実勢を基準相場で換算して算出する。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 0,
+      "keywords": [
+        "為替"
+      ],
+      "duplicate_group": "ca3b74b69d7d",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+          "source": "日本銀行",
+          "published_at": "2026-12-18T00:00:00Z",
+          "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f7096922148b397f",
+      "title": "実質輸出入の動向",
+      "source": "日本銀行",
+      "published_at": "2026-12-17T07:00:00Z",
+      "url": "http://www.boj.or.jp/research/research_data/reri/index.htm",
+      "summary": "日本銀行調査統計局は、価格変動を除いた輸出入の実質的な動きを定期的に公表しており、地域別・財別の実質輸出データも掲載する。2026年12月17日付の図表とデータを公開した。 2026年４月分以降は、財務省の貿易統計速報の公表翌営業日16時が原則の掲載時刻だが、統計改定などで数値や作成方法が後日変更される場合がある。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "0825ff6f5fd5",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "実質輸出入の動向",
+          "source": "日本銀行",
+          "published_at": "2026-12-17T07:00:00Z",
+          "url": "http://www.boj.or.jp/research/research_data/reri/index.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "10db182c8c72df0d",
+      "title": "資金循環統計（速報）（2026年第3四半期）",
+      "source": "日本銀行",
+      "published_at": "2026-12-16T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/sj/sj.htm",
+      "summary": "日本銀行は2026年第3四半期の資金循環統計速報を公表しました。公表資料には統計本体のPDFと参考図表のPDFのほか、2026年3月末時点の貸出金・債券・預金の期間別残高を掲載した Excelがあります。提示された資料には各項目の具体的な残高や前期比などの数値が含まれていないため、金融資産・負債の増減は確認できません。",
+      "category": "Economy",
+      "importance_score": 6,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "97f88f5014ff",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "資金循環統計（速報）（2026年第3四半期）",
+          "source": "日本銀行",
+          "published_at": "2026-12-16T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/sj/sj.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ce6ae593f0630eb5",
+      "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
+      "source": "財務省",
+      "published_at": "2026-12-18T00:30:00Z",
+      "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html",
+      "summary": "財務省関税局と欧州委員会の税制・関税同盟総局は12月15日、７年ぶりとなる第10回日EU税関協力合同委員会を開催した。越境ECの急増、AIやデータによるリスク判定、プラットフォーム連携、密輸対策などを協議し、協力推進を確認。前日にはEU税関改革セミナーも開かれ、約700人が参加して税関データハブや少額貨物制度の見直しについて理解を深めた。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "8122a9863d1a",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
+          "source": "財務省",
+          "published_at": "2026-12-18T00:30:00Z",
+          "url": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "9fd49e83bc04f2bd",
+      "title": "国債金利情報(令和8年12月17日)",
+      "source": "財務省",
+      "published_at": "2026-12-18T00:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "財務省が「国債金利情報（令和8年12月4日）」を公表したことを示す資料だが、提供された本文には金利の数値や対象となる国債の年限、前日との比較などが含まれていない。このため、12月4日時点の利回り水準や変動の内容は確認できない。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 4,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "c0ad0dce591f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国債金利情報(令和8年12月17日)",
+          "source": "財務省",
+          "published_at": "2026-12-18T00:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金利"
+        ],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "3e21e09036d9c560",
+      "title": "PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ",
+      "source": "財務省",
+      "published_at": "2026-12-17T10:15:00Z",
+      "url": "https://www.mof.go.jp/public_relations/ohter/20261217.html",
+      "summary": "PHPの深刻な脆弱性への緊急対応のため、国税庁は管理するウェブサーバーなどを点検・修正し、関連サイトを一時停止すると発表した。停止は2026年12月17日22時30分ごろから18日午前６時ごろまでの予定で、国税庁、e-Tax、路線価、公売、審判所、税大の各サイトが対象。停止中もe-Taxへのログインや申告書の送信は可能だが、ソフトのダウンロード等はできない。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "63484ec73997",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ",
+          "source": "財務省",
+          "published_at": "2026-12-17T10:15:00Z",
+          "url": "https://www.mof.go.jp/public_relations/ohter/20261217.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "4a7cb9d36393b926",
+      "title": "財務省ホームページのメンテナンスによる一部機能停止について",
+      "source": "財務省",
+      "published_at": "2026-12-17T10:00:00Z",
+      "url": "https://www.mof.go.jp/public_relations/20261217.html",
+      "summary": "財務省はPHPの重大脆弱性を修正するセキュリティリリースに対応し、2026年12月17日21時から同省ウェブサイトの一部機能を停止した。対象は意見・要望受付、キッズコーナーのランキング、税の評価機能、アンケート、個人向け国債の一部ページなど。再開時刻は未定で、機能再開後に同省サイトで知らせるとしている。",
+      "category": "Tax / Law",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "3deb0ced5a2e",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "財務省ホームページのメンテナンスによる一部機能停止について",
+          "source": "財務省",
+          "published_at": "2026-12-17T10:00:00Z",
+          "url": "https://www.mof.go.jp/public_relations/20261217.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "27f238f240f54131",
+      "title": "20年利付国債（第198回）の第II非価格競争入札結果（令和8年12月17日入札）",
+      "source": "財務省",
+      "published_at": "2026-12-17T06:15:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
+      "summary": "財務省は2026年12月17日に実施した20年利付国債（第198回）の第II非価格競争入札について、応募がなかったと公表した。資料には入札額や発行条件などの数値は記載されておらず、結果として示されたのは応募ゼロという点に限られる。問い合わせ先は理財局国債業務課の長期国債係。",
+      "category": "Financial Markets",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "9a0716b20078",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "20年利付国債（第198回）の第II非価格競争入札結果（令和8年12月17日入札）",
+          "source": "財務省",
+          "published_at": "2026-12-17T06:15:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "8d3c4ea7224f37ac",
+      "title": "種苗法施行規則の一部を改正する省令案についての意見・情報の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0",
+      "summary": "農林水産省は2026年12月 18日、種苗法施行規則の一部改正案について意見募集を開始した。対象は種苗法の規定に基づく省令で、案件番号は550004452。意見の受付は2027年1月18日23時59分まで。改正内容の詳細は資料中に示されておらず、意見提出前に募集要領と省令案の確認を求めている。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令"
+      ],
+      "duplicate_group": "460b547d301b",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "種苗法施行規則の一部を改正する省令案についての意見・情報の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004452&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3b00740d42df5c1f",
+      "title": "種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0",
+      "summary": "農林水産省は2026年12月18日、種苗法に基づく「重要な形質」を定める告示の改正案について意見募集を始めた。案件番号は550004453で、根拠条項は種苗法第２条第７項など。提出期限は2027年1月18日23時59分。改正内容の具体的な項目は資料本文に記載されておらず、告示案と募集要領は添付資料で確認できる。",
+      "category": "World",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "国際"
+      ],
+      "duplicate_group": "75e1de4263f4",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "種苗法第二条第七項の規定に基づく重要な形質を定める件の一部を改正する告示案についての意見・情報募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004453&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "39fa746cfd7813c2",
+      "title": "後見登記等に関する省令の一部を改正する省令案に対する意見募集",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080362&Mode=0",
+      "summary": "法務省は2026年12月18日、後見登記等に関する省令の一部改正案について意見募集を開始した。根拠は後見登記等に関する政令第18条で、案件番号は300080362。意見の受付期限は2027年1月19日午前０時。改正案の具体的な内容は資料に示されていないため、意見募集要領と案の確認が必要となる。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令",
+        "意見募集"
+      ],
+      "duplicate_group": "512ffad9ef47",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "後見登記等に関する省令の一部を改正する省令案に対する意見募集",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080362&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "44fad7e5ddaec1fd",
+      "title": "「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬（スルホキサフロル等３品目）の残留基準の改正）に関する御意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110038&Mode=0",
+      "summary": "消費者庁は2026年12月18日、スルホキサフロルなど農薬３品目の食品残留基準を改正する告示案について意見募集を開始した。食品衛生法第13条第１項に基づく手続きで、案件番号は235110038。受付期限は2027年1月22日23時59分。各農薬の基準値など改正内容の詳細は資料本文に記載されていない。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "96ba51e706b5",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬（スルホキサフロル等３品目）の残留基準の改正）に関する御意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110038&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ec296bc7ee4d8897",
+      "title": "「今後の土壌汚染対策の在り方について（答申案）」に関する意見募集（パブリック・コメント）について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260090&Mode=0",
+      "summary": "環境省は2026年12月18日、「今後の土壌汚染対策の在り方について」の答申案に関する意見募集を始めた。案件番号は195260090で、行政手続法に基づくものではなく任意の募集とされ、意見受付は2027年1月17日午前０時まで。答申案の具体的な内容は資料本文に記載されておらず、添付の募集要領と答申案で確認できる。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "意見募集"
+      ],
+      "duplicate_group": "f45542582288",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「今後の土壌汚染対策の在り方について（答申案）」に関する意見募集（パブリック・コメント）について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260090&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "17d33c0aff18a4a3",
+      "title": "南極環境影響評価実施要領の一部を改正する件（案）に対する意見の募集（パブリック・コメント）の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260032&Mode=1",
+      "summary": "環境省は2026年12月18日、南極環境影響評価実施要領の一部改正を公布し、同改正案への意見募集結果を公表した。2026年6月30日から7月30日まで募集し、意見は１件寄せられたが、意見を踏まえた案の修正はなかった。改正は南極地域の環境の保護に関する法律に基づき、同日付の環境省告示第64号となった。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "644e9abf12fe",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "南極環境影響評価実施要領の一部を改正する件（案）に対する意見の募集（パブリック・コメント）の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260032&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "9844afc581decaf3",
+      "title": "外国為替令及び輸出貿易管理令の一部を改正する政令案等に対する意見募集について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320041&Mode=1",
+      "summary": "経済産業省は2026年12月18日、外為令・輸出貿易管理令などの改正案に対する意見募集結果を公表し、同日付で関係政令等を公布した。募集には 31件の意見があり、案は修正された。別途、意見を受けたものではない修正として、輸出管理対象の核酸合成装置の規定を改めたことも記載されている。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 5,
+      "keywords": [
+        "政令",
+        "意見募集"
+      ],
+      "duplicate_group": "280643585f8f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "外国為替令及び輸出貿易管理令の一部を改正する政令案等に対する意見募集について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320041&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets",
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a792cc9a88bd3f6a",
+      "title": "「廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令案」に対する意見の募集（パブリックコメント）の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260074&Mode=1",
+      "summary": "環境省は2026年12月18日、廃棄物処理法施行令の改正案に対する意見募集結果を公表した。2026年10月29日から11月29日まで募集し、32件の意見が寄せられたが、意見を踏まえた案の修正はなかった。改正政令の公布日は12月23日とされており、結果公示日とは異なる。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令"
+      ],
+      "duplicate_group": "b40d3c54a312",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「廃棄物の処理及び清掃に関する法律施行令の一部を改正する政令案」に対する意見の募集（パブリックコメント）の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260074&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2005c90eb3302438",
+      "title": "「トド管理基本方針の一部改正案についての意見・情報の募集」の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004440&Mode=1",
+      "summary": "水産庁は2026年12月18日、トド管理基本方針の一部改正案に関する意見募集の結果を公表し、同日付で改正対象を決定した。募集期間は10月30日から11月28日までで、意見は２件寄せられたが、 意見を踏まえた案の修正はなかった。寄せられた意見の内容や改正の具体的な内容は資料本文に記載されていない。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "a3ed43699d54",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「トド管理基本方針の一部改正案についての意見・情報の募集」の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004440&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8f8b4efc2dd19c56",
+      "title": "「著作権法施行令の一部を改正する政令（案）」及び「著作権法施行規則の一部を改正する省令（案）」に関する意見募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-17T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001515&Mode=1",
+      "summary": "文化庁は2026年12月18日、著作権法施行令と施行規則の改正案に対する意見募集結果を公表し、改正令・省令を公布した。意見募集は11月2日から12月1日まで行われ、10件の意見が提出されたが、案の修正はなかった。改正は著作権法第41条の２第２項に関係し、意見結果や政令の条文などが公開されている。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "政令",
+        "省令",
+        "意見募集"
+      ],
+      "duplicate_group": "bfa1f779d01d",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「著作権法施行令の一部を改正する政令（案）」及び「著作権法施行規則の一部を改正する省令（案）」に関する意見募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001515&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "ai",
+      "yesterday": "重要度 3",
+      "today": "重要度 8",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "Financial Markets",
+      "yesterday": "4件",
+      "today": "7件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "経済",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "国際",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "日本",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "気候",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Central Bank Policy",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "為替",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "国債",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "政令",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "TREND UP",
+      "title": "Financial Markets",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "経済",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "国際",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "日本",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "気候",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "為替",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "9件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象特別警報・警報・注意報",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "detail": "2件・2情報源の関連記事があります。"
+    }
+  ]
+}

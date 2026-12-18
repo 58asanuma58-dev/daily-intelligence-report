@@ -1,0 +1,23 @@
+00:56:08 INFO root START Daily Intelligence Report
+00:56:09 INFO fetcher SOURCE OK JMA regular: 5 articles
+00:56:09 INFO fetcher SOURCE OK JMA extra: 5 articles
+00:56:10 INFO fetcher SOURCE OK OpenAI: 5 articles
+00:56:10 INFO fetcher SOURCE OK Google DeepMind: 5 articles
+00:56:11 INFO fetcher SOURCE OK Google AI: 5 articles
+00:56:11 INFO fetcher SOURCE OK ITmedia AI＋: 5 articles
+00:56:12 INFO fetcher SOURCE OK 国土交通省プレスリリース: 5 articles
+00:56:12 INFO fetcher SOURCE OK 日本銀行: 5 articles
+00:56:13 INFO fetcher SOURCE OK 西日本REINS: 5 articles
+00:56:14 INFO fetcher SOURCE OK 財務省: 5 articles
+00:56:14 INFO fetcher SOURCE OK e-Gov 意見募集全件: 5 articles
+00:56:15 INFO fetcher SOURCE OK e-Gov 結果公示全件: 5 articles
+00:56:15 INFO root RAW SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/raw/2026-12-18.json (60 articles)
+00:56:15 INFO root PROCESSED recent=48 excluded=12 grouped=39 duplicates_merged=9
+00:57:24 WARNING summarizer SUMMARY ATTEMPT 1 FAILED: 要約結果に今回依頼していない記事IDがあります。
+00:57:24 INFO summarizer SUMMARY ATTEMPT 1 valid=4 pending=35
+00:58:08 INFO summarizer SUMMARY ATTEMPT 2 valid=39 pending=0
+00:58:08 INFO summarizer SUMMARIES provider=copilot generated=39 fallback=0
+00:58:08 INFO root HTML GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/html/daily-intelligence-2026-12-18.html
+00:58:11 INFO root PDF GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/pdf/daily-intelligence-2026-12-18.pdf
+00:58:11 INFO root HISTORY SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/history/2026-12-18.json
+00:58:11 INFO root COMPLETE
