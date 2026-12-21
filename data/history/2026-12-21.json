@@ -1,0 +1,858 @@
+{
+  "report_date": "2026-12-21",
+  "generated_at": "2026-12-21T09:38:52+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 37,
+    "articles_before_grouping": 23,
+    "story_groups": 15,
+    "duplicates_merged": 8,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "b1edfd4ffffcaa7b",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-20T23:08:52Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230854_0_VPWW54_400000.xml",
+      "summary": "福岡県気象情報は、福岡、北九州、筑後地方で強風に注意するよう呼びかけています。福岡、北九州地方では高波にも注意が必要です。県全域では竜巻などの激しい突風や落雷への警戒を求めています。発令日や有効期限は資料に記載がありません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "310ea1d865e2",
+      "is_watchlist": true,
+      "duplicate_count": 9,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-21T00:30:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261221003101_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-21T00:20:51Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261221002054_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-21T00:10:58Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261221001101_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-21T00:01:23Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261221000126_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-20T23:50:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261220235056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-20T23:08:52Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230854_0_VPWW54_400000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-20T23:08:51Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230852_0_VPWW54_350000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-20T23:08:51Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230852_0_VPWW53_350000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-20T23:08:39Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230839_0_VPWW58_350000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c5a953994eabb39b",
+      "title": "気象特別警報・警報・注意報",
+      "source": "JMA extra",
+      "published_at": "2026-12-20T23:08:52Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230854_0_VPWW53_400000.xml",
+      "summary": "福岡県では、福岡、北九州、筑後地方で強風が予想されるとして注意を呼びかけています。福岡、北九州地方に対しては高波への警戒も発表されています。県全域では竜巻などの激しい突風や落雷に注意が必要ですが、具体的な発令時刻や解除時刻は示されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "dadf6590fcf9",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-20T23:08:52Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261220230854_0_VPWW53_400000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "特別警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "edca78cdb5513e0b",
+      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-20T23:29:15Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+      "summary": "米Metaは2026年12月18日、ローカル利用可能なオープンウェイトAI「Muse Glimmer 1.5」を公開しました。300億パラメータでテキスト、画像、動画を入力でき、約105万トークンのコンテキストに対応します。人工分析の指標では400億パラメータ未満の首位となりましたが、音声入出力には対応しません。4ビット量子化版と推論エンジンを備え、ライセンスはApache 2.0です。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "1bea35a73f85",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-20T23:29:15Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d42247ba7572f082",
+      "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-20T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+      "summary": "2026年8月3～7日のITmedia Enterprise IT Summitでは、五十嵐和貴氏がAI導入がPoC止まりとなる理由を解説しました。約70％の企業が定着に至らず、個人の効率化だけでは成果につながらないと指摘しています。業務フローの再設計、ガバナンス、人材確保が必要で、成果指標は処理時間やコスト削減などで測定すべきだと述べました。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "efc17b752fd9",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-20T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c70118ea34aa57cd",
+      "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-20T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "summary": "2026年6月、米Anthropicの高度なAIモデルへの外国籍者アクセス制限が一時的に指示され、ソブリンAIの必要性が論じられました。京都大の羽深宏樹氏は、全てを自給するのではなく、米国製モデルへのアクセス確保や複数ベンダー併用などで管理・制御を維持すべきだと説明します。日本はオープンモデルや国産の特定用途AI、同盟国との連携を検討しています。",
+      "category": "Japan",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "日本",
+        "政府"
+      ],
+      "duplicate_group": "55a7771c2a8f",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "日本のAIは米中に振り回され続けるのか 3人の識者に聞く「ソブリンAI」の本当の意味",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-20T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "06aff717d115e722",
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-20T22:25:27Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "summary": "米Metaは2026年12月18日、AIエージェントMuseの会話から関心情報を抽出しInstagramやFacebookと共有する「Interests Connector」を発表しました。最も早い適用は2027年3月31日で、広告表示のパーソナライズに利用されます。新規ユーザーでは初期有効ですが、無効化後も取得済み情報を引き続き利用する可能性があるとされています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4c8b3f845560",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ 無効化しても共有済み情報は利用継続の可能性",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-20T22:25:27Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c7cae95c8bf22a33",
+      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-20T22:00:00Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "summary": "2026年12月11～17日の情シス向けアップデートでは、OpenAIが1日以上の自律作業に対応するGPT-6.3 Astraと、従来の10倍超の速度をうたうPC操作機能Skydiveを発表しました。GoogleはWorkspaceからAI開発基盤へ追加設定なしで利用できるようにし、MicrosoftはCopilotのSharePoint連携やMCP対応を拡充しました。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "21995148059b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-20T22:00:00Z",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b9226118793b19fa",
+      "title": "FSBレポ統計の日本分集計結果",
+      "source": "日本銀行",
+      "published_at": "2026-12-20T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/bis/repo/index.htm",
+      "summary": "日本銀行は2026年12月21日、2026年11月分の「FSBレポ統計の日本分集計結果」をXLSXとPDFで公表しました。公表開始は2020年1月10日で、わが国レポ市場の透明性向上を目的とする取り組みです。データの詳細数値や訂正前後の内容は資料本文では示されていません。",
+      "category": "Japan",
+      "importance_score": 10,
+      "relevance_score": 0,
+      "keywords": [
+        "日本"
+      ],
+      "duplicate_group": "7d290401996c",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "FSBレポ統計の日本分集計結果",
+          "source": "日本銀行",
+          "published_at": "2026-12-20T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/bis/repo/index.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "9fd49e83bc04f2bd",
+      "title": "国債金利情報(令和8年12月18日)",
+      "source": "財務省",
+      "published_at": "2026-12-21T00:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+      "summary": "財務省が「国債金利情報（令和8年12月4日）」を公表したことを示す資料だが、提供された本文には金利の数値や対象となる国債の年限、前日との比較などが含まれていない。このため、12月4日時点の利回り水準や変動の内容は確認できない。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 4,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "c0ad0dce591f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国債金利情報(令和8年12月18日)",
+          "source": "財務省",
+          "published_at": "2026-12-21T00:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金利"
+        ],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "8f206a52fa99c082",
+      "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-20T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0",
+      "summary": "内閣府科学技術・イノベーション推進事務局は、改正法施行に伴う関係政令の整備案について2026年12月21日から意見募集を開始しました。受付締切は2027年1月20日23時59分です。対象は令和8年法律第59号で改正された科学技術・イノベーション創出活性化法の関連規定で、提出者は意見募集要領と改正案を確認する必要があります。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "政令"
+      ],
+      "duplicate_group": "238ac5bfe312",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-20T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ba0f1b5eea5902ec",
+      "title": "「ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案」に対する御意見の募集（パブリック・コメント）について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-20T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260091&Mode=0",
+      "summary": "環境省は、PCB廃棄物処理特措法とJESCO法の改正施行に伴う関係政令案について、2026年12月21日にパブリックコメントを開始しました。締切は2027年1月21日0時0分で、環境再生・資源循環局のポリ塩化ビフェニル廃棄物処理推進室が窓口です。概要、案文、新旧対照表、規制評価資料などが添付されています。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "法律",
+        "政令"
+      ],
+      "duplicate_group": "0b2aecf13f0f",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案」に対する御意見の募集（パブリック・コメント）について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-20T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260091&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "eaf465f356224224",
+      "title": "特定ガス消費機器の設置工事の監督に関する法律施行規則の一部を改正する省令（案）に関する意見公募",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-20T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320139&Mode=0",
+      "summary": "経済産業省は、特定ガス消費機器の設置工事の監督に関する省令の改正案について、2026年12月21日から意見を募集しています。締切は2027年1月25日23時59分で、根拠条項は関係法律施行規則第11条様式第13号です。問い合わせ先は経産省産業保安・安全グループのガス安全室で、提出には意見募集要領の確認が必要です。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 5,
+      "keywords": [
+        "法律",
+        "省令"
+      ],
+      "duplicate_group": "108a3186f509",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "特定ガス消費機器の設置工事の監督に関する法律施行規則の一部を改正する省令（案）に関する意見公募",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-20T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320139&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3,
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b29101f25b4479f5",
+      "title": "厚生年金保険の保険給付及び保険料の納付の特例等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+      "source": "e-Gov 意見募集全件",
+      "published_at": "2026-12-20T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260311&Mode=0",
+      "summary": "厚生労働省年金局年金課は、厚生年金保険の保険給付及び保険料納付の特例等に関する省令案について、2026年12月21日から意見を募っています。受付開始は同日9時、締切は2027年1月20日10時です。根拠は厚生年金保険特例等に関する法律第2条第1項で、提出には意見募集要項の確認が必要です。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "省令"
+      ],
+      "duplicate_group": "181cc81db7b8",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 意見募集全件"
+      ],
+      "related_articles": [
+        {
+          "title": "厚生年金保険の保険給付及び保険料の納付の特例等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+          "source": "e-Gov 意見募集全件",
+          "published_at": "2026-12-20T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260311&Mode=0"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b2948c71680666f7",
+      "title": "特定輸入事業者の輸入に係る特定製品関係報告規則等の一部を改正する省令案に対する意見公募の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-20T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320044&Mode=1",
+      "summary": "経済産業省は、特定輸入事業者の輸入に係る製品報告規則等の改正案に寄せられた意見公募の結果を2026年12月21日に公表し、同日に省令を公布しました。提出意見は5件で、案の修正はありませんでした。対象は消費生活用製品、ガス、電気用品、液化石油ガスの規制に関する報告規則です。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 2,
+      "keywords": [
+        "省令"
+      ],
+      "duplicate_group": "f02cf1f17242",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "特定輸入事業者の輸入に係る特定製品関係報告規則等の一部を改正する省令案に対する意見公募の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-20T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320044&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "経済"
+        ],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "404efbd1a16adc7a",
+      "title": "危険物の規制に関する規則の一部を改正する省令について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-20T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=860202609&Mode=1",
+      "summary": "総務省消防庁は、危険物の規制に関する規則の一部改正省令を2026年12月21日に公布し、同日に結果を公示しました。提出意見は0件で、意見公募手続は実施されませんでした。理由は高圧ガス保安法等の一部施行に伴う当然必要な規定整理で、行政手続法第39条第4項第8号に該当するためです。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "省令"
+      ],
+      "duplicate_group": "5658ff63bed8",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "危険物の規制に関する規則の一部を改正する省令について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-20T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=860202609&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "日本",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "政府",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Central Bank Policy",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Financial Markets",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "国債",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "法律",
+      "yesterday": "2件",
+      "today": "4件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "特定ガス消費機器の設置工事の監督に関する法律施行規則の一部を改正する省令（案）に関する意見公募",
+      "yesterday": "掲載なし",
+      "today": "e-Gov 意見募集全件",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "国債金利情報(令和8年12月18日)",
+      "yesterday": "掲載なし",
+      "today": "財務省",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象特別警報・警報・注意報",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "日本",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "政府",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "国債",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "法律",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "9件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象特別警報・警報・注意報",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "FSBレポ統計の日本分集計結果",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "国債金利情報(令和8年12月18日)",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}
