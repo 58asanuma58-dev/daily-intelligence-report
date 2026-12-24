@@ -1,0 +1,422 @@
+[
+  {
+    "title": "警報級の可能性（明後日以降）",
+    "source": "JMA regular",
+    "published_at": "2026-12-24T01:42:39Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224014242_0_VPFW60_420000.xml",
+    "summary": "【長崎県早期注意情報（明々後日以降）】"
+  },
+  {
+    "title": "警報級の可能性（明後日以降）",
+    "source": "JMA regular",
+    "published_at": "2026-12-24T01:42:39Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224014242_0_VPFW60_430000.xml",
+    "summary": "【熊本県早期注意情報（明々後日以降）】"
+  },
+  {
+    "title": "警報級の可能性（明後日以降）",
+    "source": "JMA regular",
+    "published_at": "2026-12-24T01:42:39Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224014243_0_VPFW60_450000.xml",
+    "summary": "【宮崎県早期注意情報（明々後日以降）】"
+  },
+  {
+    "title": "警報級の可能性（明後日以降）",
+    "source": "JMA regular",
+    "published_at": "2026-12-24T01:42:39Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224014243_0_VPFW60_460100.xml",
+    "summary": "【鹿児島県早期注意情報（明々後日以降）】"
+  },
+  {
+    "title": "警報級の可能性（明後日以降）",
+    "source": "JMA regular",
+    "published_at": "2026-12-24T01:42:39Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224014243_0_VPFW60_471000.xml",
+    "summary": "【沖縄本島地方早期注意情報（明々後日以降）】"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-24T01:23:19Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224012320_0_VPWW54_230000.xml",
+    "summary": "【愛知県気象警報・注意報】東部では、強風に注意してください。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2026-12-24T01:23:19Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224012320_0_VPWW53_230000.xml",
+    "summary": "【愛知県気象警報・注意報】東部では、強風に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｒ０６）（暴風）",
+    "source": "JMA extra",
+    "published_at": "2026-12-24T01:23:10Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224012311_0_VPWW58_230000.xml",
+    "summary": "【愛知県暴風（雪）警報・注意報】東部では、強風に注意してください。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2026-12-24T01:15:22Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224011523_0_VPWW53_440000.xml",
+    "summary": "【大分県気象警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2026-12-24T01:15:22Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20261224011523_0_VPWW54_440000.xml",
+    "summary": "【大分県気象警報・注意報】注意報を解除します。"
+  },
+  {
+    "title": "Animating worlds",
+    "source": "OpenAI",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/animating-worlds",
+    "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI",
+    "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "source": "OpenAI",
+    "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "OpenAI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "source": "OpenAI",
+    "published_at": "Mon, 21 Dec 2026 14:00:00 GMT",
+    "url": "https://openai.com/index/voyager",
+    "summary": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>"
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "Google DeepMind",
+    "published_at": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "summary": ""
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "source": "Google DeepMind",
+    "published_at": "Wed, 16 Dec 2026 16:00:35 +0000",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "summary": ""
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 15 Dec 2026 18:01:30 +0000",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "summary": ""
+  },
+  {
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 15 Dec 2026 17:53:30 +0000",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "summary": ""
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "source": "Google AI",
+    "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "source": "Google AI",
+    "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+  },
+  {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "source": "Google AI",
+    "published_at": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "summary": "EmbeddingGemma for Biomedicine"
+  },
+  {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "source": "Google AI",
+    "published_at": "Thu, 17 Dec 2026 17:00:00 +0000",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp\" />The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
+  },
+  {
+    "title": "What artists taught us about creative tools in 2026",
+    "source": "Google AI",
+    "published_at": "Thu, 17 Dec 2026 14:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "summary": "Scrolling collage of various artistic works"
+  },
+  {
+    "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 24 Dec 2026 09:40:42 +0900",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+    "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。"
+  },
+  {
+    "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 24 Dec 2026 09:30:00 +0900",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
+    "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。"
+  },
+  {
+    "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 24 Dec 2026 09:23:21 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+    "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。"
+  },
+  {
+    "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 24 Dec 2026 08:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
+    "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。"
+  },
+  {
+    "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 24 Dec 2026 08:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
+    "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。"
+  },
+  {
+    "title": "令和６年度建設副産物実態調査結果について〜 建設廃棄物の再資源化・縮減率は約97％ 〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-23T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo03_hh_000393.html",
+    "summary": ""
+  },
+  {
+    "title": "『「技術者の束」による支援事例集』を作成〜インフラマネジメントにおける自治体への支援を強化〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-23T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/sogo03_hh_000392.html",
+    "summary": ""
+  },
+  {
+    "title": "第６回「建設分野の外国人材育成・確保あり方検討会」を開催！〜外国人材の中長期的なキャリア等について検討します〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-23T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html",
+    "summary": ""
+  },
+  {
+    "title": "マチミチstudy現地勉強会in今治を開催します！〜官民連携により実現する「歩くが選ばれるまちづくり」を体感しよう！〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-23T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/toshi09_hh_000148.html",
+    "summary": ""
+  },
+  {
+    "title": "気候変動を考慮して最上川水系、赤川水系、紀の川水系及び川内川水系の長期計画を変更しました〜流域治水の観点も踏まえた河川整備基本方針の見直し〜",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-23T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001379.html",
+    "summary": ""
+  },
+  {
+    "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
+    "source": "日本銀行",
+    "published_at": "Thu, 24 Dec 2026 10:00:00 +0900",
+    "url": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+    "summary": ""
+  },
+  {
+    "title": "企業向けサービス価格指数（11月）",
+    "source": "日本銀行",
+    "published_at": "Thu, 24 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "金融政策決定会合議事要旨（10月29、30日開催分）",
+    "source": "日本銀行",
+    "published_at": "Wed, 23 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+    "summary": ""
+  },
+  {
+    "title": "BIS国際資金取引統計および国際与信統計の日本分集計結果",
+    "source": "日本銀行",
+    "published_at": "Wed, 23 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/bis/ibs/index.htm",
+    "summary": ""
+  },
+  {
+    "title": "日本銀行が保有する国債の銘柄別残高",
+    "source": "日本銀行",
+    "published_at": "Tue, 22 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+    "summary": ""
+  },
+  {
+    "title": "年末年始休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "Mon, 21 Dec 2026 00:46:45 +0000",
+    "url": "https://www.nishinihon-reins.or.jp/news/13-33/",
+    "summary": "機構事務局は、令和8年12月29日（火）〜令和9年1月4日（月）を休業とさせていただきます。 令和9…<a href=\"https://www.nishinihon-reins.or.jp/news/13-33/\">続きを読む</a>"
+  },
+  {
+    "title": "夏季休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/1391/",
+    "summary": "機構事務局は、令和8年8月13日（木）〜令和8年8月17日（月）を休業とさせていただきます。 令和8…<a href=\"https://www.nishinihon-reins.or.jp/news/1391/\">続きを読む</a>"
+  },
+  {
+    "title": "機構インフォメーション・情報公開資料更新のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/2507-2/",
+    "summary": "機構インフォメーション・情報公開資料を更新いたしました。 西日本不動産流通機構の概要・役員名簿・会員…<a href=\"https://www.nishinihon-reins.or.jp/news/2507-2/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1339/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1339/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1336/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1336/\">続きを読む</a>"
+  },
+  {
+    "title": "2年利付国債（第492回）の入札発行（令和8年12月24日入札）",
+    "source": "財務省",
+    "published_at": "Thu, 24 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm",
+    "summary": ""
+  },
+  {
+    "title": "国債金利情報(令和8年12月23日)",
+    "source": "財務省",
+    "published_at": "Thu, 24 Dec 2026 09:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+    "summary": ""
+  },
+  {
+    "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+    "source": "財務省",
+    "published_at": "Thu, 24 Dec 2026 08:50:00 +0900",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+    "summary": ""
+  },
+  {
+    "title": "「本邦上場会社の外為法における対内直接投資等事前届出該当性リスト」の更新について",
+    "source": "財務省",
+    "published_at": "Wed, 23 Dec 2026 18:00:00 +0900",
+    "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html",
+    "summary": ""
+  },
+  {
+    "title": "製造たばこの小売定価の認可",
+    "source": "財務省",
+    "published_at": "Wed, 23 Dec 2026 12:00:00 +0900",
+    "url": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html",
+    "summary": ""
+  },
+  {
+    "title": "職業能力開発促進法施行規則の一部を改正する省令案に関する御意見の募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260316&Mode=0",
+    "summary": "案の公示日：2026/12/24<br />受付締切日時：2027/01/24 00:00<br />カテゴリー：労働<br />問合せ先（所管省庁・部局名等）：厚生労働省人材開発統括官付能力評価担当参事官室\n代表番号：03-5253-1111（内線5946）<br />"
+  },
+  {
+    "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案及び障害者就労支援士検定実施要領（仮称）案に関する御意見の募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260324&Mode=0",
+    "summary": "案の公示日：2026/12/24<br />受付締切日時：2027/01/25 00:00<br />カテゴリー：労働<br />問合せ先（所管省庁・部局名等）：厚生労働省職業安定局障害者雇用対策課\n電話：03-5253-1111<br />"
+  },
+  {
+    "title": "障害者の雇用の促進等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260325&Mode=0",
+    "summary": "案の公示日：2026/12/24<br />受付締切日時：2027/01/25 00:00<br />カテゴリー：労働<br />問合せ先（所管省庁・部局名等）：厚生労働省職業安定局障害者雇用対策課\n電話：03-5253-1111<br />"
+  },
+  {
+    "title": "伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可申請に関する意見募集について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-22T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260823&Mode=0",
+    "summary": "案の公示日：2026/12/23<br />受付締切日時：2027/01/06 23:59<br />カテゴリー：陸運<br />問合せ先（所管省庁・部局名等）：国土交通省中部運輸局鉄道部監理課\n電話：052-952-8030<br />"
+  },
+  {
+    "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
+    "source": "e-Gov 意見募集全件",
+    "published_at": "2026-12-22T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0",
+    "summary": "案の公示日：2026/12/23<br />受付締切日時：2027/01/22 00:00<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：環境省水・大気環境局モビリティ環境対策課<br />"
+  },
+  {
+    "title": "「食品、添加物等の規格基準の一部を改正する告示（案）」（農薬等（イミダクロプリド等５品目）の残留基準の改正）に関する御意見の募集の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=235110033&Mode=1",
+    "summary": "結果の公示日：2026/12/24<br />案の公示日：2026/08/20<br />受付締切日時：2026/09/18 23:59<br />命令等の公布日：2026/12/24<br />提出意見数：16<br />カテゴリー：国民生活の安全・安心の確保<br />問合せ先（所管省庁・部局名等）：消費者庁食品衛生基準審査課残留農薬等基準審査室\n電話：03-3507-9352<br />"
+  },
+  {
+    "title": "「環境影響評価法の経過措置に係る書類であってその作成の根拠が条例又は地方公共団体に係る行政指導等であるものを指定する件」に関する意見の募集（パブリックコメント）の結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260057&Mode=1",
+    "summary": "結果の公示日：2026/12/24<br />案の公示日：2026/09/15<br />受付締切日時：2026/10/15 00:00<br />命令等の公布日：2026/12/24<br />提出意見数：5<br />カテゴリー：環境保全<br />問合せ先（所管省庁・部局名等）：環境省大臣官房環境影響評価課（03-3581-3351）<br />"
+  },
+  {
+    "title": "医薬品等副作用被害救済制度の対象とならない医薬品等の一部を改正する件について、意見公募手続を実施しなかった理由について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260313&Mode=1",
+    "summary": "結果の公示日：2026/12/24<br />案の公示日：<br />受付締切日時：<br />命令等の公布日：2026/12/24<br />提出意見数：0<br />カテゴリー：厚生<br />問合せ先（所管省庁・部局名等）：厚生労働省医薬局総務課医薬品副作用被害対策室<br />"
+  },
+  {
+    "title": "相続税法基本通達等の一部改正について（法令解釈通達）に対する意見公募について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-23T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=410080079&Mode=1",
+    "summary": "結果の公示日：2026/12/24<br />案の公示日：<br />受付締切日時：<br />命令等の公布日：2026/12/24<br />提出意見数：0<br />カテゴリー：国税<br />問合せ先（所管省庁・部局名等）：国税庁　課税部　資産課税課　審理第一係<br />"
+  },
+  {
+    "title": "「「筋萎縮性側索硬化症に対する治療薬の臨床評価方法に関するガイドライン（案）」に関する御意見の募集について」に関する御意見募集結果について",
+    "source": "e-Gov 結果公示全件",
+    "published_at": "2026-12-22T15:00:Z",
+    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495250490&Mode=1",
+    "summary": "結果の公示日：2026/12/23<br />案の公示日：2026/04/01<br />受付締切日時：2026/06/30 23:59<br />命令等の公布日：<br />提出意見数：2<br />カテゴリー：厚生<br />問合せ先（所管省庁・部局名等）：厚生労働省医薬局医薬品審査管理課\n電話：03-5253-1111（内線2740）<br />"
+  }
+]
