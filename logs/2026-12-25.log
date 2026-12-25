@@ -1,0 +1,31 @@
+01:39:07 INFO root START Daily Intelligence Report
+01:39:07 INFO fetcher SOURCE OK JMA regular: 5 articles
+01:39:07 INFO fetcher SOURCE OK JMA extra: 5 articles
+01:39:08 INFO fetcher SOURCE OK OpenAI: 5 articles
+01:39:08 INFO fetcher SOURCE OK Google DeepMind: 5 articles
+01:39:08 INFO fetcher SOURCE OK Google AI: 5 articles
+01:39:09 INFO fetcher SOURCE OK ITmedia AI＋: 5 articles
+01:39:09 INFO fetcher SOURCE OK 国土交通省プレスリリース: 5 articles
+01:39:10 INFO fetcher SOURCE OK 日本銀行: 5 articles
+01:39:11 INFO fetcher SOURCE OK 西日本REINS: 5 articles
+01:39:12 INFO fetcher SOURCE OK 財務省: 5 articles
+01:39:12 INFO fetcher SOURCE OK e-Gov 意見募集全件: 5 articles
+01:39:12 INFO fetcher SOURCE OK e-Gov 結果公示全件: 5 articles
+01:39:12 INFO root RAW SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/raw/2026-12-25.json (60 articles)
+01:39:12 INFO root PROCESSED recent=40 excluded=20 grouped=34 duplicates_merged=6
+01:39:23 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300106&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=630300106&Mode=0
+01:39:23 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261020&Mode=0
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210818&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210818&Mode=0
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261030&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261030&Mode=0
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260329&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260329&Mode=0
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210771&Mode=1: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210771&Mode=1
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260193&Mode=1: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260193&Mode=1
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320039&Mode=1: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320039&Mode=1
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004441&Mode=1: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004441&Mode=1
+01:39:24 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=640230105&Mode=1: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=640230105&Mode=1
+01:40:01 INFO summarizer SUMMARY ATTEMPT 1 valid=34 pending=0
+01:40:01 INFO summarizer SUMMARIES provider=copilot generated=34 fallback=0
+01:40:01 INFO root HTML GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/html/daily-intelligence-2026-12-25.html
+01:40:03 INFO root PDF GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/pdf/daily-intelligence-2026-12-25.pdf
+01:40:03 INFO root HISTORY SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/history/2026-12-25.json
+01:40:03 INFO root COMPLETE
