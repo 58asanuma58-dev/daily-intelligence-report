@@ -1,0 +1,25 @@
+00:59:56 INFO root START Daily Intelligence Report
+00:59:56 INFO fetcher SOURCE OK JMA regular: 5 articles
+00:59:56 INFO fetcher SOURCE OK JMA extra: 5 articles
+00:59:57 INFO fetcher SOURCE OK OpenAI: 5 articles
+00:59:57 INFO fetcher SOURCE OK Google DeepMind: 5 articles
+00:59:57 INFO fetcher SOURCE OK Google AI: 5 articles
+00:59:58 INFO fetcher SOURCE OK ITmedia AI＋: 5 articles
+00:59:58 INFO fetcher SOURCE OK 国土交通省プレスリリース: 5 articles
+00:59:58 INFO fetcher SOURCE OK 日本銀行: 5 articles
+00:59:59 INFO fetcher SOURCE OK 西日本REINS: 5 articles
+01:00:00 INFO fetcher SOURCE OK 財務省: 5 articles
+01:00:00 INFO fetcher SOURCE OK e-Gov 意見募集全件: 5 articles
+01:00:00 INFO fetcher SOURCE OK e-Gov 結果公示全件: 5 articles
+01:00:00 INFO root RAW SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/raw/2026-12-27.json (60 articles)
+01:00:00 INFO root PROCESSED recent=29 excluded=31 grouped=20 duplicates_merged=9
+01:00:05 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261244&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261244&Mode=0
+01:00:06 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0
+01:00:06 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0
+01:00:06 WARNING content_enricher CONTENT FALLBACK https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260333&Mode=0: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260333&Mode=0
+01:00:22 INFO summarizer SUMMARY ATTEMPT 1 valid=20 pending=0
+01:00:22 INFO summarizer SUMMARIES provider=copilot generated=20 fallback=0
+01:00:22 INFO root HTML GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/html/daily-intelligence-2026-12-27.html
+01:00:23 INFO root PDF GENERATED /home/runner/work/daily-intelligence-report/daily-intelligence-report/output/pdf/daily-intelligence-2026-12-27.pdf
+01:00:23 INFO root HISTORY SAVED /home/runner/work/daily-intelligence-report/daily-intelligence-report/data/history/2026-12-27.json
+01:00:23 INFO root COMPLETE
