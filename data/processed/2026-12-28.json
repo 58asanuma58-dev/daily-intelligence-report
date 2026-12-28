@@ -1,0 +1,994 @@
+{
+  "report_date": "2026-12-28",
+  "generated_at": "2026-12-28T10:32:48+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 60,
+    "period_excluded": 33,
+    "articles_before_grouping": 27,
+    "story_groups": 18,
+    "duplicates_merged": 9,
+    "source_success": 12,
+    "source_failures": 0
+  },
+  "fetch_errors": [],
+  "articles": [
+    {
+      "id": "06c5849583427717",
+      "title": "府県天気予報（Ｒ１）",
+      "source": "JMA regular",
+      "published_at": "2026-12-28T01:31:57Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013157_0_VPFD51_472000.xml",
+      "summary": "大東島地方の海上の最大風速は、今日が6メートル、明日も6メートル、明後日は8メートルと予報されています。資料には風向や波の高さ、陸上の天気、各日の具体的な日付、警報・注意報の有無は記載されていません。",
+      "category": "Weather",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "天気"
+      ],
+      "duplicate_group": "9e865a2c234f",
+      "is_watchlist": false,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "府県天気予報（Ｒ１）",
+          "source": "JMA regular",
+          "published_at": "2026-12-28T01:32:03Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013204_0_VPFD51_140000.xml"
+        },
+        {
+          "title": "府県天気予報（Ｒ１）",
+          "source": "JMA regular",
+          "published_at": "2026-12-28T01:31:57Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013157_0_VPFD51_472000.xml"
+        },
+        {
+          "title": "府県天気予報（Ｒ１）",
+          "source": "JMA regular",
+          "published_at": "2026-12-28T01:31:54Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013154_0_VPFD51_450000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6a3a49578d65fcf2",
+      "title": "警報級の可能性（明日まで）",
+      "source": "JMA regular",
+      "published_at": "2026-12-28T01:31:57Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013157_0_VPFD60_472000.xml",
+      "summary": "大東島地方では、29日までの期間に警報級となる可能性が「高」または「中」とされる現象はないと発表されました。資料は今後の情報に留意するよう求めていますが、対象となる具体的な気象現象や、29日以降の見通しは示していません。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "警報"
+      ],
+      "duplicate_group": "54da37e499cb",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "警報級の可能性（明日まで）",
+          "source": "JMA regular",
+          "published_at": "2026-12-28T01:32:03Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013204_0_VPFD60_140000.xml"
+        },
+        {
+          "title": "警報級の可能性（明日まで）",
+          "source": "JMA regular",
+          "published_at": "2026-12-28T01:31:57Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228013157_0_VPFD60_472000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "d5b2308e6fa3c751",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-28T01:27:21Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012722_0_VPWW54_170000.xml",
+      "summary": "石川県では、強風、高波、竜巻などの激しい突風、落雷に注意が呼びかけられています。加賀地方では、これらに加えてなだれにも注意が必要です。資料には発表時刻や注意報の期間、予想される風速・波高・降雪量などの具体的な数値は記載されていません。",
+      "category": "Weather",
+      "importance_score": 9,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "ea7c39c9084e",
+      "is_watchlist": true,
+      "duplicate_count": 4,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-28T01:27:21Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012722_0_VPWW54_170000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-28T01:27:21Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012722_0_VPWW53_170000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-28T01:27:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012717_0_VPWW58_170000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-28T01:23:37Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012339_0_VPWW53_460040.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "6335307fb037aaa7",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "source": "JMA extra",
+      "published_at": "2026-12-28T01:27:16Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012717_0_VPWW61_170000.xml",
+      "summary": "石川県では、竜巻などの激しい突風と落雷への注意が呼びかけられ、加賀地方ではなだれにも注意が必要とされています。資料に記載された注意対象はこの3項目で、発表時刻や継続期間、現象の程度を示す数値、他の地域への影響は明らかにされていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "1b9b5ba3f239",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+          "source": "JMA extra",
+          "published_at": "2026-12-28T01:27:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261228012717_0_VPWW61_170000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a696edd28276d6cb",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-27T14:50:31Z",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "Google DeepMindは12月27日、広く使われる暗号の安全性を損なう目的での生成AI利用を禁止する方針を明確化し、最新モデルCarbonとNeonに対策を導入し始めたと発表しました。耐量子暗号への移行支援や教育・防御目的の利用は継続可能とし、正当な依頼の誤拒否を減らす改善も続けます。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "72aa0f0c341a",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-27T14:50:31Z",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "60835ab1d780658a",
+      "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-27T23:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+      "summary": "ITmedia AI＋は、2026年に公開したAI関連記事から、アクセスや反響を基に注目記事10本をランキング形式で紹介しました。GoogleのAIブラウザ構想、SIerやエンジニアのキャリア、ローカルLLM、富士通のCopilot活用などを取り上げています。記事ごとの閲覧数やランキング集計期間の詳細は示されていません。",
+      "category": "AI / Technology",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "00a64f07acab",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-27T23:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f4a5ec3b6108e512",
+      "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-27T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "summary": "日立製作所は2026年12月11日の説明会で、現場の自律化を進めるフィジカルAIと、社会インフラを守るサイバーセキュリティを両輪で強化する方針を示し、Sakana AIとの提携も発表しました。安全装置をAI制御から独立させる仕組みなどを紹介し、HMAX事業は2026年度に売上収益5100億円を見込んでいます。",
+      "category": "AI / Technology",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "サイバー"
+      ],
+      "duplicate_group": "5277b8670723",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-27T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "84f86292c71d6b78",
+      "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-27T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+      "summary": "九州電力は、約1万6000人が使うMicrosoft 365の管理にAvePointの製品を導入し、申請後のTeamsやSharePointの作成などを自動化しました。管理者の作業時間は月80時間から20時間へ75％減り、最大11日だった利用開始までの待ち時間も導入後は即時になったといいます。2026年8月時点でチーム約3200、サイト約4400を管理しています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "192d135edad9",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-27T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "db3c5541ce37ecb2",
+      "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-27T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+      "summary": "ITmedia AI＋は2026年12月28日、企業・団体が無料公開したAI関連の資料や動画など12点を紹介しました。東大松尾・岩澤研究室のLLM講義資料、NIIの講演動画、Anthropicの学習サイト、メルカリの講演動画13本などが含まれます。一部資料の公開終了日や、各教材の利用条件は記事中で明示されていません。",
+      "category": "AI / Technology",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "18bede15588b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-27T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8e28ef4416e41416",
+      "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-27T22:58:56Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+      "summary": "Google DeepMindは12月27日、広く使われる暗号技術を弱める目的でのGemini利用をポリシー上明確に禁止する方針を発表し、最新モデルCarbonとNeonに専用対策を導入し始めました。耐量子暗号への移行やセキュリティレビュー、教育目的の利用は継続できるとし、誤拒否を減らす改善を続けます。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "2783f9af1116",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-27T22:58:56Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7d588068bfe9276e",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "source": "日本銀行",
+      "published_at": "2026-12-27T23:50:00Z",
+      "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "summary": "日本銀行は12月17、18日の金融政策決定会合で出た主な意見を、12月28日に公表しました。資料に掲載された範囲では、景気は緩やかに回復する一方で個人消費に弱さがあり、賃金・物価やAI関連需要、中東情勢が物価に影響すると論じられています。提供資料は金融政策運営に関する意見の途中で終わっており、会合の結論や後続部分は確認できません。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "金融政策"
+      ],
+      "duplicate_group": "5ee9bb5cec83",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+          "source": "日本銀行",
+          "published_at": "2026-12-27T23:50:00Z",
+          "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金融政策"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "55b601e8943ce01d",
+      "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+      "source": "財務省",
+      "published_at": "2026-12-28T01:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm",
+      "summary": "財務省は2026年12月28日、交付税及び譲与税配付金特別会計の借入金入札予定を公表しました。入札は2027年1月6日、借入日は1月15日、予定額は約1兆2000億円で、2027年7月16日に一括償還する計画です。国庫の資金繰りにより予定額が変わる場合は事前公表するとしています。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "c41e11bdb138",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "35b0a7d0d244ffd9",
+      "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+      "source": "財務省",
+      "published_at": "2026-12-28T01:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "summary": "財務省は2026年12月28日、30年利付国債（1月債）の発行予定を公表しました。入札日は2027年1月7日、発行日は1月8日、償還予定日は2056年12月20日で、発行額は額面で約6000億円です。入札結果に基づき、同日午後2時から国債市場特別参加者向けの第Ⅱ非価格競争入札も行う予定です。",
+      "category": "Financial Markets",
+      "importance_score": 8,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "3544b0393769",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm"
+        },
+        {
+          "title": "10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "fd8651b97f189b62",
+      "title": "国庫短期証券（第1430回）の発行予定額等",
+      "source": "財務省",
+      "published_at": "2026-12-28T01:20:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm",
+      "summary": "財務省は国庫短期証券第1430回の発行予定額などを公表しました。入札は2027年1月8日、発行は1月12日、償還は同年4月12日の予定で、発行額は額面で約3兆1000億円です。発行予定額を変更する場合は、入札日の前日に改めて公表するとしています。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "99049941fe3c",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国庫短期証券（第1430回）の発行予定額等",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:20:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm"
+        },
+        {
+          "title": "国庫短期証券（第1429回）の発行予定額等",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:20:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228b.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "68daf36434fb58d6",
+      "title": "紙製造業に属する事業を行う者の古紙の利用に関する判断の基準となるべき事項を定める省令の一部を改正する省令（案）に対するパブリックコメントの結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-27T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595126103&Mode=1",
+      "summary": "古紙利用に関する紙製造業者向け判断基準を定める省令改正案について、パブリックコメントの結果が2026年12月28日に公示され、同日に省令が公布されました。案は6月26日に公示され、7月26日に意見募集を締め切り、6件の意見が提出されました。意見の内容や改正の具体的な条項は、この資料には記載されていません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令"
+      ],
+      "duplicate_group": "516156dbd213",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "紙製造業に属する事業を行う者の古紙の利用に関する判断の基準となるべき事項を定める省令の一部を改正する省令（案）に対するパブリックコメントの結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-27T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595126103&Mode=1"
+        },
+        {
+          "title": "ガラス容器製造業に属する事業を行う者のカレット利用に関する判断の基準となるべき事項を定める省令の一部を改正する省令（案）に対する意見公募の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-27T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595126104&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c1b33aefe6fa4d39",
+      "title": "社会福祉法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令案に関する御意見の募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-27T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260222&Mode=1",
+      "summary": "社会福祉法等の改正に伴う厚生労働省関係省令の整備案について、意見募集の結果が2026年12月28日に公示され、同日に省令が公布されました。案の公示は10月16日、募集締切は11月16日で、提出意見は14件です。意見の内容や省令で整備された具体的な事項は、提供資料からは分かりません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "法律",
+        "省令"
+      ],
+      "duplicate_group": "dcd360f26a9f",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "社会福祉法等の一部を改正する法律の施行に伴う厚生労働省関係省令の整備等に関する省令案に関する御意見の募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-27T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260222&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b6f8178736e18b1e",
+      "title": "スポーツにおける使用を禁止すべき物質及び国際規約に違反する行為を定める省令の一部を改正する省令に関するパブリックコメント（意見公募手続）の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-27T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001512&Mode=1",
+      "summary": "スポーツで禁止する物質や国際規約違反行為を定めた省令の一部改正について、パブリックコメントの結果が2026年12月28日に公示され、同日、省令が公布されました。改正案は10月22日に公示され、11月20日に募集を締め切り、4件の意見が提出されました。意見の内容や改正対象の詳細は資料にありません。",
+      "category": "Tax / Law",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "省令"
+      ],
+      "duplicate_group": "6a26d8fc692e",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "スポーツにおける使用を禁止すべき物質及び国際規約に違反する行為を定める省令の一部を改正する省令に関するパブリックコメント（意見公募手続）の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-27T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001512&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c0d1b26579e7a92b",
+      "title": "「出入国管理及び難民認定法施行規則の一部を改正する省令案」に係る意見募集の結果について",
+      "source": "e-Gov 結果公示全件",
+      "published_at": "2026-12-27T15:00:00Z",
+      "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=315000150&Mode=1",
+      "summary": "出入国管理及び難民認定法施行規則の一部改正案に関する意見募集の結果が、2026年12月28日に公示され、同日に省令が公布されました。案は10月29日に公示され、11月28日に募集を締め切り、1472件の意見が提出されました。意見の内容や改正の具体的な内容は、提供資料には記載されていません。",
+      "category": "Tax / Law",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "省令",
+        "意見募集"
+      ],
+      "duplicate_group": "d73d07a5ddf3",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "e-Gov 結果公示全件"
+      ],
+      "related_articles": [
+        {
+          "title": "「出入国管理及び難民認定法施行規則の一部を改正する省令案」に係る意見募集の結果について",
+          "source": "e-Gov 結果公示全件",
+          "published_at": "2026-12-27T15:00:00Z",
+          "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=315000150&Mode=1"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Tax and Legal Changes"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "意見募集"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "天気",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "AI Policy and Products",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "ai",
+      "yesterday": "0件",
+      "today": "2件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "サイバー",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "金融政策",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Central Bank Policy",
+      "yesterday": "重要度 6",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "税",
+      "yesterday": "重要度 3",
+      "today": "重要度 5",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Financial Markets",
+      "yesterday": "重要度 6",
+      "today": "重要度 8",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "国債",
+      "yesterday": "重要度 6",
+      "today": "重要度 8",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Tax / Law",
+      "yesterday": "重要度 3",
+      "today": "重要度 5",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "天気",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "AI Policy and Products",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "ai",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "サイバー",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "金融政策",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "府県天気予報（Ｒ１）",
+      "detail": "3件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "警報級の可能性（明日まで）",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "4件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 9/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}
