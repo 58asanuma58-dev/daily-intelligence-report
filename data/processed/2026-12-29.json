@@ -1,0 +1,995 @@
+{
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29T12:56:16+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 50,
+    "period_excluded": 24,
+    "articles_before_grouping": 26,
+    "story_groups": 19,
+    "duplicates_merged": 7,
+    "source_success": 10,
+    "source_failures": 2
+  },
+  "fetch_errors": [
+    "[FAILED] e-Gov 意見募集全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
+    "[FAILED] e-Gov 結果公示全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_result.xml"
+  ],
+  "articles": [
+    {
+      "id": "74d7f9988fade3e2",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-29T03:02:20Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261229030221_0_VPWW54_170000.xml",
+      "summary": "石川県では、強風、高波、竜巻などの激しい突風、落雷への注意が呼びかけられています。加賀地方では、これらに加えてなだれにも注意が必要です。資料には発表時刻や対象期間、地域別の風速・波高などの数値は記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "07d0b9904fd5",
+      "is_watchlist": true,
+      "duplicate_count": 7,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-29T03:50:54Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229035056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-29T03:40:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-29T03:02:20Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229030221_0_VPWW54_170000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-29T03:02:20Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229030221_0_VPWW53_170000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（波浪）",
+          "source": "JMA extra",
+          "published_at": "2026-12-29T03:02:18Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229030219_0_VPWW59_170000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-29T02:36:11Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229023612_0_VPWW53_014100.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-29T02:36:11Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229023612_0_VPWW54_014100.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "96f48d9a3e0939ce",
+      "title": "早期注意情報（明後日まで）",
+      "source": "JMA regular",
+      "published_at": "2026-12-29T03:43:20Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034321_0_VPFD61_250000.xml",
+      "summary": "滋賀県の早期注意情報では、南部・北部ともに31日までの期間に警報級の可能性が「高」または「中」となる予報はありません。今後の情報に留意するよう案内しています。具体的な気象現象や発表時刻は資料に記載されていません。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "7ac4870df1b1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "早期注意情報（明後日まで）",
+          "source": "JMA regular",
+          "published_at": "2026-12-29T03:43:20Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034321_0_VPFD61_250000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "38539d8b0a49655d",
+      "title": "府県天気予報（Ｒ１）",
+      "source": "JMA regular",
+      "published_at": "2026-12-29T03:43:20Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034321_0_VPFD51_250000.xml",
+      "summary": "資料は滋賀県の「府県天気予報」を示していますが、予報の本文が掲載されておらず、天気、気温、降水確率などの内容は確認できません。対象地域が滋賀県であること以外、予報期間や発表時刻などの詳細も資料からは分かりません。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "天気"
+      ],
+      "duplicate_group": "f74c703c7426",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "府県天気予報（Ｒ１）",
+          "source": "JMA regular",
+          "published_at": "2026-12-29T03:43:20Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034321_0_VPFD51_250000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "52a7d83796a899ef",
+      "title": "警報級の可能性（明日まで）",
+      "source": "JMA regular",
+      "published_at": "2026-12-29T03:43:20Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034321_0_VPFD60_250000.xml",
+      "summary": "滋賀県の警報級の可能性について、南部・北部ともに30日までの期間に「高」または「中」となる可能性はないとしています。今後の情報に留意するよう案内していますが、対象となる気象現象や発表時刻などは資料に記載されていません。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "警報"
+      ],
+      "duplicate_group": "238d35923afc",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "警報級の可能性（明日まで）",
+          "source": "JMA regular",
+          "published_at": "2026-12-29T03:43:20Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261229034321_0_VPFD60_250000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a696edd28276d6cb",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-27T14:50:31Z",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "Google DeepMindは12月27日、広く使われる暗号の安全性を損なう目的での生成AI利用を禁止する方針を明確化し、最新モデルCarbonとNeonに対策を導入し始めたと発表しました。耐量子暗号への移行支援や教育・防御目的の利用は継続可能とし、正当な依頼の誤拒否を減らす改善も続けます。",
+      "category": "AI / Technology",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "72aa0f0c341a",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google DeepMind"
+      ],
+      "related_articles": [
+        {
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "source": "Google DeepMind",
+          "published_at": "2026-12-27T14:50:31Z",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "bb655b0433d72ed2",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI",
+      "published_at": "2026-12-28T16:00:00Z",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "Googleは2027年の目標達成を支援する検索機能を紹介し、AI ModeやCanvasを使った運動計画、食事・買い物リスト、旅行、支出管理などを挙げています。米国ではGoogle WalletをAI ModeのPersonal Intelligenceに接続し、支出の確認や節約策の検討ができます。記事はGoogle Flights、翻訳、近隣の教室検索なども紹介しています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "f888d4acc304",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "source": "Google AI",
+          "published_at": "2026-12-28T16:00:00Z",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "50417e89ad70bdc6",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-29T03:00:00Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "summary": "AlibabaのQwenチームや香港科技大学などの研究者は、18種類のAIモデルに初期資金10万元を与え、365日間のネットショップ運営を競わせる「E-Commerce Bench」を開発しました。最終資産の首位GPT-5.6 Solは平均約14.3倍に増やしましたが、全90回の試行中10回は破産に至りました。",
+      "category": "Science",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "研究"
+      ],
+      "duplicate_group": "d9bef28f92b1",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-29T03:00:00Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a3c20c41484a1917",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-29T02:54:02Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "summary": "AnthropicはClaudeデスクトップアプリの端末情報収集テストを終了し、関連コードを削除したバージョン20.3155.2を配信しました。テストは12月15～27日に個人向けプラン利用者の10％未満を対象に実施され、同社はコードが必要範囲を超えていたと認めました。収集データは法的保存義務がある場合を除いて削除するとしています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "a59b70746904",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-29T02:54:02Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c9278811e2bca45a",
+      "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-28T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "summary": "2024年創業の日本企業ai&は、AI半導体の供給が逼迫する中、Tenstorrent製チップを大量に確保し、同社CEOは9月末時点で世界最多の保有者だろうと説明しました。Tenstorrentも同社を最大顧客と公表しています。記事は、AMDやTenstorrentで要職を務めた共同創業者の人脈や、国内の主権あるAI基盤構想を調達の背景として紹介しています。",
+      "category": "AI / Technology",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "半導体"
+      ],
+      "duplicate_group": "6fec400fad31",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "「Tenstorrent製チップを世界で最も多く保有」 なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-28T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "17345b9c1e78e1b9",
+      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-28T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/",
+      "summary": "ITmedia AI＋が2026年に公開した独自記事の閲覧数を1月1日から12月23日まで集計し、上位50本を分析しました。首位はセブン-イレブンのAI生成掲示物を扱う記事で、同社は一部店舗での利用を認める一方、本部配布物には使っていないと説明しました。上位記事にはAI導入の効果や、AIをどこで動かすかを扱う内容が目立ちました。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "d94816ea2997",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」 ITmedia AI＋のヒット記事で振り返る",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-28T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "50d7222a6e2f4bf4",
+      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-28T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "summary": "LightResearchは年商500億円未満の中堅・中小企業1,300社を調査し、導入済み318社ではAIエージェントの利用者が一部に偏る課題が27.0％で、活用方法が分からないとの回答18.6％を上回りました。導入予定121社でもそれぞれ34.7％、15.7％でした。調査は2026年7～8月に実施され、有償導入企業では人的ミスの減少が期待・実感する効果の最多でした。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "91e405557935",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」 1300社調査で判明",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-28T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2fbf43831c22e601",
+      "title": "大雪に対する国土交通省発表",
+      "source": "国土交通省プレスリリース",
+      "published_at": "2026-12-27T20:00:00Z",
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+      "summary": "国土交通省は、31日から1日にかけて発達する低気圧と、その後の強い冬型の気圧配置により、年明けから約1週間、北日本から西日本の日本海側を中心に大雪となるおそれがあると発表しました。交通障害や帰省先からのUターンへの影響に注意を促し、不要不急の外出を控えることや、車の冬用タイヤ・チェーンの準備を呼びかけています。",
+      "category": "Real Estate",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "f3127057aef4",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "国土交通省プレスリリース"
+      ],
+      "related_articles": [
+        {
+          "title": "大雪に対する国土交通省発表",
+          "source": "国土交通省プレスリリース",
+          "published_at": "2026-12-27T20:00:00Z",
+          "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "国土交通省"
+        ]
+      }
+    },
+    {
+      "id": "789acab9208a3c07",
+      "title": "貸出約定平均金利（11月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-28T23:50:00Z",
+      "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "summary": "日本銀行は「貸出約定平均金利（11月）」に関する資料を公表しています。本文には金利の具体的な数値はなく、2026年12月29日午前8時50分（日本時間）までは公表しないよう記載されています。データは次の営業日以降に日銀の時系列統計データ検索サイトへ掲載される予定としています。",
+      "category": "Economy",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "金利"
+      ],
+      "duplicate_group": "7b3b0e5e4d33",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "貸出約定平均金利（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-28T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金利"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7d588068bfe9276e",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "source": "日本銀行",
+      "published_at": "2026-12-27T23:50:00Z",
+      "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "summary": "日本銀行は12月17、18日の金融政策決定会合で出た主な意見を、12月28日に公表しました。資料に掲載された範囲では、景気は緩やかに回復する一方で個人消費に弱さがあり、賃金・物価やAI関連需要、中東情勢が物価に影響すると論じられています。提供資料は金融政策運営に関する意見の途中で終わっており、会合の結論や後続部分は確認できません。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [
+        "金融政策"
+      ],
+      "duplicate_group": "5ee9bb5cec83",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+          "source": "日本銀行",
+          "published_at": "2026-12-27T23:50:00Z",
+          "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "金融政策"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b57188279d67b069",
+      "title": "カスタマーハラスメントに対する基本方針",
+      "source": "西日本REINS",
+      "published_at": "2026-12-28T02:24:07Z",
+      "url": "https://www.nishinihon-reins.or.jp/customer-harassment/1548/",
+      "summary": "西日本不動産流通機構は、顧客等からの意見や要望を事業改善に生かす一方、職員の就業環境を害する著しい迷惑行為をカスタマーハラスメントと定義する方針を示しました。SNSでの信用毀損やハラスメント、つきまといなどを例示し、該当時は対応を断る場合があり、悪質な場合は警察や弁護士等と連携するとしています。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "2db9278a61ab",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "西日本REINS"
+      ],
+      "related_articles": [
+        {
+          "title": "カスタマーハラスメントに対する基本方針",
+          "source": "西日本REINS",
+          "published_at": "2026-12-28T02:24:07Z",
+          "url": "https://www.nishinihon-reins.or.jp/customer-harassment/1548/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Real Estate Market"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "不動産"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "29b65db77c1957b3",
+      "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+      "source": "財務省",
+      "published_at": "2026-12-28T08:00:00Z",
+      "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
+      "summary": "財務省はウェブサイトのプライバシーポリシーを改定したと告知しています。サイト利用時にドメイン名やIPアドレスなどを自動収集し、メール配信、意見受付、イベント申込では用途に応じて連絡先等を取得します。情報は明示した目的の範囲で利用し、法令上の請求などを除いて目的外利用や第三者提供をしない方針です。",
+      "category": "Tax / Law",
+      "importance_score": 5,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "4f98b3ec8e01",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+          "source": "財務省",
+          "published_at": "2026-12-28T08:00:00Z",
+          "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {
+        "medium_priority": 2,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "法令"
+        ],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "55b601e8943ce01d",
+      "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+      "source": "財務省",
+      "published_at": "2026-12-28T01:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm",
+      "summary": "財務省は2026年12月28日、交付税及び譲与税配付金特別会計の借入金入札予定を公表しました。入札は2027年1月6日、借入日は1月15日、予定額は約1兆2000億円で、2027年7月16日に一括償還する計画です。国庫の資金繰りにより予定額が変わる場合は事前公表するとしています。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [
+        "税"
+      ],
+      "duplicate_group": "c41e11bdb138",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "35b0a7d0d244ffd9",
+      "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+      "source": "財務省",
+      "published_at": "2026-12-28T01:30:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+      "summary": "財務省は2026年12月28日、30年利付国債（1月債）の発行予定を公表しました。入札日は2027年1月7日、発行日は1月8日、償還予定日は2056年12月20日で、発行額は額面で約6000億円です。入札結果に基づき、同日午後2時から国債市場特別参加者向けの第Ⅱ非価格競争入札も行う予定です。",
+      "category": "Financial Markets",
+      "importance_score": 6,
+      "relevance_score": 1,
+      "keywords": [
+        "国債"
+      ],
+      "duplicate_group": "3544b0393769",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm"
+        },
+        {
+          "title": "10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:30:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    },
+    {
+      "id": "fd8651b97f189b62",
+      "title": "国庫短期証券（第1430回）の発行予定額等",
+      "source": "財務省",
+      "published_at": "2026-12-28T01:20:00Z",
+      "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm",
+      "summary": "財務省は国庫短期証券第1430回の発行予定額などを公表しました。入札は2027年1月8日、発行は1月12日、償還は同年4月12日の予定で、発行額は額面で約3兆1000億円です。発行予定額を変更する場合は、入札日の前日に改めて公表するとしています。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 1,
+      "keywords": [],
+      "duplicate_group": "f6fcca8f2d26",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "国庫短期証券（第1430回）の発行予定額等",
+          "source": "財務省",
+          "published_at": "2026-12-28T01:20:00Z",
+          "url": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261228c.htm"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "Weather",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "研究",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "半導体",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "Real Estate",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "金利",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "Real Estate Market",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "貸出約定平均金利（11月）",
+      "yesterday": "掲載なし",
+      "today": "日本銀行",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "カスタマーハラスメントに対する基本方針",
+      "yesterday": "掲載なし",
+      "today": "西日本REINS",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション 資産14倍の例も",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "Weather",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "研究",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "半導体",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "Real Estate",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "金利",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "Real Estate Market",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "7件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "detail": "重要度 8/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "貸出約定平均金利（11月）",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}
