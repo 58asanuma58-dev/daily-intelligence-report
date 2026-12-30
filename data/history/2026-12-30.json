@@ -1,0 +1,813 @@
+{
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30T11:06:28+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 50,
+    "period_excluded": 28,
+    "articles_before_grouping": 22,
+    "story_groups": 15,
+    "duplicates_merged": 7,
+    "source_success": 10,
+    "source_failures": 2
+  },
+  "fetch_errors": [
+    "[FAILED] e-Gov 意見募集全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
+    "[FAILED] e-Gov 結果公示全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_result.xml"
+  ],
+  "articles": [
+    {
+      "id": "fbc770916e0042ee",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-30T01:58:16Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015818_0_VPWW54_471000.xml",
+      "summary": "気象庁は沖縄本島地方に、高波、竜巻などの激しい突風、落雷への注意を呼びかけている。資料には発表日時や注意が必要な期間、地域別の予測値は示されておらず、警報の有無や具体的な状況は確認できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "66c5b5fa3e34",
+      "is_watchlist": true,
+      "duplicate_count": 4,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-30T02:03:25Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230020328_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-30T01:58:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015818_0_VPWW54_471000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-30T01:58:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015817_0_VPWW53_473000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-30T01:58:16Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015818_0_VPWW53_471000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "0fe7d896f506c237",
+      "title": "地上実況図",
+      "source": "JMA regular",
+      "published_at": "2026-12-30T02:00:08Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261230020030_0_VZSA50_010000.xml",
+      "summary": "資料の表題は「地上実況図」で、地上の気象状況を示す図に関する情報とみられる。ただし、本文には図や観測値、対象日時・地域の記載がなく、気圧配置や風、気温など実際の実況状況は特定できない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "88e6fc9d8a9a",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "地上実況図",
+          "source": "JMA regular",
+          "published_at": "2026-12-30T02:00:08Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230020030_0_VZSA50_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "94d023d438ca2983",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "source": "JMA regular",
+      "published_at": "2026-12-30T01:55:00Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015712_0_VPWP50_370000.xml",
+      "summary": "資料は香川県の「気象警報・注意報時系列情報」を示す見出しを掲載している。発表内容や対象地域、時刻ごとの警報・注意報の変化、発表日時は記載されていないため、具体的な警戒事項や状況は確認できない。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "e419ee4c6aaf",
+      "is_watchlist": true,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2026-12-30T01:55:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015712_0_VPWP50_370000.xml"
+        },
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2026-12-30T01:55:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015714_0_VPWP50_390000.xml"
+        },
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2026-12-30T01:55:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230015716_0_VPWP50_360000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "8b23720d5bf1da78",
+      "title": "地方気象解説情報",
+      "source": "JMA extra",
+      "published_at": "2026-12-30T02:00:04Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261230020005_0_VPCJ51_016000.xml",
+      "summary": "北海道地方では、急速に発達する低気圧の影響で1月1日から2日にかけて雪を伴う非常に強い風や大しけが予想され、猛吹雪、吹きだまりによる立ち往生、交通障害に厳重な警戒が呼びかけられた。暴風・高波にも警戒し、2日は大雪による交通障害にも注意が必要で、警報級の大雪となる可能性もある。具体的な風速、波高、降雪量は資料中に示されていない。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "気象"
+      ],
+      "duplicate_group": "155b3427b6ed",
+      "is_watchlist": false,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "地方気象解説情報",
+          "source": "JMA extra",
+          "published_at": "2026-12-30T02:00:04Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230020005_0_VPCJ51_016000.xml"
+        },
+        {
+          "title": "地方気象情報",
+          "source": "JMA extra",
+          "published_at": "2026-12-30T02:00:04Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261230020006_0_VPCJ50_016000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2270658696fa7f50",
+      "title": "60 of our biggest announcements in 2026",
+      "source": "Google AI",
+      "published_at": "2026-12-29T15:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "Googleは2026年の主な発表60件を月ごとに振り返り、1月のGmail・ChromeへのGemini機能追加やPersonal Intelligence、2月のGemini 3.1 Pro、3月のMaps・Workspace関連機能などを紹介した。記事はGemini 4、Gemini Omni、Pixel 11なども年間の話題として挙げるが、本文は4月の記述途中で終わり、全60件の詳細は確認できない。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "1c21b4ba6cd3",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "source": "Google AI",
+          "published_at": "2026-12-29T15:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3a38614c1e110685",
+      "title": "The latest AI news we announced in December 2026",
+      "source": "Google AI",
+      "published_at": "2026-12-29T15:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Googleは12月のAI発表として、Gemini Helium、サイバーセキュリティ向けGemini Titanium、画像編集モデルNano Banana 3などを紹介した。HeliumはHydrogenと同等の最高知能スコアを40％超少ない出力トークンで達成し、内部テストではライブコーディング費用を20～30％削減したという。Titaniumは社内テストで同クラスの競合モデル比5倍の検証済み脆弱性を発見したとし、承認済みパートナーへの提供を始めた。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "06254880a7b3",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "source": "Google AI",
+          "published_at": "2026-12-29T15:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "bb655b0433d72ed2",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI",
+      "published_at": "2026-12-28T16:00:00Z",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "summary": "Googleは2027年の目標達成を支援する検索機能を紹介し、AI ModeやCanvasを使った運動計画、食事・買い物リスト、旅行、支出管理などを挙げています。米国ではGoogle WalletをAI ModeのPersonal Intelligenceに接続し、支出の確認や節約策の検討ができます。記事はGoogle Flights、翻訳、近隣の教室検索なども紹介しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "f888d4acc304",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "6 ways to stick to your 2027 resolutions with Search",
+          "source": "Google AI",
+          "published_at": "2026-12-28T16:00:00Z",
+          "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "202c0eedb5a89175",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-30T00:00:20Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "summary": "Googleは2026年12月29日、Gemini 4 HydrogenとCarbonのコードが外部流出したと公表した。攻撃者は12月24、25日に従業員認証情報に関連する脆弱性を利用し、独立したクラウドテスト環境から両モデルの各バージョンのコードを取得したという。Googleはアクセスを遮断し法執行機関と調査中で、顧客・ユーザー・学習データへの不正アクセスやモデルの重みの取得は確認されていない。コードの範囲や国内企業への影響は不明。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "ae7a787ef969",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-30T00:00:20Z",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "db0327b36d2f2543",
+      "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-29T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "summary": "記事は2026年に読まれた半導体関連企業の取材記事をまとめ、AI需要を商機とする一方、供給不足やデータセンター投資減速への懸念がある業界動向を紹介した。東京エレクトロンは製造装置市場が2035年に5000億ドル規模になるとの見通しを示し、TOTOは半導体製造装置向け材料が営業利益の7割を占める。富士通の国産CPU「モナカ」や三井化学による約1.8兆円のJSR買収も取り上げた。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "半導体"
+      ],
+      "duplicate_group": "5681bd8c52dc",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "半導体でかせぐ企業たち ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-29T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "9aa176180a7b1847",
+      "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-29T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "summary": "富士通は、人とロボットが混在する非構造的な空間を把握する「空間World Model技術」を開発し、複数ロボットの協調を目指す。人や物の動きを踏まえ、「誰が何をなぜしているか」を理解する空間認識を課題と位置付け、2025年4月に空間ロボティクス研究センターを設立した。記事は2026年1月掲載の時田隆仁社長へのインタビューを再掲し、NVIDIA技術との連携を含む同社の方針を紹介している。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "196965fde515",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "ロボットが“空気”を読む!? 富士通が描く「空間を理解するフィジカルAI」の正体",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-29T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "51189141e9dc481c",
+      "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-29T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "summary": "米投資家アニス・ウッザマン氏が、2027年に注目する技術トレンドを解説する記事。AIエージェントの本格導入、データセンターや半導体などのインフラ、ロボティクス・防衛・創薬、BCIや宇宙を挙げ、日本企業の機会にも触れた。McKinsey調査では、AIエージェントを業務に広く展開する大企業の割合は2025年の27％から2026年に40％へ上昇。米大手5社の2026年度設備投資は合計8030億～8280億ドルの見通しとする。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "ai",
+        "半導体"
+      ],
+      "duplicate_group": "b2aff3a41ab7",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-29T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ba76adbdf081d773",
+      "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-29T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+      "summary": "ITmediaが2026年1月1日から12月23日までの閲覧数・会員登録数を基に、大企業などのAI活用記事を集計した年間ランキングを紹介した。1位は住友商事が2024年4月にグループ約9000人へMicrosoft 365 Copilotを導入した記事で、同社は2024年度に年間約12億円のコスト削減効果を見込んだ。京都市の職員約7000人へのNotebookLM展開や、損保ジャパンの約2万人へのGemini Enterprise展開も上位に入った。",
+      "category": "AI / Technology",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "生成ai"
+      ],
+      "duplicate_group": "4af4e4fdac36",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-29T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "41a6549930121625",
+      "title": "決済動向（11月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-30T02:00:00Z",
+      "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "summary": "日本銀行は2026年11月の決済・資金決済活動に関する主要統計資料を公表した。対象は日銀当座預金決済、国債決済、全銀システムの大口・小口取引、電子マネー、デビットカードなどで、統計作成機関の記載がない指標は日銀が集計したもの。資料には各項目の数値が示されておらず、決済件数や金額の増減は確認できない。公表予定は2026年12月30日午前11時と記されている。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "898755b3e71c",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "決済動向（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-30T02:00:00Z",
+          "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf"
+        },
+        {
+          "title": "貸出約定平均金利（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-28T23:50:00Z",
+          "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b57188279d67b069",
+      "title": "カスタマーハラスメントに対する基本方針",
+      "source": "西日本REINS",
+      "published_at": "2026-12-28T02:24:07Z",
+      "url": "https://www.nishinihon-reins.or.jp/customer-harassment/1548/",
+      "summary": "西日本不動産流通機構は、顧客等からの意見や要望を事業改善に生かす一方、職員の就業環境を害する著しい迷惑行為をカスタマーハラスメントと定義する方針を示しました。SNSでの信用毀損やハラスメント、つきまといなどを例示し、該当時は対応を断る場合があり、悪質な場合は警察や弁護士等と連携するとしています。",
+      "category": "Real Estate",
+      "importance_score": 8,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "2db9278a61ab",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "西日本REINS"
+      ],
+      "related_articles": [
+        {
+          "title": "カスタマーハラスメントに対する基本方針",
+          "source": "西日本REINS",
+          "published_at": "2026-12-28T02:24:07Z",
+          "url": "https://www.nishinihon-reins.or.jp/customer-harassment/1548/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Real Estate Market"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "不動産"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "29b65db77c1957b3",
+      "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+      "source": "財務省",
+      "published_at": "2026-12-28T08:00:00Z",
+      "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
+      "summary": "財務省はウェブサイトのプライバシーポリシーを改定したと告知しています。サイト利用時にドメイン名やIPアドレスなどを自動収集し、メール配信、意見受付、イベント申込では用途に応じて連絡先等を取得します。情報は明示した目的の範囲で利用し、法令上の請求などを除いて目的外利用や第三者提供をしない方針です。",
+      "category": "Tax / Law",
+      "importance_score": 3,
+      "relevance_score": 3,
+      "keywords": [],
+      "duplicate_group": "4f98b3ec8e01",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+          "source": "財務省",
+          "published_at": "2026-12-28T08:00:00Z",
+          "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {
+        "medium_priority": 2,
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [
+          "法令"
+        ],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "TREND UP",
+      "theme": "気象",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "ai",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "生成ai",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Financial Markets",
+      "yesterday": "重要度 6",
+      "today": "重要度 8",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報時系列情報（Ｒ０６）",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "決済動向（11月）",
+      "yesterday": "掲載なし",
+      "today": "日本銀行",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "地上実況図",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "地方気象解説情報",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "TREND UP",
+      "title": "気象",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "ai",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "生成ai",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "4件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "detail": "3件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "地方気象解説情報",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "決済動向（11月）",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "決済動向（11月）",
+      "detail": "重要度 8/10 です。"
+    }
+  ]
+}
