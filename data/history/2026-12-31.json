@@ -1,0 +1,699 @@
+{
+  "report_date": "2026-12-31",
+  "generated_at": "2026-12-31T10:52:21+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 50,
+    "period_excluded": 31,
+    "articles_before_grouping": 19,
+    "story_groups": 12,
+    "duplicates_merged": 7,
+    "source_success": 10,
+    "source_failures": 2
+  },
+  "fetch_errors": [
+    "[FAILED] e-Gov 意見募集全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
+    "[FAILED] e-Gov 結果公示全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_result.xml"
+  ],
+  "articles": [
+    {
+      "id": "f4adcf4480f8e80d",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2026-12-31T01:42:35Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW54_300000.xml",
+      "summary": "和歌山県に強風への注意が呼びかけられ、南部では高波と落雷にも注意が必要とされています。資料には発表日時や注意報の有効期間、風や波の具体的な強さは記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "9cdf6ae30018",
+      "is_watchlist": true,
+      "duplicate_count": 5,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2026-12-31T01:50:53Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231015056_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2026-12-31T01:42:35Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW54_300000.xml"
+        },
+        {
+          "title": "気象特別警報・警報・注意報",
+          "source": "JMA extra",
+          "published_at": "2026-12-31T01:42:35Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014237_0_VPWW53_300000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（暴風）",
+          "source": "JMA extra",
+          "published_at": "2026-12-31T01:42:34Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW58_300000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｒ０６）（波浪）",
+          "source": "JMA extra",
+          "published_at": "2026-12-31T01:42:34Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW59_300000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7c6ef65f45f4573f",
+      "title": "府県天気概況",
+      "source": "JMA regular",
+      "published_at": "2026-12-31T01:48:12Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014813_0_VPFG50_150000.xml",
+      "summary": "前線を伴う低気圧が九州南方を、別の低気圧が日本海を、それぞれ東北東へ進んでいます。新潟県は31日に曇りのち雨、または晴れのち一時雨となる見込みで、1月1日は雨のち雪となり、明け方から雷を伴う所がある予報です。",
+      "category": "Weather",
+      "importance_score": 7,
+      "relevance_score": 0,
+      "keywords": [
+        "天気"
+      ],
+      "duplicate_group": "08025c3f73bf",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "府県天気概況",
+          "source": "JMA regular",
+          "published_at": "2026-12-31T01:48:12Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014813_0_VPFG50_150000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "7135a0b878f22a89",
+      "title": "警報級の可能性（明後日以降）",
+      "source": "JMA regular",
+      "published_at": "2026-12-31T01:46:02Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014606_0_VPFW60_070000.xml",
+      "summary": "福島県について、明々後日以降を対象とする「警報級の可能性」の早期注意情報が示されています。資料には対象となる現象、警報級となる可能性の程度、具体的な発生日や時間帯が記載されておらず、詳細は確認できません。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [
+        "警報"
+      ],
+      "duplicate_group": "f20ca06a9fa3",
+      "is_watchlist": false,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "警報級の可能性（明後日以降）",
+          "source": "JMA regular",
+          "published_at": "2026-12-31T01:46:02Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014606_0_VPFW60_070000.xml"
+        },
+        {
+          "title": "警報級の可能性（明後日以降）",
+          "source": "JMA regular",
+          "published_at": "2026-12-31T01:46:02Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014606_0_VPFW60_150000.xml"
+        },
+        {
+          "title": "警報級の可能性（明後日以降）",
+          "source": "JMA regular",
+          "published_at": "2026-12-31T01:46:02Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014606_0_VPFW60_160000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "59b8be3df74067a3",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "source": "JMA extra",
+      "published_at": "2026-12-31T01:42:34Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW61_300000.xml",
+      "summary": "和歌山県南部に雷注意報が出され、急な強い雨や落雷への注意が呼びかけられています。資料には発表日時や注意報の有効期間、雨や雷の発生見込みを示す詳しい数値は記載されていません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "0b6d06ede6cc",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+          "source": "JMA extra",
+          "published_at": "2026-12-31T01:42:34Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261231014235_0_VPWW61_300000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2270658696fa7f50",
+      "title": "60 of our biggest announcements in 2026",
+      "source": "Google AI",
+      "published_at": "2026-12-29T15:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "summary": "Googleは2026年の主な発表60件を月ごとに振り返り、1月のGmail・ChromeへのGemini機能追加やPersonal Intelligence、2月のGemini 3.1 Pro、3月のMaps・Workspace関連機能などを紹介した。記事はGemini 4、Gemini Omni、Pixel 11なども年間の話題として挙げるが、本文は4月の記述途中で終わり、全60件の詳細は確認できない。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "1c21b4ba6cd3",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "60 of our biggest announcements in 2026",
+          "source": "Google AI",
+          "published_at": "2026-12-29T15:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3a38614c1e110685",
+      "title": "The latest AI news we announced in December 2026",
+      "source": "Google AI",
+      "published_at": "2026-12-29T15:00:00Z",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "summary": "Googleは12月のAI発表として、Gemini Helium、サイバーセキュリティ向けGemini Titanium、画像編集モデルNano Banana 3などを紹介した。HeliumはHydrogenと同等の最高知能スコアを40％超少ない出力トークンで達成し、内部テストではライブコーディング費用を20～30％削減したという。Titaniumは社内テストで同クラスの競合モデル比5倍の検証済み脆弱性を発見したとし、承認済みパートナーへの提供を始めた。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "ai"
+      ],
+      "duplicate_group": "06254880a7b3",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "Google AI"
+      ],
+      "related_articles": [
+        {
+          "title": "The latest AI news we announced in December 2026",
+          "source": "Google AI",
+          "published_at": "2026-12-29T15:00:00Z",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "e3f8a6bca00511a5",
+      "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-31T01:00:00Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+      "summary": "Gensparkの新デバイス「SecondBrain VoicePad」は、5つのボタンとマイクを備え、音声入力や翻訳、会議の文字起こしなどに使える。発売前サンプルを試した記事では、AIサービス「SecondBrain」や複数AIを使う機能も紹介し、製品は2027年2月に出荷予定としています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "4d5eadbcbd2b",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか Gensparkの新デバイスを試す",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-31T01:00:00Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f178712f538ddd75",
+      "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-31T00:23:52Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+      "summary": "池田泉州銀行は、顧客情報がExcelや担当者の記憶に分散し、営業記録にばらつきがあった課題に対応するため、CRMをSalesforce Financial Services Cloud（FSC）へ刷新しました。bellSalesAIとの自動連携で商談情報を抽出・記録し、転記作業を抑えながら蓄積する情報を増やす仕組みを整えています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "375f05a479fe",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "池田泉州銀行が見直した営業データの残し方 「Excel転記」に頼らない仕組みとは",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-31T00:23:52Z",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "b0392c6a0b58fa28",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-30T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "summary": "記事は、生成AIが人間のような文章を作る背景を、Transformer、大量の学習データ、GPUやクラウドによる計算資源の進歩から解説しています。また、モデルの規模を大きくすると性能が向上するスケーリング則や、回答時の計算量を増やす研究の進展にも触れています。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "生成ai"
+      ],
+      "duplicate_group": "2dd070f56674",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-30T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html"
+        },
+        {
+          "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-30T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "202c0eedb5a89175",
+      "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-30T00:00:20Z",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "summary": "Googleは2026年12月29日、Gemini 4 HydrogenとCarbonのコードが外部流出したと公表した。攻撃者は12月24、25日に従業員認証情報に関連する脆弱性を利用し、独立したクラウドテスト環境から両モデルの各バージョンのコードを取得したという。Googleはアクセスを遮断し法執行機関と調査中で、顧客・ユーザー・学習データへの不正アクセスやモデルの重みの取得は確認されていない。コードの範囲や国内企業への影響は不明。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "ae7a787ef969",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "米Google、「Gemini 4」の2モデルでコード流出 クラウドテスト環境への不正侵入で",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-30T00:00:20Z",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "41a6549930121625",
+      "title": "決済動向（11月）",
+      "source": "日本銀行",
+      "published_at": "2026-12-30T02:00:00Z",
+      "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "summary": "日本銀行は2026年11月の決済・資金決済活動に関する主要統計資料を公表した。対象は日銀当座預金決済、国債決済、全銀システムの大口・小口取引、電子マネー、デビットカードなどで、統計作成機関の記載がない指標は日銀が集計したもの。資料には各項目の数値が示されておらず、決済件数や金額の増減は確認できない。公表予定は2026年12月30日午前11時と記されている。",
+      "category": "Economy",
+      "importance_score": 8,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "e04c716f1386",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "日本銀行"
+      ],
+      "related_articles": [
+        {
+          "title": "決済動向（11月）",
+          "source": "日本銀行",
+          "published_at": "2026-12-30T02:00:00Z",
+          "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Central Bank Policy",
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "5bf5c163d3b5599c",
+      "title": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
+      "source": "財務省",
+      "published_at": "2026-12-30T10:00:00Z",
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
+      "summary": "財務省が公表した外国為替平衡操作の実施状況によると、令和8年（2026年）11月27日から12月28日までの操作額は0円でした。この期間に為替平衡操作は実施されていません。資料には日ごとの為替相場や、操作を行わなかった理由は記載されていません。",
+      "category": "Financial Markets",
+      "importance_score": 10,
+      "relevance_score": 1,
+      "keywords": [
+        "為替"
+      ],
+      "duplicate_group": "2a404e0187f6",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "財務省"
+      ],
+      "related_articles": [
+        {
+          "title": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
+          "source": "財務省",
+          "published_at": "2026-12-30T10:00:00Z",
+          "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Financial Markets"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "new_topic": 2
+      },
+      "relevance_details": {
+        "low_priority": 1
+      },
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": [
+          "財務省"
+        ]
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "天気",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "生成ai",
+      "yesterday": "重要度 7",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "AI Policy and Products",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "Financial Markets",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW TOPIC",
+      "theme": "為替",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
+      "yesterday": "掲載なし",
+      "today": "財務省",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "府県天気概況",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "天気",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "AI Policy and Products",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "NEW TOPIC",
+      "title": "為替",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "5件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "警報級の可能性（明後日以降）",
+      "detail": "3件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｒ０６）（その他注意報）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "detail": "2件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "生成AIはなぜ「人間みたい」に文章を書けるの？ AI時代の“超基礎“を教えます",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "決済動向（11月）",
+      "detail": "重要度 8/10 です。"
+    }
+  ]
+}
