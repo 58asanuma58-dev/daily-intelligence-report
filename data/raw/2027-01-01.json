@@ -1,0 +1,331 @@
+[
+  {
+    "title": "府県天気概況",
+    "source": "JMA regular",
+    "published_at": "2027-01-01T01:57:13Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015713_0_VPFG50_230000.xml",
+    "summary": "【天気概況】"
+  },
+  {
+    "title": "気象警報・注意報時系列情報（Ｒ０６）",
+    "source": "JMA regular",
+    "published_at": "2027-01-01T01:55:00Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015604_0_VPWP50_090000.xml",
+    "summary": "【栃木県警戒・注意事項時系列情報】"
+  },
+  {
+    "title": "気象警報・注意報時系列情報（Ｒ０６）",
+    "source": "JMA regular",
+    "published_at": "2027-01-01T01:55:00Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015733_0_VPWP50_474000.xml",
+    "summary": "【八重山地方警戒・注意事項時系列情報】"
+  },
+  {
+    "title": "気象警報・注意報時系列情報（Ｒ０６）",
+    "source": "JMA regular",
+    "published_at": "2027-01-01T01:55:00Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015736_0_VPWP50_471000.xml",
+    "summary": "【沖縄本島地方警戒・注意事項時系列情報】"
+  },
+  {
+    "title": "気象警報・注意報時系列情報（Ｒ０６）",
+    "source": "JMA regular",
+    "published_at": "2027-01-01T01:55:00Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015737_0_VPWP50_472000.xml",
+    "summary": "【大東島地方警戒・注意事項時系列情報】"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2027-01-01T01:59:20Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015921_0_VPWW54_472000.xml",
+    "summary": "【大東島地方気象警報・注意報】大東島地方では、強風や高波に注意してください。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2027-01-01T01:59:20Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015921_0_VPWW53_472000.xml",
+    "summary": "【大東島地方気象警報・注意報】大東島地方では、強風や高波に注意してください。"
+  },
+  {
+    "title": "気象特別警報・警報・注意報",
+    "source": "JMA extra",
+    "published_at": "2027-01-01T01:59:18Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015920_0_VPWW53_471000.xml",
+    "summary": "【沖縄本島地方気象警報・注意報】沖縄本島地方では、強風や高波に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2027-01-01T01:59:18Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015920_0_VPWW54_471000.xml",
+    "summary": "【沖縄本島地方気象警報・注意報】沖縄本島地方では、強風や高波に注意してください。"
+  },
+  {
+    "title": "気象警報・注意報（Ｈ２７）",
+    "source": "JMA extra",
+    "published_at": "2027-01-01T01:59:17Z",
+    "url": "https://www.data.jma.go.jp/developer/xml/data/20270101015918_0_VPWW54_473000.xml",
+    "summary": "【宮古島地方気象警報・注意報】宮古島地方では、強風や高波に注意してください。"
+  },
+  {
+    "title": "Animating worlds",
+    "source": "OpenAI",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/animating-worlds",
+    "summary": "<p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "source": "OpenAI",
+    "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "summary": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "source": "OpenAI",
+    "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "source": "OpenAI",
+    "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "source": "OpenAI",
+    "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "summary": "<p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>"
+  },
+  {
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "source": "Google DeepMind",
+    "published_at": "Sun, 27 Dec 2026 14:50:31 +0000",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "summary": ""
+  },
+  {
+    "title": "Bringing real-time security oversight to AI agents",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 22 Dec 2026 14:02:46 +0000",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
+  },
+  {
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "source": "Google DeepMind",
+    "published_at": "Wed, 16 Dec 2026 20:03:38 +0000",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "summary": ""
+  },
+  {
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "source": "Google DeepMind",
+    "published_at": "Wed, 16 Dec 2026 16:00:35 +0000",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "summary": ""
+  },
+  {
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "source": "Google DeepMind",
+    "published_at": "Tue, 15 Dec 2026 18:01:30 +0000",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "summary": ""
+  },
+  {
+    "title": "60 of our biggest announcements in 2026",
+    "source": "Google AI",
+    "published_at": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals"
+  },
+  {
+    "title": "The latest AI news we announced in December 2026",
+    "source": "Google AI",
+    "published_at": "Tue, 29 Dec 2026 15:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
+  },
+  {
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "source": "Google AI",
+    "published_at": "Mon, 28 Dec 2026 16:00:00 +0000",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "source": "Google AI",
+    "published_at": "Mon, 21 Dec 2026 16:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
+  },
+  {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "source": "Google AI",
+    "published_at": "Fri, 18 Dec 2026 16:00:00 +0000",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
+  },
+  {
+    "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+    "source": "ITmedia AI＋",
+    "published_at": "Fri, 01 Jan 2027 08:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+    "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。"
+  },
+  {
+    "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 31 Dec 2026 12:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+    "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
+  },
+  {
+    "title": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 31 Dec 2026 10:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004474/",
+    "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。"
+  },
+  {
+    "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 31 Dec 2026 09:23:52 +0900",
+    "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/",
+    "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+  },
+  {
+    "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み",
+    "source": "ITmedia AI＋",
+    "published_at": "Thu, 31 Dec 2026 08:00:00 +0900",
+    "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+    "summary": "一口に「生成AI」と言っても、その内側には「モデル」「ハーネス」「アプリ」という3つのレイヤーに分かれています。それぞれどのような役割なのでしょうか。"
+  },
+  {
+    "title": "大雪に対する国土交通省発表",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-31T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000372.html",
+    "summary": ""
+  },
+  {
+    "title": "大雪に対する国土交通省発表",
+    "source": "国土交通省プレスリリース",
+    "published_at": "2026-12-28T05:00:00+09:00",
+    "url": "http://www.mlit.go.jp/report/press/mizukokudo06_hh_000369.html",
+    "summary": ""
+  },
+  {
+    "title": "決済動向（11月）",
+    "source": "日本銀行",
+    "published_at": "Wed, 30 Dec 2026 11:00:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "貸出約定平均金利（11月）",
+    "source": "日本銀行",
+    "published_at": "Tue, 29 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+    "summary": ""
+  },
+  {
+    "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+    "source": "日本銀行",
+    "published_at": "Mon, 28 Dec 2026 08:50:00 +0900",
+    "url": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+    "summary": ""
+  },
+  {
+    "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+    "source": "日本銀行",
+    "published_at": "Fri, 25 Dec 2026 17:00:00 +0900",
+    "url": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+    "summary": ""
+  },
+  {
+    "title": "国債市場の流動性指標（11月）",
+    "source": "日本銀行",
+    "published_at": "Fri, 25 Dec 2026 16:00:00 +0900",
+    "url": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
+    "summary": ""
+  },
+  {
+    "title": "カスタマーハラスメントに対する基本方針",
+    "source": "西日本REINS",
+    "published_at": "Mon, 28 Dec 2026 02:24:07 +0000",
+    "url": "https://www.nishinihon-reins.or.jp/customer-harassment/1548/",
+    "summary": "当機構は顧客等から寄せられるご意見・ご要望を、当機構の事業の質の向上または改善において大変貴重な機会…<a href=\"https://www.nishinihon-reins.or.jp/customer-harassment/1548/\">続きを読む</a>"
+  },
+  {
+    "title": "年末年始休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/13-33/",
+    "summary": "機構事務局は、令和8年12月29日（火）〜令和9年1月4日（月）を休業とさせていただきます。 令和9…<a href=\"https://www.nishinihon-reins.or.jp/news/13-33/\">続きを読む</a>"
+  },
+  {
+    "title": "夏季休業のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/1391/",
+    "summary": "機構事務局は、令和8年8月13日（木）〜令和8年8月17日（月）を休業とさせていただきます。 令和8…<a href=\"https://www.nishinihon-reins.or.jp/news/1391/\">続きを読む</a>"
+  },
+  {
+    "title": "機構インフォメーション・情報公開資料更新のお知らせ",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/news/2507-2/",
+    "summary": "機構インフォメーション・情報公開資料を更新いたしました。 西日本不動産流通機構の概要・役員名簿・会員…<a href=\"https://www.nishinihon-reins.or.jp/news/2507-2/\">続きを読む</a>"
+  },
+  {
+    "title": "2026年",
+    "source": "西日本REINS",
+    "published_at": "不明",
+    "url": "https://www.nishinihon-reins.or.jp/data/1339/",
+    "summary": "2026年1月 2026年2月 2026年3月 2026年4月 2026年5月 2026年6月 20…<a href=\"https://www.nishinihon-reins.or.jp/data/1339/\">続きを読む</a>"
+  },
+  {
+    "title": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
+    "source": "財務省",
+    "published_at": "Wed, 30 Dec 2026 19:00:00 +0900",
+    "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
+    "summary": ""
+  },
+  {
+    "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
+    "source": "財務省",
+    "published_at": "Mon, 28 Dec 2026 17:00:00 +0900",
+    "url": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
+    "summary": ""
+  },
+  {
+    "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
+    "source": "財務省",
+    "published_at": "Mon, 28 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-offer261228.htm",
+    "summary": ""
+  },
+  {
+    "title": "30年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+    "source": "財務省",
+    "published_at": "Mon, 28 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228b.htm",
+    "summary": ""
+  },
+  {
+    "title": "10年利付国債（1月債）の発行予定額等（令和8年12月28日公表）",
+    "source": "財務省",
+    "published_at": "Mon, 28 Dec 2026 10:30:00 +0900",
+    "url": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261228a.htm",
+    "summary": ""
+  }
+]
