@@ -1,0 +1,514 @@
+{
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02T11:09:12+09:00",
+  "target_period_hours": 48,
+  "stats": {
+    "raw_articles": 47,
+    "period_excluded": 33,
+    "articles_before_grouping": 14,
+    "story_groups": 8,
+    "duplicates_merged": 6,
+    "source_success": 10,
+    "source_failures": 2
+  },
+  "fetch_errors": [
+    "[FAILED] e-Gov 意見募集全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_list.xml",
+    "[FAILED] e-Gov 結果公示全件: 403 Client Error: Forbidden for url: https://public-comment.e-gov.go.jp/rss/pcm_result.xml"
+  ],
+  "articles": [
+    {
+      "id": "a887029ff737a62b",
+      "title": "地上実況図",
+      "source": "JMA regular",
+      "published_at": "2027-01-02T02:07:46Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020800_0_VZSA50_010000.xml",
+      "summary": "資料にあるのは「地上実況図」という見出しと、同名の括弧付き表記のみです。図の内容や対象地域、観測時刻、気象状況についての説明はなく、何が観測されたかを特定する情報が不足しています。",
+      "category": "Weather",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "9a1acd489d91",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "地上実況図",
+          "source": "JMA regular",
+          "published_at": "2027-01-02T02:07:46Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020800_0_VZSA50_010000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "c2e9abca048c6704",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "source": "JMA extra",
+      "published_at": "2027-01-02T01:59:02Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20270102015903_0_VPWW54_472000.xml",
+      "summary": "大東島地方では高波への注意が呼びかけられています。資料には発表日時や対象となる島、予想される波の高さ、注意が必要な期間などの記載がなく、警報・注意報の詳しい内容は確認できません。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "4881d845cbec",
+      "is_watchlist": true,
+      "duplicate_count": 2,
+      "duplicate_sources": [
+        "JMA extra",
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報（Ｒ０６）（集約通報）",
+          "source": "JMA regular",
+          "published_at": "2027-01-02T02:02:56Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020305_0_VPWS50_010000.xml"
+        },
+        {
+          "title": "気象警報・注意報（Ｈ２７）",
+          "source": "JMA extra",
+          "published_at": "2027-01-02T01:59:02Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102015903_0_VPWW54_472000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "multiple_sources": 2,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "32247e4217df5fe0",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "source": "JMA regular",
+      "published_at": "2027-01-02T01:55:00Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20270102015714_0_VPWP50_450000.xml",
+      "summary": "資料は「宮崎県警戒・注意事項時系列情報」の見出しを示していますが、時系列情報の本文は記載されていません。対象地域や現象、警報・注意報の種類、発表・解除時刻などが不明で、具体的な状況を特定する情報が不足しています。",
+      "category": "Weather",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "気象",
+        "警報",
+        "注意報"
+      ],
+      "duplicate_group": "2b2c90a5891b",
+      "is_watchlist": true,
+      "duplicate_count": 3,
+      "duplicate_sources": [
+        "JMA regular"
+      ],
+      "related_articles": [
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2027-01-02T01:55:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102015714_0_VPWP50_450000.xml"
+        },
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2027-01-02T01:55:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102015716_0_VPWP50_380000.xml"
+        },
+        {
+          "title": "気象警報・注意報時系列情報（Ｒ０６）",
+          "source": "JMA regular",
+          "published_at": "2027-01-02T01:55:00Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102015718_0_VPWP50_370000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "Severe Weather"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "気象警報"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "a7185506286a12e2",
+      "title": "府県気象情報",
+      "source": "JMA extra",
+      "published_at": "2027-01-02T02:07:45Z",
+      "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020745_0_VPFJ50_150000.xml",
+      "summary": "新潟県では3日昼前まで高波に警戒し、波の高さは下越・中越・上越・佐渡で最大6メートルの予想です。2日12時から翌12時までの降雪は中越山沿いで最大90センチ、佐渡の海上では3日に最大風速23メートル、最大瞬間風速35メートルが見込まれます。大雪による交通障害や佐渡の暴風にも警戒を呼びかけています。",
+      "category": "Weather",
+      "importance_score": 4,
+      "relevance_score": 0,
+      "keywords": [
+        "気象"
+      ],
+      "duplicate_group": "5ac07515ffd0",
+      "is_watchlist": false,
+      "duplicate_count": 4,
+      "duplicate_sources": [
+        "JMA extra"
+      ],
+      "related_articles": [
+        {
+          "title": "府県気象情報",
+          "source": "JMA extra",
+          "published_at": "2027-01-02T02:07:45Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020745_0_VPFJ50_150000.xml"
+        },
+        {
+          "title": "府県気象解説情報",
+          "source": "JMA extra",
+          "published_at": "2027-01-02T02:07:45Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020745_0_VPFJ51_150000.xml"
+        },
+        {
+          "title": "府県気象解説情報",
+          "source": "JMA extra",
+          "published_at": "2027-01-02T02:02:59Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020300_0_VPFJ51_410000.xml"
+        },
+        {
+          "title": "府県気象情報",
+          "source": "JMA extra",
+          "published_at": "2027-01-02T02:02:59Z",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20270102020300_0_VPFJ50_410000.xml"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2,
+        "many_duplicates": -1
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "ee4eb868599550df",
+      "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "source": "ITmedia AI＋",
+      "published_at": "2027-01-01T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "summary": "記事は、AI投資の判断を「導入理由」「予算配分」「継続する試み」「見直し時期」の4つの問いで整理しています。試行・拡大・戦略投資に予算を分け、成果が出ている取り組みを早期に打ち切らず、四半期ごとに配分を見直す考え方を紹介。重複する試行から知見を記録・共有し、現場の裁量と最低限のセキュリティ管理を両立させるよう提案しています。",
+      "category": "AI / Technology",
+      "importance_score": 5,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "a9f6a73c09ba",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+          "source": "ITmedia AI＋",
+          "published_at": "2027-01-01T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3,
+        "recent_24h": 2
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "f89dda7f4ad33545",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "source": "ITmedia AI＋",
+      "published_at": "2027-01-01T20:00:00Z",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "summary": "記事は、2026年に生成AIの企業導入が進む一方、PoCから本番への移行、成果測定、コスト、セキュリティやデータ主権が課題になったと述べ、2027年を実装の年にできるかを論じています。成果や責任、データアクセス範囲を明確にし、基本的な脆弱性対策を徹底する必要性を指摘。全社の業務やデータを把握するIT部門の役割も重視しますが、本文は末尾が途中で切れており、結論の続きは確認できません。",
+      "category": "AI / Technology",
+      "importance_score": 10,
+      "relevance_score": 3,
+      "keywords": [
+        "生成ai"
+      ],
+      "duplicate_group": "9125c4abf98a",
+      "is_watchlist": true,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+          "source": "ITmedia AI＋",
+          "published_at": "2027-01-01T20:00:00Z",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [
+        "AI Policy and Products"
+      ],
+      "score_details": {
+        "reliable_source": 3,
+        "watchlist": 3,
+        "recent_24h": 2,
+        "important_keyword": 2
+      },
+      "relevance_details": {
+        "high_priority": 3
+      },
+      "matched_interest_keywords": {
+        "high_priority": [
+          "生成ai"
+        ],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "2d5e41c8863fc738",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-31T23:00:00Z",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "summary": "記事は、AIを前提に業務自体を再設計する「AX（AI変革）」の考え方を解説しています。既存業務の効率化を目指すDXに対し、AXでは業務の削減や意思決定の高速化、顧客体験の変化を成果の指標とし、AIに任せる作業を選びます。推進には経営層の意思、AIを試す文化、職能の再設計、継続投資、評価基準の見直しが必要としています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [],
+      "duplicate_group": "98295950dcf8",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-31T23:00:00Z",
+          "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    },
+    {
+      "id": "3f805eef497cdad1",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+      "source": "ITmedia AI＋",
+      "published_at": "2026-12-31T03:00:00Z",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "summary": "ジョージア工科大学やミシガン大学などの研究者は、食事計画をテーマに、ChatGPTとGoogle検索の学習効果を8日間比較しました。参加者は80人で、最終分析対象は35人。ChatGPT群は検索群より学習効果が低い傾向があり、知識の応用や情報の比較評価で差が見られました。研究者らは、完成案を優先する回答や情報を精査する行動の減少が関係する可能性を指摘しています。",
+      "category": "AI / Technology",
+      "importance_score": 3,
+      "relevance_score": 0,
+      "keywords": [
+        "generative ai",
+        "ai"
+      ],
+      "duplicate_group": "296663b59a98",
+      "is_watchlist": false,
+      "duplicate_count": 1,
+      "duplicate_sources": [
+        "ITmedia AI＋"
+      ],
+      "related_articles": [
+        {
+          "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究",
+          "source": "ITmedia AI＋",
+          "published_at": "2026-12-31T03:00:00Z",
+          "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/"
+        }
+      ],
+      "summary_method": "copilot",
+      "watchlist_topics": [],
+      "score_details": {
+        "reliable_source": 3
+      },
+      "relevance_details": {},
+      "matched_interest_keywords": {
+        "high_priority": [],
+        "medium_priority": [],
+        "low_priority": []
+      }
+    }
+  ],
+  "changes": [
+    {
+      "type": "NEW TOPIC",
+      "theme": "Weather",
+      "yesterday": "0件",
+      "today": "1件",
+      "change": "前回履歴になかったテーマです。"
+    },
+    {
+      "type": "TREND UP",
+      "theme": "気象",
+      "yesterday": "1件",
+      "today": "3件",
+      "change": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "AI Policy and Products",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "IMPORTANCE UP",
+      "theme": "生成ai",
+      "yesterday": "重要度 8",
+      "today": "重要度 10",
+      "change": "テーマ内の最高重要度が上昇しました。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報（Ｈ２７）",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "気象警報・注意報時系列情報（Ｒ０６）",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "地上実況図",
+      "yesterday": "掲載なし",
+      "today": "JMA regular",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "yesterday": "掲載なし",
+      "today": "ITmedia AI＋",
+      "change": "前回履歴にない記事です。"
+    },
+    {
+      "type": "NEW ARTICLE",
+      "theme": "府県気象情報",
+      "yesterday": "掲載なし",
+      "today": "JMA extra",
+      "change": "前回履歴にない記事です。"
+    }
+  ],
+  "signals": [
+    {
+      "label": "NEW TOPIC",
+      "title": "Weather",
+      "detail": "前回履歴になかったテーマです。"
+    },
+    {
+      "label": "TREND UP",
+      "title": "気象",
+      "detail": "同一テーマの記事数が増加しました。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "2件・2情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報（Ｈ２７）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "detail": "3件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "気象警報・注意報時系列情報（Ｒ０６）",
+      "detail": "重要度 10/10 です。"
+    },
+    {
+      "label": "MULTIPLE SOURCES",
+      "title": "府県気象情報",
+      "detail": "4件・1情報源の関連記事があります。"
+    },
+    {
+      "label": "HIGH PRIORITY",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "detail": "重要度 10/10 です。"
+    }
+  ]
+}
